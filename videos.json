@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29 10:13",
+  "updated": "2026-11-30 07:07",
   "main": [
     {
       "id": "bKBMciK7L00",
@@ -159,6 +159,12 @@
     }
   ],
   "jiji": [
+    {
+      "id": "5B4Rtf5kaTU",
+      "url": "https://www.youtube.com/watch?v=5B4Rtf5kaTU",
+      "published": "2026-11-29",
+      "title": "芸備線をバスにしたら足は残る？国の案と、先にバスにした三江線の8年【時事】"
+    },
     {
       "id": "-kTZ6YfmJJc",
       "url": "https://www.youtube.com/watch?v=-kTZ6YfmJJc",
@@ -328,6 +334,12 @@
   ],
   "news": [
     {
+      "id": "5B4Rtf5kaTU",
+      "title": "芸備線をバスにしたら足は残る？国の案と、先にバスにした三江線の8年【時事】",
+      "channel": "jiji",
+      "published": "2026-11-29"
+    },
+    {
       "id": "bKBMciK7L00",
       "title": "テレスがテジェスで楽天へ。メジャー123本塁打は日本で打てるのか【プロ野球・MLB】",
       "channel": "main",
@@ -338,15 +350,15 @@
       "title": "Suicaはタッチ決済に負けるのか？ 紫のうさぎと、25年の決まりを変える生き残り策【時事】",
       "channel": "jiji",
       "published": "2026-11-27"
-    },
-    {
-      "id": "9ZnoYUR2CyI",
-      "title": "佐藤輝明は約31億円。山本由伸72億円、佐々木朗希2.5億円でなぜ31倍差？【プロ野球・MLB】",
-      "channel": "main",
-      "published": "2026-11-25"
     }
   ],
   "log": [
+    {
+      "id": "5B4Rtf5kaTU",
+      "title": "芸備線をバスにしたら足は残る？国の案と、先にバスにした三江線の8年【時事】",
+      "channel": "jiji",
+      "published": "2026-11-29"
+    },
     {
       "id": "bKBMciK7L00",
       "title": "テレスがテジェスで楽天へ。メジャー123本塁打は日本で打てるのか【プロ野球・MLB】",
