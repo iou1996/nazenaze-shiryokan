@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-01 16:42",
+  "updated": "2026-12-01 18:21",
   "main": [
+    {
+      "id": "HjmTfcrn2qI",
+      "url": "https://www.youtube.com/watch?v=HjmTfcrn2qI",
+      "published": "2026-12-01",
+      "title": "年俸調停、メジャーは640件で日本は7件。同じ制度がなぜ日本では使われない？【プロ野球・MLB】"
+    },
     {
       "id": "bKBMciK7L00",
       "url": "https://www.youtube.com/watch?v=bKBMciK7L00",
@@ -334,6 +340,12 @@
   ],
   "news": [
     {
+      "id": "HjmTfcrn2qI",
+      "title": "年俸調停、メジャーは640件で日本は7件。同じ制度がなぜ日本では使われない？【プロ野球・MLB】",
+      "channel": "main",
+      "published": "2026-12-01"
+    },
+    {
       "id": "5B4Rtf5kaTU",
       "title": "芸備線をバスにしたら足は残る？国の案と、先にバスにした三江線の8年【時事】",
       "channel": "jiji",
@@ -344,15 +356,15 @@
       "title": "テレスがテジェスで楽天へ。メジャー123本塁打は日本で打てるのか【プロ野球・MLB】",
       "channel": "main",
       "published": "2026-11-28"
-    },
-    {
-      "id": "-kTZ6YfmJJc",
-      "title": "Suicaはタッチ決済に負けるのか？ 紫のうさぎと、25年の決まりを変える生き残り策【時事】",
-      "channel": "jiji",
-      "published": "2026-11-27"
     }
   ],
   "log": [
+    {
+      "id": "HjmTfcrn2qI",
+      "title": "年俸調停、メジャーは640件で日本は7件。同じ制度がなぜ日本では使われない？【プロ野球・MLB】",
+      "channel": "main",
+      "published": "2026-12-01"
+    },
     {
       "id": "5B4Rtf5kaTU",
       "title": "芸備線をバスにしたら足は残る？国の案と、先にバスにした三江線の8年【時事】",
