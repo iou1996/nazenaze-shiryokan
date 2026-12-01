@@ -1,6 +1,179 @@
 {
 "episodes": [
 {
+"id": "HjmTfcrn2qI",
+"channel": "main",
+"title": "年俸調停、メジャーは640件で日本は7件。同じ制度がなぜ日本では使われない？【プロ野球・MLB】",
+"lead": "この回は「同じ『年俸調停』なのに、なぜ日本ではほとんど使われないのか」に答えました。答えは、名前が同じだけの別の仕組みだったからです。そのうえで、使われない理由をシマ先生は文化のちがいと、日本の不透明さの2つと見ています。",
+"points": [
+{
+"h": "保留って何？",
+"t": "2026年11月8日、中日の石川昂弥選手が契約更改でサインをしませんでした。これが保留です。球団の提示は年俸アップでしたが、本人は「もう少し球団と話し合う機会がほしかった」と話しています。けんかとは限りません。保留した選手は2012年ごろの10人以上から減り、いまは1年に数人です。"
+},
+{
+"h": "日本の調停は「あいだ」も出せる",
+"t": "話し合っても決まらないときに使うのが年俸調停です。申請、受理、決定の3つで進み、選手からでも球団からでも出せて、在籍年数の決まりもありません。2010年のオフ、西武の涌井秀章選手は球団2億2000万円、本人2億7000万円でした。委員会が決めたのは、どちらでもない2億5300万円です。"
+},
+{
+"h": "メジャーはどちらか1つだけ",
+"t": "2026年2月のスクーバル選手の審問では、球団1900万ドル、選手3200万ドルでした。決まったのは3200万ドル、選手の額そのままです。メジャーの仲裁人は2つの額のどちらか1つしか選べません。無茶な額を出すと選ばれないので、お互いの額が近づき、ほとんどは審問の前に話し合いで決まります。"
+},
+{
+"h": "640件と7件",
+"t": "メジャーの審問は1974年から640件、日本は1972年のオフから7件です。球団の数は30と12で2.5倍しか違わないのに、件数は90倍以上あります。しかも日本は年数の決まりがなく、あいだの額も出せます。日本のほうが出しやすそうなのに使われない。同じ名前の、別の仕組みでした。"
+},
+{
+"h": "答え：文化のちがいと、不透明さ",
+"t": "メジャーでは額を出し合うのが毎年の手続きで、審問のあとも関係は続きます。日本は保留だけでニュースになり、第三者を呼ぶともめていると見られます。もう1つは不透明さです。年俸は推定で、提示額も希望額も出ません。先生の案は、調停の記録を7件すべて公式に一覧にすることと、受理の基準を文字にすることです。"
+}
+],
+"timeline": [
+{
+"y": 1972,
+"text": "日本の年俸調停で最初の申請が出る"
+},
+{
+"y": 1974,
+"text": "メジャーで年俸調停の審問が始まる"
+},
+{
+"y": 1990,
+"text": "落合博満選手が日本人で初めて調停を申請"
+},
+{
+"y": 1992,
+"text": "高木豊選手の調停が9840万円で決まる"
+},
+{
+"y": 2011,
+"m": 1,
+"d": 28,
+"text": "涌井秀章選手の調停が2億5300万円で決まる"
+},
+{
+"y": 2021,
+"text": "大谷翔平選手が調停の前に2年契約で合意"
+},
+{
+"y": 2023,
+"text": "小笠原慎之介選手が契約更改で保留する"
+},
+{
+"y": 2026,
+"m": 11,
+"d": 8,
+"text": "石川昂弥選手が契約更改で保留する"
+}
+],
+"sources": [
+{
+"title": "野球協約2024",
+"by": "日本プロ野球選手会",
+"year": "2024",
+"url": "https://jpbpa.net/wp-content/uploads/jpbpa-pdf/ag2024.pdf"
+},
+{
+"title": "参稼報酬調停の要旨",
+"by": "NPB",
+"year": "2011",
+"url": "https://npb.jp/npb/20110128doc.html"
+},
+{
+"title": "調停委員のコメント",
+"by": "NPB",
+"year": "2011",
+"url": "https://npb.jp/npb/20110128comment.html"
+},
+{
+"title": "石川昂弥選手の保留",
+"by": "中日スポーツ",
+"year": "2026",
+"url": "https://www.chunichi.co.jp/article/1336647"
+},
+{
+"title": "小笠原慎之介選手の保留",
+"by": "中日スポーツ",
+"year": "2023",
+"url": "https://www.chunichi.co.jp/article/811497"
+},
+{
+"title": "保留した選手の数",
+"by": "デイリースポーツ",
+"year": "2017",
+"url": "https://www.daily.co.jp/opinion-d/2017/01/02/0009797426.shtml"
+},
+{
+"title": "日本の調停7件",
+"by": "二宮清純",
+"year": "2017",
+"url": "https://www2.myjcom.jp/npb/column/20171208.shtml"
+},
+{
+"title": "年俸調停は形だけになっている（豊浦彰太郎）",
+"by": "ベースボールチャンネル",
+"url": "https://www.baseballchannel.jp/mlb/2654/2/"
+},
+{
+"title": "日本の調停の記録",
+"by": "ベースボールチャンネル",
+"url": "https://www.baseballchannel.jp/npb/144244/"
+},
+{
+"title": "高木豊さんの振り返り",
+"by": "スポーツナビ",
+"year": "2025",
+"url": "https://sports.yahoo.co.jp/column/detail/2025112100003-spnavi"
+},
+{
+"title": "G.G.佐藤選手の申請が受理されず",
+"by": "The Japan Times",
+"year": "2008",
+"url": "https://japantimes.co.jp/sports/2008/01/24/baseball/japanese-baseball/g-g-sato-in-limbo-over-salary"
+},
+{
+"title": "メジャーの審問の通算成績",
+"by": "AP／FOX Sports",
+"year": "2026",
+"url": "https://www.foxsports.com/articles/mlb/marlins-win-arbitration-hearing-vs-pitcher-calvin-faucher-players-finish-84-against-teams"
+},
+{
+"title": "スクーバル選手の審問",
+"by": "MLB Trade Rumors",
+"year": "2026",
+"url": "https://www.mlbtraderumors.com/2026/02/tarik-skubal-wins-arbitration-hearing-tigers.html"
+},
+{
+"title": "年俸調停の仕組み",
+"by": "MLB.com",
+"url": "https://www.mlb.com/glossary/transactions/salary-arbitration"
+},
+{
+"title": "大谷翔平選手の2年契約",
+"by": "MLB.com",
+"year": "2021",
+"url": "https://www.mlb.com/news/shohei-ohtani-angels-contract"
+},
+{
+"title": "バーンズ選手「球団との関係は傷ついた」",
+"by": "ESPN",
+"year": "2023",
+"url": "https://www.espn.com/mlb/story/_/id/35674271/corbin-burnes-arbitration-hurt-relationship-brewers"
+},
+{
+"title": "File and Trial（審問の前の合意）",
+"by": "SABR",
+"url": "https://sabr.org/journal/article/file-and-trial-examining-valuation-and-hearings-in-mlb-arbitration/"
+},
+{
+"title": "メジャー選手会の労使交渉の提案",
+"by": "MLB Trade Rumors",
+"year": "2026",
+"url": "https://www.mlbtraderumors.com/2026/05/mlbpa-releases-details-of-collective-bargaining-proposal.html"
+}
+],
+"published": "2026-12-01"
+},
+{
 "id": "5B4Rtf5kaTU",
 "channel": "jiji",
 "title": "芸備線をバスにしたら足は残る？国の案と、先にバスにした三江線の8年【時事】",
