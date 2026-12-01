@@ -1,6 +1,12 @@
 {
-  "updated": "2026-11-26 00:30",
+  "updated": "2026-12-01 10:24",
   "main": [
+    {
+      "id": "bKBMciK7L00",
+      "url": "https://www.youtube.com/watch?v=bKBMciK7L00",
+      "published": "2026-11-28",
+      "title": "テレスがテジェスで楽天へ。メジャー123本塁打は日本で打てるのか【プロ野球・MLB】"
+    },
     {
       "id": "9ZnoYUR2CyI",
       "url": "https://www.youtube.com/watch?v=9ZnoYUR2CyI",
@@ -153,6 +159,18 @@
     }
   ],
   "jiji": [
+    {
+      "id": "5B4Rtf5kaTU",
+      "url": "https://www.youtube.com/watch?v=5B4Rtf5kaTU",
+      "published": "2026-11-29",
+      "title": "芸備線をバスにしたら足は残る？国の案と、先にバスにした三江線の8年【時事】"
+    },
+    {
+      "id": "-kTZ6YfmJJc",
+      "url": "https://www.youtube.com/watch?v=-kTZ6YfmJJc",
+      "published": "2026-11-27",
+      "title": "Suicaはタッチ決済に負けるのか？ 紫のうさぎと、25年の決まりを変える生き残り策【時事】"
+    },
     {
       "id": "yuqUsKsVGxw",
       "url": "https://www.youtube.com/watch?v=yuqUsKsVGxw",
@@ -309,32 +327,50 @@
       "channel": "main"
     },
     {
-      "id": "4890HltKZM4",
-      "title": "ファイターズはホークスに5勝18敗。29対1の2003年オリックスより一方的？【プロ野球】",
+      "id": "6jtLt9XeI3M",
+      "title": "小笠原道大は高校でホームラン0本。なぜ両リーグでMVPになれた？楽天コーチ就任の今【プロ野球】",
       "channel": "main"
     }
   ],
   "news": [
     {
-      "id": "9ZnoYUR2CyI",
-      "title": "佐藤輝明は約31億円。山本由伸72億円、佐々木朗希2.5億円でなぜ31倍差？【プロ野球・MLB】",
+      "id": "5B4Rtf5kaTU",
+      "title": "芸備線をバスにしたら足は残る？国の案と、先にバスにした三江線の8年【時事】",
+      "channel": "jiji",
+      "published": "2026-11-29"
+    },
+    {
+      "id": "bKBMciK7L00",
+      "title": "テレスがテジェスで楽天へ。メジャー123本塁打は日本で打てるのか【プロ野球・MLB】",
       "channel": "main",
-      "published": "2026-11-25"
+      "published": "2026-11-28"
     },
     {
-      "id": "yuqUsKsVGxw",
-      "title": "4億3,200万円の救急車を見つけたのは地方紙　新聞が消えたら町はどうなる？【時事】",
+      "id": "-kTZ6YfmJJc",
+      "title": "Suicaはタッチ決済に負けるのか？ 紫のうさぎと、25年の決まりを変える生き残り策【時事】",
       "channel": "jiji",
-      "published": "2026-11-25"
-    },
-    {
-      "id": "YRi9v6bNQ1Q",
-      "title": "黒部峡谷鉄道は観光客ゼロでも走る？全線再開のトロッコを7つの記録で確かめた【時事】",
-      "channel": "jiji",
-      "published": "2026-11-23"
+      "published": "2026-11-27"
     }
   ],
   "log": [
+    {
+      "id": "5B4Rtf5kaTU",
+      "title": "芸備線をバスにしたら足は残る？国の案と、先にバスにした三江線の8年【時事】",
+      "channel": "jiji",
+      "published": "2026-11-29"
+    },
+    {
+      "id": "bKBMciK7L00",
+      "title": "テレスがテジェスで楽天へ。メジャー123本塁打は日本で打てるのか【プロ野球・MLB】",
+      "channel": "main",
+      "published": "2026-11-28"
+    },
+    {
+      "id": "-kTZ6YfmJJc",
+      "title": "Suicaはタッチ決済に負けるのか？ 紫のうさぎと、25年の決まりを変える生き残り策【時事】",
+      "channel": "jiji",
+      "published": "2026-11-27"
+    },
     {
       "id": "9ZnoYUR2CyI",
       "title": "佐藤輝明は約31億円。山本由伸72億円、佐々木朗希2.5億円でなぜ31倍差？【プロ野球・MLB】",

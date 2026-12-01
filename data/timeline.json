@@ -209,6 +209,12 @@
 },
 {
 "y": 1929,
+"text": "芸備鉄道がガソリンで走る客車を導入する",
+"video": "5B4Rtf5kaTU",
+"channel": "jiji"
+},
+{
+"y": 1929,
 "m": 1,
 "d": 22,
 "text": "ヤンキースが背中に番号を付けると発表",
@@ -226,6 +232,12 @@
 "text": "メジャーで初めてのナイター、大統領が明かりの合図を送る",
 "video": "bnsArTrW42c",
 "channel": "main"
+},
+{
+"y": 1936,
+"text": "芸備線の全線がつながる",
+"video": "5B4Rtf5kaTU",
+"channel": "jiji"
 },
 {
 "y": 1937,
@@ -423,6 +435,12 @@
 "text": "メジャーが見せるだけの時計を試し、2試合で33回の違反",
 "video": "AawE8E3IyL0",
 "channel": "main"
+},
+{
+"y": 1966,
+"text": "急行ちどり・たいしゃく・しらぎりが走る",
+"video": "5B4Rtf5kaTU",
+"channel": "jiji"
 },
 {
 "y": 1966,
@@ -646,6 +664,12 @@
 },
 {
 "y": 1985,
+"text": "国鉄がきっぷを買うためのオレンジカードを出す",
+"video": "-kTZ6YfmJJc",
+"channel": "jiji"
+},
+{
+"y": 1985,
 "text": "阪神、清原選手のくじを外し遠山奬志投手を外れ1位に",
 "video": "ETPjSGwUL4U",
 "channel": "main"
@@ -731,6 +755,18 @@
 "m": 10,
 "text": "大泉町が小学校に日本語教室を開設",
 "video": "8iC2E1WUiPs",
+"channel": "jiji"
+},
+{
+"y": 1991,
+"text": "改札機に直接入れられるイオカードが出る",
+"video": "-kTZ6YfmJJc",
+"channel": "jiji"
+},
+{
+"y": 1991,
+"text": "沿線の市や町が芸備線の高速化を検討する",
+"video": "5B4Rtf5kaTU",
 "channel": "jiji"
 },
 {
@@ -1034,6 +1070,14 @@
 "channel": "main"
 },
 {
+"y": 2001,
+"m": 11,
+"d": 18,
+"text": "Suicaが首都圏の424駅で始まる",
+"video": "-kTZ6YfmJJc",
+"channel": "jiji"
+},
+{
 "y": 2002,
 "text": "オリックス、投手は良いが打てず最下位",
 "video": "4890HltKZM4",
@@ -1080,6 +1124,12 @@
 },
 {
 "y": 2004,
+"text": "Suicaが改札の外の買い物にも使えるようになる",
+"video": "-kTZ6YfmJJc",
+"channel": "jiji"
+},
+{
+"y": 2004,
 "text": "中日の岩瀬仁紀投手が抑えとして起用され、日本最多セーブ投手になる",
 "video": "CaNFiBXahuQ",
 "channel": "main"
@@ -1120,6 +1170,12 @@
 "text": "ソフトバンクがダイエーホークスを買収",
 "video": "4890HltKZM4",
 "channel": "main"
+},
+{
+"y": 2005,
+"text": "加藤博和さんが鉄道代替バスの研究を発表",
+"video": "5B4Rtf5kaTU",
+"channel": "jiji"
 },
 {
 "y": 2005,
@@ -1170,6 +1226,12 @@
 "m": 11,
 "text": "住民基本台帳の営利目的の閲覧ができなくなる",
 "video": "1ZuZd4dm6PI",
+"channel": "jiji"
+},
+{
+"y": 2007,
+"text": "芸備線の最後の急行みよしが廃止される",
+"video": "5B4Rtf5kaTU",
 "channel": "jiji"
 },
 {
@@ -1381,6 +1443,12 @@
 },
 {
 "y": 2013,
+"text": "ブルージェイズがドラフト30巡目でテジェス選手を指名",
+"video": "bKBMciK7L00",
+"channel": "main"
+},
+{
+"y": 2013,
 "text": "ストーカー規制法の対象にメールの連続送信が加わる",
 "video": "tTIq2tt96w4",
 "channel": "jiji"
@@ -1389,6 +1457,14 @@
 "y": 2013,
 "text": "アメリカのマイクロンが広島の工場を買う",
 "video": "xWcrhveouNk",
+"channel": "jiji"
+},
+{
+"y": 2013,
+"m": 3,
+"d": 23,
+"text": "全国10種類の交通系ICカードが相互利用を始める",
+"video": "-kTZ6YfmJJc",
 "channel": "jiji"
 },
 {
@@ -1468,6 +1544,12 @@
 },
 {
 "y": 2016,
+"text": "SuicaがiPhoneに入るようになる",
+"video": "-kTZ6YfmJJc",
+"channel": "jiji"
+},
+{
+"y": 2016,
 "text": "カープが25年ぶりにリーグ優勝する",
 "video": "coCFQUTw_Y8",
 "channel": "main"
@@ -1543,6 +1625,13 @@
 },
 {
 "y": 2018,
+"m": 3,
+"text": "三江線が廃止され代わりのバスに変わる",
+"video": "5B4Rtf5kaTU",
+"channel": "jiji"
+},
+{
+"y": 2018,
 "m": 4,
 "d": 27,
 "text": "コロンビアの航空当局が事故の最終報告書を出す",
@@ -1559,6 +1648,14 @@
 },
 {
 "y": 2018,
+"m": 9,
+"d": 5,
+"text": "テジェス選手がメジャーの試合に初出場する",
+"video": "bKBMciK7L00",
+"channel": "main"
+},
+{
+"y": 2018,
 "m": 10,
 "text": "ファイターズの新球場の建設地が北広島に正式に決まった",
 "video": "hI0UEPL5nFg",
@@ -1568,6 +1665,12 @@
 "y": 2019,
 "text": "サイ・ヤング賞の得票表の誤りが検算で見つかる",
 "video": "1NJglwC6w_I",
+"channel": "main"
+},
+{
+"y": 2019,
+"text": "テジェス選手がブルージェイズで21本塁打を打つ",
+"video": "bKBMciK7L00",
 "channel": "main"
 },
 {
@@ -1679,6 +1782,13 @@
 },
 {
 "y": 2021,
+"m": 7,
+"text": "テジェス選手がブルワーズへトレードされる",
+"video": "bKBMciK7L00",
+"channel": "main"
+},
+{
+"y": 2021,
 "m": 8,
 "d": 26,
 "text": "相手の承諾なくGPSで居場所を調べることが禁止になる",
@@ -1701,6 +1811,12 @@
 "y": 2022,
 "text": "マイナーリーグがピッチクロックを入れ、平均26分短くなる",
 "video": "AawE8E3IyL0",
+"channel": "main"
+},
+{
+"y": 2022,
+"text": "テジェス選手が自己最多の35本塁打を打つ",
+"video": "bKBMciK7L00",
 "channel": "main"
 },
 {
@@ -1834,6 +1950,14 @@
 "channel": "jiji"
 },
 {
+"y": 2023,
+"m": 3,
+"d": 20,
+"text": "WBC準決勝で湯浅京己投手が4球で三振に取る",
+"video": "bKBMciK7L00",
+"channel": "main"
+},
+{
 "y": 2024,
 "text": "富山と山陰の21社がジェイキャスに5億円ほど出資",
 "video": "DLQXzVG6JfI",
@@ -1899,6 +2023,14 @@
 "m": 11,
 "text": "内閣府が国見町の企業版ふるさと納税の計画を認めないと決めた",
 "video": "yuqUsKsVGxw",
+"channel": "jiji"
+},
+{
+"y": 2024,
+"m": 11,
+"d": 15,
+"text": "熊本のバス・電車5社が交通系ICの取り扱いを終える",
+"video": "-kTZ6YfmJJc",
 "channel": "jiji"
 },
 {
@@ -1991,6 +2123,13 @@
 "text": "沖縄タイムスが名護市で家賃が上がっていると報じる",
 "video": "iQU1KUuaauQ",
 "channel": "jiji"
+},
+{
+"y": 2025,
+"m": 6,
+"text": "テジェス選手がマリナーズを解雇されレンジャーズへ",
+"video": "bKBMciK7L00",
+"channel": "main"
 },
 {
 "y": 2025,
@@ -2351,6 +2490,30 @@
 "text": "江夏豊さんが78歳で亡くなった",
 "video": "TfsxvLKaiEM",
 "channel": "main"
+},
+{
+"y": 2026,
+"m": 11,
+"d": 18,
+"text": "Suicaの新キャラクターに紫のうさぎが決まる",
+"video": "-kTZ6YfmJJc",
+"channel": "jiji"
+},
+{
+"y": 2026,
+"m": 11,
+"d": 19,
+"text": "楽天がテジェス選手との契約合意を発表する",
+"video": "bKBMciK7L00",
+"channel": "main"
+},
+{
+"y": 2026,
+"m": 11,
+"d": 24,
+"text": "国が芸備線の山あいはバスが適当とする案を示す",
+"video": "5B4Rtf5kaTU",
+"channel": "jiji"
 },
 {
 "y": 2028,
