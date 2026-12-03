@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 01:03",
+  "updated": "2026-12-04 00:30",
   "main": [
     {
       "id": "HjmTfcrn2qI",
@@ -165,6 +165,12 @@
     }
   ],
   "jiji": [
+    {
+      "id": "8QJ2oEr5LYM",
+      "url": "https://www.youtube.com/watch?v=8QJ2oEr5LYM",
+      "published": "2026-12-03",
+      "title": "リニア中央新幹線、開業時期は示せず。宮崎・山梨・岐阜で追った64年の開発史【時事】"
+    },
     {
       "id": "5B4Rtf5kaTU",
       "url": "https://www.youtube.com/watch?v=5B4Rtf5kaTU",
@@ -340,6 +346,12 @@
   ],
   "news": [
     {
+      "id": "8QJ2oEr5LYM",
+      "title": "リニア中央新幹線、開業時期は示せず。宮崎・山梨・岐阜で追った64年の開発史【時事】",
+      "channel": "jiji",
+      "published": "2026-12-03"
+    },
+    {
       "id": "HjmTfcrn2qI",
       "title": "年俸調停、メジャーは640件で日本は7件。同じ制度がなぜ日本では使われない？【プロ野球・MLB】",
       "channel": "main",
@@ -350,15 +362,15 @@
       "title": "芸備線をバスにしたら足は残る？国の案と、先にバスにした三江線の8年【時事】",
       "channel": "jiji",
       "published": "2026-11-29"
-    },
-    {
-      "id": "bKBMciK7L00",
-      "title": "テレスがテジェスで楽天へ。メジャー123本塁打は日本で打てるのか【プロ野球・MLB】",
-      "channel": "main",
-      "published": "2026-11-28"
     }
   ],
   "log": [
+    {
+      "id": "8QJ2oEr5LYM",
+      "title": "リニア中央新幹線、開業時期は示せず。宮崎・山梨・岐阜で追った64年の開発史【時事】",
+      "channel": "jiji",
+      "published": "2026-12-03"
+    },
     {
       "id": "HjmTfcrn2qI",
       "title": "年俸調停、メジャーは640件で日本は7件。同じ制度がなぜ日本では使われない？【プロ野球・MLB】",

@@ -425,6 +425,12 @@
 "channel": "main"
 },
 {
+"y": 1962,
+"text": "国鉄が浮いて走る鉄道の研究を始める",
+"video": "8QJ2oEr5LYM",
+"channel": "jiji"
+},
+{
 "y": 1963,
 "text": "工藤公康さん、名古屋市に生まれる",
 "video": "XglfLCuwIwo",
@@ -497,6 +503,12 @@
 "text": "シアトル・パイロッツがミルウォーキーへ移りブルワーズに",
 "video": "VW8JoGDPAJY",
 "channel": "main"
+},
+{
+"y": 1972,
+"text": "国鉄の車両ML100が10センチ浮いて走る",
+"video": "8QJ2oEr5LYM",
+"channel": "jiji"
 },
 {
 "y": 1972,
@@ -592,6 +604,12 @@
 "text": "江川卓選手、交渉権が切れた翌日に巨人と契約",
 "video": "lFFPv4tEMGY",
 "channel": "main"
+},
+{
+"y": 1979,
+"text": "宮崎実験線のML-500が時速517キロを出す",
+"video": "8QJ2oEr5LYM",
+"channel": "jiji"
 },
 {
 "y": 1979,
@@ -960,6 +978,12 @@
 "text": "落合選手、43歳の誕生日に日本ハムへ行くと決める",
 "video": "YIjYMYX11pQ",
 "channel": "main"
+},
+{
+"y": 1997,
+"text": "山梨の実験線でリニアが走り始める",
+"video": "8QJ2oEr5LYM",
+"channel": "jiji"
 },
 {
 "y": 1997,
@@ -1515,6 +1539,12 @@
 },
 {
 "y": 2014,
+"text": "国の認可が出てリニアの工事が始まる",
+"video": "8QJ2oEr5LYM",
+"channel": "jiji"
+},
+{
+"y": 2014,
 "text": "黒田博樹投手と新井貴浩選手がカープに戻る",
 "video": "coCFQUTw_Y8",
 "channel": "main"
@@ -1547,6 +1577,12 @@
 "y": 2015,
 "text": "日本年金機構から約125万件の情報が流出",
 "video": "1ZuZd4dm6PI",
+"channel": "jiji"
+},
+{
+"y": 2015,
+"text": "L0系が時速603キロの世界記録を出す",
+"video": "8QJ2oEr5LYM",
 "channel": "jiji"
 },
 {
@@ -2040,6 +2076,13 @@
 "text": "レイエス、日本ハムファイターズと契約",
 "video": "Z6AEn-k-CJ8",
 "channel": "main"
+},
+{
+"y": 2024,
+"m": 3,
+"text": "JR東海が2027年の開業を断念する",
+"video": "8QJ2oEr5LYM",
+"channel": "jiji"
 },
 {
 "y": 2024,
@@ -2549,6 +2592,14 @@
 "d": 18,
 "text": "Suicaの新キャラクターに紫のうさぎが決まる",
 "video": "-kTZ6YfmJJc",
+"channel": "jiji"
+},
+{
+"y": 2026,
+"m": 11,
+"d": 18,
+"text": "JR東海が開業時期の年内公表を見送る",
+"video": "8QJ2oEr5LYM",
 "channel": "jiji"
 },
 {
