@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-04 05:31",
+  "updated": "2026-12-05 00:30",
   "main": [
+    {
+      "id": "gkd1RdjpSEc",
+      "url": "https://www.youtube.com/watch?v=gkd1RdjpSEc",
+      "published": "2026-12-04",
+      "title": "【現地探訪】張本勲さんの東映、日本一の年に駒沢球場はもうなかった。なぜ？【プロ野球】"
+    },
     {
       "id": "HjmTfcrn2qI",
       "url": "https://www.youtube.com/watch?v=HjmTfcrn2qI",
@@ -346,6 +352,12 @@
   ],
   "news": [
     {
+      "id": "gkd1RdjpSEc",
+      "title": "【現地探訪】張本勲さんの東映、日本一の年に駒沢球場はもうなかった。なぜ？【プロ野球】",
+      "channel": "main",
+      "published": "2026-12-04"
+    },
+    {
       "id": "8QJ2oEr5LYM",
       "title": "リニア中央新幹線、開業時期は示せず。宮崎・山梨・岐阜で追った64年の開発史【時事】",
       "channel": "jiji",
@@ -356,15 +368,15 @@
       "title": "年俸調停、メジャーは640件で日本は7件。同じ制度がなぜ日本では使われない？【プロ野球・MLB】",
       "channel": "main",
       "published": "2026-12-01"
-    },
-    {
-      "id": "5B4Rtf5kaTU",
-      "title": "芸備線をバスにしたら足は残る？国の案と、先にバスにした三江線の8年【時事】",
-      "channel": "jiji",
-      "published": "2026-11-29"
     }
   ],
   "log": [
+    {
+      "id": "gkd1RdjpSEc",
+      "title": "【現地探訪】張本勲さんの東映、日本一の年に駒沢球場はもうなかった。なぜ？【プロ野球】",
+      "channel": "main",
+      "published": "2026-12-04"
+    },
     {
       "id": "8QJ2oEr5LYM",
       "title": "リニア中央新幹線、開業時期は示せず。宮崎・山梨・岐阜で追った64年の開発史【時事】",

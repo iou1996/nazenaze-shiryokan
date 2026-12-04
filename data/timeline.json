@@ -362,6 +362,12 @@
 },
 {
 "y": 1953,
+"text": "東急が駒沢球場を建て東京都に寄贈した",
+"video": "gkd1RdjpSEc",
+"channel": "main"
+},
+{
+"y": 1953,
 "text": "ボストン・ブレーブスがミルウォーキーへ移る",
 "video": "VW8JoGDPAJY",
 "channel": "main"
@@ -376,6 +382,12 @@
 "y": 1954,
 "text": "NBAが24秒のショットクロックを入れる",
 "video": "AawE8E3IyL0",
+"channel": "main"
+},
+{
+"y": 1954,
+"text": "東映フライヤーズが駒沢球場を本拠地にした",
+"video": "gkd1RdjpSEc",
 "channel": "main"
 },
 {
@@ -413,9 +425,21 @@
 "channel": "main"
 },
 {
+"y": 1959,
+"text": "張本勲さんが東映に入団し新人王になった",
+"video": "gkd1RdjpSEc",
+"channel": "main"
+},
+{
 "y": 1960,
 "text": "ホワイトソックスのビル・ベックさんが球場に時計を置く",
 "video": "AawE8E3IyL0",
+"channel": "main"
+},
+{
+"y": 1961,
+"text": "駒沢球場がシーズン限りで閉場した",
+"video": "gkd1RdjpSEc",
 "channel": "main"
 },
 {
@@ -431,9 +455,22 @@
 "channel": "jiji"
 },
 {
+"y": 1962,
+"text": "東映が借りた神宮を本拠地にして日本一になった",
+"video": "gkd1RdjpSEc",
+"channel": "main"
+},
+{
 "y": 1963,
 "text": "工藤公康さん、名古屋市に生まれる",
 "video": "XglfLCuwIwo",
+"channel": "main"
+},
+{
+"y": 1964,
+"m": 10,
+"text": "東京オリンピックで駒沢が4競技の会場になった",
+"video": "gkd1RdjpSEc",
 "channel": "main"
 },
 {
@@ -1253,6 +1290,12 @@
 "y": 2006,
 "text": "松坂大輔選手にレッドソックスが約5,111万ドルで入札した",
 "video": "9ZnoYUR2CyI",
+"channel": "main"
+},
+{
+"y": 2006,
+"text": "日本ハムが44年ぶりの日本一になった",
+"video": "gkd1RdjpSEc",
 "channel": "main"
 },
 {
@@ -2394,6 +2437,14 @@
 "text": "フランスのクレテイユの高校で、先生不足などの声が上がる",
 "video": "aNahxLI_JGc",
 "channel": "jiji"
+},
+{
+"y": 2026,
+"m": 9,
+"d": 9,
+"text": "張本勲さんが86歳で亡くなった",
+"video": "gkd1RdjpSEc",
+"channel": "main"
 },
 {
 "y": 2026,
