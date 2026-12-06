@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 10:37",
+  "updated": "2026-12-07 00:30",
   "main": [
     {
       "id": "gkd1RdjpSEc",
@@ -171,6 +171,12 @@
     }
   ],
   "jiji": [
+    {
+      "id": "OE6LUlTKkQc",
+      "url": "https://www.youtube.com/watch?v=OE6LUlTKkQc",
+      "published": "2026-12-06",
+      "title": "グリーンピア津南はなぜ1億円で売られた？年金で建てたリゾートと50年前の場所選び【時事】"
+    },
     {
       "id": "8QJ2oEr5LYM",
       "url": "https://www.youtube.com/watch?v=8QJ2oEr5LYM",
@@ -352,6 +358,12 @@
   ],
   "news": [
     {
+      "id": "OE6LUlTKkQc",
+      "title": "グリーンピア津南はなぜ1億円で売られた？年金で建てたリゾートと50年前の場所選び【時事】",
+      "channel": "jiji",
+      "published": "2026-12-06"
+    },
+    {
       "id": "gkd1RdjpSEc",
       "title": "【現地探訪】張本勲さんの東映、日本一の年に駒沢球場はもうなかった。なぜ？【プロ野球】",
       "channel": "main",
@@ -362,15 +374,15 @@
       "title": "リニア中央新幹線、開業時期は示せず。宮崎・山梨・岐阜で追った64年の開発史【時事】",
       "channel": "jiji",
       "published": "2026-12-03"
-    },
-    {
-      "id": "HjmTfcrn2qI",
-      "title": "年俸調停、メジャーは640件で日本は7件。同じ制度がなぜ日本では使われない？【プロ野球・MLB】",
-      "channel": "main",
-      "published": "2026-12-01"
     }
   ],
   "log": [
+    {
+      "id": "OE6LUlTKkQc",
+      "title": "グリーンピア津南はなぜ1億円で売られた？年金で建てたリゾートと50年前の場所選び【時事】",
+      "channel": "jiji",
+      "published": "2026-12-06"
+    },
     {
       "id": "gkd1RdjpSEc",
       "title": "【現地探訪】張本勲さんの東映、日本一の年に駒沢球場はもうなかった。なぜ？【プロ野球】",
