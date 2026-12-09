@@ -13,7 +13,7 @@
     return x;
   };
   const norm = s => Array.from(String(s), n1).join('');
-  const CH = { main: 'スポーツ編', jiji: '時事・地域編' };
+  const CH = { jiji: '時事・地域編', main: 'スポーツ編', soccer: 'サッカー編' };
   const TYPES = [
     ['ep', '解説'], ['yg', '用語'], ['tl', '年表'], ['qz', 'クイズ'], ['src', '出典'], ['vd', '動画'],
   ];
@@ -40,7 +40,7 @@
       meta: [s.by, s.year].filter(Boolean).join('・'), sub: { url: page[e.id], t: e.title },
     })));
     const seen = new Set();
-    ['main', 'jiji'].forEach(ch => (V[ch] || []).forEach(v => {
+    Object.keys(CH).forEach(ch => (V[ch] || []).forEach(v => {
       if (page[v.id] || seen.has(v.id)) return; seen.add(v.id);
       add('vd', { title: v.title, body: '', url: v.url, ext: true, ch, meta: v.published || '' });
     }));

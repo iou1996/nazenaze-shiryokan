@@ -82,7 +82,7 @@
 
   /* トップの数字をデータに合わせる */
   if (document.getElementById('nStad') && !document.getElementById('logTabs')) {
-    fetch('data/touha_lists.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
+    fetch('data/touha_lists.json').then(r => r.json()).then(d => {
       for (const [id, n] of [['nStad', d.stadium.stadiums.length], ['nSki', d.ski.areas.length]]) { const el = document.getElementById(id); el.dataset.count = n; if (el.textContent !== '0') el.textContent = n; }
     }).catch(() => {});
   }
@@ -90,8 +90,9 @@
   if (document.getElementById('grid')) {
     /* 動画一覧（videos.json は GitHub Actions が毎日更新） */
     const MORE = {
-      main: 'https://www.youtube.com/@hghg1996iou/videos',
       jiji: 'https://www.youtube.com/@nazenaze-chiiki/videos',
+      main: 'https://www.youtube.com/@hghg1996iou/videos',
+      soccer: 'https://www.youtube.com/@nazenaze-soccer/videos',
     };
     let DATA = null;
     const pill = document.getElementById('pill');
@@ -146,7 +147,7 @@
       .then(r => r.json())
       .then(d => {
         DATA = d;
-        render('main');
+        render((tabs.find(t => t.getAttribute('aria-selected') === 'true') || tabs[0]).dataset.key);
         if (d.updated) document.getElementById('updated').textContent = '一覧の自動更新：' + d.updated;
       })
       .catch(() => {
@@ -200,7 +201,7 @@
     const tt = { sticky: true, className: 'tt', direction: 'top', offset: [0, -6] };
 
     // 市区町村
-    fetch('data/touha_map.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
+    fetch('data/touha_map.json').then(r => r.json()).then(d => {
       document.getElementById('cL').textContent = fmt(d.counts.landed);
       document.getElementById('cP').textContent = fmt(d.counts.passed);
       document.getElementById('cN').textContent = fmt(d.counts.none);
@@ -246,23 +247,6 @@
         });
         q.addEventListener('input', draw);
         draw();
-        // 政令市の区の表（数には入れない。地図の区の形と同じデータから）
-        const wl = document.getElementById('wardList');
-        if (wl) {
-          const city = new Map();
-          for (const [code, name, st] of d.f) {
-            const m = name.match(/^(.+?[都道府県])(.+?市)(.+区)$/);
-            if (!m || code.startsWith('131')) continue;      // 東京23区は特別区なので外す
-            const k = m[1] + '|' + m[2];
-            if (!city.has(k)) city.set(k, []);
-            city.get(k).push([m[3], st]);
-          }
-          wl.innerHTML = [...city].map(([k, ws]) => {
-            const [pref, c] = k.split('|'), l = ws.filter(w => w[1] === 2).length, p = ws.filter(w => w[1] === 1).length;
-            return `<div class="mp"><h3>${esc(c)}<small>${esc(pref)}・${ws.length}区・訪問 ${l}・通過 ${p}</small></h3><div class="mt">`
-              + ws.map(w => `<span class="m s${w[1]}" title="${LABEL[w[1]]}">${esc(w[0])}</span>`).join('') + '</div></div>';
-          }).join('');
-        }
       }
       for (const [code, name, st, shape] of d.f) {
         if (st === 0) continue;                           // 「まだ」は白地図のまま見せる
@@ -272,7 +256,7 @@
     }).catch(() => {});
 
     // 鉄道：乗った区間＝赤、乗っていない線路＝灰（正は乗車記録のCSV）
-    fetch('data/rail_map.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
+    fetch('data/rail_map.json').then(r => r.json()).then(d => {
       const STYLE = [{ color: '#8d8d8d', weight: 1.3, opacity: 0.85, dashArray: '3 3' }, { color: '#b3261e', weight: 2, opacity: 0.95 }];
       const groups = new Map();
       for (const [op, st, pts] of d.s) {
@@ -318,7 +302,7 @@
     };
 
     /* ===== 鉄道路線・スタジアム ===== */
-    fetch('data/touha_lists.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
+    fetch('data/touha_lists.json').then(r => r.json()).then(d => {
       // 鉄道：会社ごとにたたむ。検索したら当たった会社を開く
       // 鉄道：まだ乗っていない区間 → 会社の種類ごと（距離の長い順）→ 開くと路線ごと
       const cos = d.rail.companies;
@@ -455,13 +439,13 @@
     }
   }
 
-  /* ===== トップ：両チャンネルの最新動画 ===== */
+  /* ===== トップ：3チャンネルの最新動画（時事→スポーツ→サッカー） ===== */
   const latestBox = document.getElementById('latest');
   if (latestBox) {
     // 解説ページがある回には「この回の解説を読む」を付ける
     const eps = fetch('data/episodes.json').then(r => r.json()).then(e => new Set((e.episodes || []).map(x => x.id))).catch(() => new Set());
     Promise.all([fetch('videos.json').then(r => r.json()), eps]).then(([d, has]) => {
-      latestBox.innerHTML = [['main', 'スポーツ編'], ['jiji', '時事・地域編']].map(([k, label]) => {
+      latestBox.innerHTML = [['jiji', '時事・地域編'], ['main', 'スポーツ編'], ['soccer', 'サッカー編']].map(([k, label]) => {
         const v = (d[k] || [])[0];
         if (!v) return '';
         const id = encodeURIComponent(v.id);
@@ -477,7 +461,7 @@
   {
     const hdrEl = document.getElementById('hdr');
     const popBox = document.getElementById('popular');
-    const CHL = { main: 'スポーツ編', jiji: '時事・地域編' };
+    const CHL = { jiji: '時事・地域編', main: 'スポーツ編', soccer: 'サッカー編' };
     const md = p => { const [, m, d] = (p || '').split('-'); return m ? `${+m}/${+d}` : ''; };
     Promise.all([fetch('videos.json').then(r => r.json()), fetch('data/notices.json').then(r => r.json()).catch(() => ({}))]).then(([d, nt]) => {
       const notes = (nt.notices || []).map(n => ({ ...n, notice: true }));
@@ -516,7 +500,7 @@
   {
     const list = document.getElementById('newsList');
     if (list) {
-      const CHL = { main: 'スポーツ編', jiji: '時事・地域編', notice: 'お知らせ' };
+      const CHL = { jiji: '時事・地域編', main: 'スポーツ編', soccer: 'サッカー編', notice: 'お知らせ' };
       const WD = '日月火水木金土';
       const PAGE = 30;
       const day = p => { const [y, m, d] = p.split('-').map(Number); return { y, m, d, w: WD[new Date(y, m - 1, d).getDay()] }; };

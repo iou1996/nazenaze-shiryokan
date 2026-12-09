@@ -9,7 +9,7 @@ import re
 from datetime import date
 
 BASE = "https://iou1996.github.io/nazenaze-shiryokan/"
-CHL = {"main": "スポーツ編", "jiji": "時事・地域編", "notice": "お知らせ"}
+CHL = {"jiji": "時事・地域編", "main": "スポーツ編", "soccer": "サッカー編", "notice": "お知らせ"}
 WD = "月火水木金土日"
 
 

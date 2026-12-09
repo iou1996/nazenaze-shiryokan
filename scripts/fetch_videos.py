@@ -7,9 +7,11 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
+# 並びは 時事 → スポーツ → サッカー（2026-12-09 本人「時事が実質的なメイン　スポーツが2番目　サッカーが3番目」）
 CHANNELS = {
-    "main": "UCb-sXnEYoj5ct9PKkdgUwsw",
     "jiji": "UC1-Dmk1fy6RNq1Ilp8UdqOQ",
+    "main": "UCb-sXnEYoj5ct9PKkdgUwsw",
+    "soccer": "UCsX367xoChUDtOED5wH4EPw",
 }
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015", "m": "http://search.yahoo.com/mrss/"}
 JST = timezone(timedelta(hours=9))

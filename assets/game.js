@@ -11,7 +11,11 @@
   };
   const FX = window.NZFX || { confetti() {}, burst() {}, float() {}, shake() {}, pop() {}, countUp(el, n) { el.textContent = n; }, combo() {} };
   const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const CH = { main: 'スポーツ編', jiji: '時事・地域編' };
+  // 並びは 時事 → スポーツ → サッカー（2026-12-09 本人「時事が実質的なメイン」）
+  const CH = { jiji: '時事・地域編', main: 'スポーツ編', soccer: 'サッカー編' };
+  const ORDER = Object.keys(CH);
+  // 次に遊ぶチャンネル（ORDER の並びで、ok(c) を満たす ch 以外の最初）
+  const nextCh = (ch, ok = () => true) => { const i = ORDER.indexOf(ch); for (let k = 1; k < ORDER.length; k++) { const c = ORDER[(i + k) % ORDER.length]; if (ok(c)) return c; } return null; };
   const PAGE_URL = (document.querySelector('link[rel=canonical]') || {}).href || location.href;
   const share = text => window.nzShareHTML ? window.nzShareHTML(text, PAGE_URL) : '';
   const yt = id => `https://www.youtube.com/watch?v=${encodeURIComponent(id)}`;
@@ -20,7 +24,7 @@
   /* 動画の題名（一覧用） */
   const TITLES = {};
   const titlesReady = fetch('videos.json').then(r => r.json()).then(d => {
-    for (const k of ['main', 'jiji', 'log']) (d[k] || []).forEach(v => { TITLES[v.id] = v.title; });
+    for (const k of [...ORDER, 'log']) (d[k] || []).forEach(v => { TITLES[v.id] = v.title; });
   }).catch(() => {});
 
   /* 動画の一覧の1行（○×つき） */
@@ -31,9 +35,9 @@
   /* ゲームの一覧（一覧ページ・各ページ下の「ほかのゲーム」で使う） */
   const GAMES = [
     { id: 'tabi', href: 'tabi.html', name: 'なぜなぜ日本一周（準備中）', img: 'images/chars/shima_pose2.png', desc: 'サイコロで日本地図をめぐるすごろくRPG。続きから遊べる', best: () => { const n = +(store.get('nz_tabi_best_all') || 0); return n ? `日本一周 ${n}日` : ''; } },
-    { id: 'run', href: 'run.html', name: '資料館ダッシュ', img: 'images/chars/kotoni_pose1.png', desc: '棚の間を走って「？」を集めよう', best: () => { const n = Math.max(+(store.get('nz_run_best_main') || store.get('nz_run_best') || 0), +(store.get('nz_run_best_jiji') || 0)); return n ? `最高 ${n}点` : ''; } },
-    { id: 'quiz', href: 'quiz.html', name: 'なぜなぜクイズ', img: face('kotoni', 4), desc: '動画で話した「なぜ？」を3択で。1回5問', best: () => { const n = Math.max(+(store.get('nz_quiz_best_main') || 0), +(store.get('nz_quiz_best_jiji') || 0)); return n ? `最高 ${n}問正解` : ''; } },
-    { id: 'daily', href: 'daily.html', name: '今日の1問', img: face('shima', 1), desc: '1日1問だけ。毎日つづけて記録をのばそう', best: () => { const n = Math.max(+(store.get('nz_daily_streak_main') || 0), +(store.get('nz_daily_streak_jiji') || 0)); return n ? `${n}日連続` : ''; } },
+    { id: 'run', href: 'run.html', name: '資料館ダッシュ', img: 'images/chars/kotoni_pose1.png', desc: '棚の間を走って「？」を集めよう', best: () => { const n = Math.max(+(store.get('nz_run_best_main') || store.get('nz_run_best') || 0), ...['jiji', 'soccer'].map(c => +(store.get('nz_run_best_' + c) || 0))); return n ? `最高 ${n}点` : ''; } },
+    { id: 'quiz', href: 'quiz.html', name: 'なぜなぜクイズ', img: face('kotoni', 4), desc: '動画で話した「なぜ？」を3択で。1回5問', best: () => { const n = Math.max(...ORDER.map(c => +(store.get('nz_quiz_best_' + c) || 0))); return n ? `最高 ${n}問正解` : ''; } },
+    { id: 'daily', href: 'daily.html', name: '今日の1問', img: face('shima', 1), desc: '1日1問だけ。毎日つづけて記録をのばそう', best: () => { const n = Math.max(...ORDER.map(c => +(store.get('nz_daily_streak_' + c) || 0))); return n ? `${n}日連続` : ''; } },
     { id: 'hit', href: 'hit.html', name: '反射ゲーム', img: face('shima', 2), desc: '出てきたシマ先生だけをタップ。30秒で何点とれる？', best: () => { const n = +(store.get('nz_hit_best') || 0); return n ? `最高 ${n}点` : ''; } },
   ];
   // 一覧ページ：自己ベストを出す
@@ -51,7 +55,7 @@
   const qBox = $('quizBox');
   if (qBox) {
     const ROUND = 5;
-    const quiz = { all: [], qs: [], i: 0, score: 0, ch: 'main', res: [], streak: 0 };
+    const quiz = { all: [], qs: [], i: 0, score: 0, ch: 'jiji', res: [], streak: 0 };
 
     const start = ch => {
       if (typeof ch === 'string') quiz.ch = ch;
@@ -104,7 +108,7 @@
       const key = 'nz_quiz_best_' + quiz.ch;
       const prev = +(store.get(key) || 0), best = Math.max(n, prev);
       store.set(key, best);
-      const other = quiz.ch === 'main' ? 'jiji' : 'main';
+      const other = nextCh(quiz.ch, c => quiz.all.some(q => q.channel === c));
       qBox.innerHTML = `
         <div class="q-end">
           <p class="q-result">${all}問中 <b id="qEndN">0</b>問 正解　${n > prev && prev ? '<span class="best">自己ベスト！</span>' : ''}<small class="q-best">${CH[quiz.ch]}の最高：${best}問</small></p>
@@ -114,24 +118,26 @@
           ${share(`なぜなぜクイズ（${CH[quiz.ch]}）で${all}問中${n}問正解しました！ #なぜなぜ資料館`)}
           <div class="q-next" style="justify-content:flex-start">
             <button class="btn solid" id="qAgain">もう1回やる <span class="arr">→</span></button>
-            <button class="btn" id="qOther">${CH[other]}で遊ぶ</button>
+            ${other ? `<button class="btn" id="qOther">${CH[other]}で遊ぶ</button>` : ''}
           </div>
         </div>`;
       FX.countUp($('qEndN'), n);
       if (n === all) FX.confetti(true); else if (n >= all - 1) FX.confetti(false);
       SFX(n >= all - 1 ? 'fanfare' : 'over');
       $('qAgain').addEventListener('click', () => start(quiz.ch));
-      $('qOther').addEventListener('click', () => start(other));
+      if (other) $('qOther').addEventListener('click', () => start(other));
       qBox.scrollIntoView({ behavior: 'smooth', block: 'start' });
     };
 
     fetch('data/quiz.json').then(r => r.json()).then(d => {
       quiz.all = (d.questions || []).filter(q => q.choices && q.choices.length === 3);
       if (!quiz.all.length) throw new Error('no questions');
-      const nM = quiz.all.filter(q => q.channel === 'main').length, nJ = quiz.all.filter(q => q.channel === 'jiji').length;
-      $('quizCount').textContent = `どちらで遊ぶ？　1回${ROUND}問です。`;
-      $('qcMain').textContent = `全${nM}問`; $('qcJiji').textContent = `全${nJ}問`;
-      document.querySelectorAll('.q-cat').forEach(b => { b.disabled = !quiz.all.some(q => q.channel === b.dataset.ch); });
+      $('quizCount').textContent = `どれで遊ぶ？　1回${ROUND}問です。`;
+      document.querySelectorAll('.q-cat').forEach(b => {
+        const n = quiz.all.filter(q => q.channel === b.dataset.ch).length;
+        const c = b.querySelector('.q-cnt'); if (c) c.textContent = n ? `全${n}問` : '準備中';
+        b.disabled = !n;
+      });
       const qs = new URLSearchParams(location.search);
       const want = qs.get('ch');   // quiz.html?ch=jiji で時事から
       const only = qs.get('v');    // quiz.html?v=動画ID で、その回の問題だけ（解説ページから）
@@ -142,7 +148,7 @@
     document.querySelectorAll('.q-cat').forEach(b => b.addEventListener('click', () => start(b.dataset.ch)));
   }
 
-  /* ===================== 今日の1問（スポーツ編・時事・地域編で1問ずつ） ===================== */
+  /* ===================== 今日の1問（チャンネルごとに1問ずつ） ===================== */
   const dBox = $('dailyBox');
   if (dBox) {
     // 日本時間の日付
@@ -154,8 +160,8 @@
     const done = c => { try { return JSON.parse(store.get(KEY(c, 'last')) || 'null'); } catch (e) { return null; } };
     const streakOf = c => +(store.get(KEY(c, 'streak')) || 0);
     let all = [];
-    let ch = new URLSearchParams(location.search).get('ch') || store.get('nz_daily_ch') || 'main';
-    if (!CH[ch]) ch = 'main';
+    let ch = new URLSearchParams(location.search).get('ch') || store.get('nz_daily_ch') || 'jiji';
+    if (!CH[ch]) ch = 'jiji';
     // 日付から決まる1問（毎日かわり、だれが開いても同じ問題）
     const pick = c => {
       const pool = all.filter(q => q.channel === c);
@@ -166,13 +172,13 @@
     const render = () => {
       store.set('nz_daily_ch', ch);
       const q = pick(ch);
-      const tabs = `<div class="d-tabs" role="tablist">${['main', 'jiji'].map(c => {
+      const tabs = `<div class="d-tabs" role="tablist">${ORDER.map(c => {
         const l = done(c), fin = l && l.date === today;
         return `<button class="d-tab ${c}${c === ch ? ' on' : ''}" role="tab" aria-selected="${c === ch}" data-ch="${c}">${CH[c]}${fin ? `<span class="d-fin">${l.ok ? '○' : '×'}</span>` : ''}</button>`;
       }).join('')}</div>`;
       if (!q) { dBox.innerHTML = tabs + '<p class="note">問題を準備中です。</p>'; bindTabs(); return; }
       const last = done(ch);
-      const other = ch === 'main' ? 'jiji' : 'main', ol = done(other);
+      const other = nextCh(ch, c => pick(c) && !((done(c) || {}).date === today)), ol = other ? done(other) : null;
       const result = (k, fresh) => {
         const ok = k === q.answer;
         if (fresh) {
@@ -190,7 +196,7 @@
           const n = +b.dataset.k;
           if (n === q.answer) b.classList.add('right'); else if (n === k) b.classList.add('wrong');
         });
-        const otherTodo = !(ol && ol.date === today);
+        const otherTodo = !!other && !(ol && ol.date === today);
         $('dAns').innerHTML = `
           <div class="talk shima ${fresh ? 'fx-in' : ''}"><img src="${face('shima', ok ? 2 : 6)}" alt="シマ先生"><p class="bubble">${ok ? '正解です。' : `おしい。正解は「${esc(q.choices[q.answer])}」です。`}${esc(q.explain)}</p></div>
           <div class="d-streak"><span class="flame">${ok ? '🔥' : '📚'}</span><span><b id="dS">${s}</b>日連続正解</span><small>${CH[ch]}の最高 ${store.get(KEY(ch, 'best')) || 0}日</small></div>

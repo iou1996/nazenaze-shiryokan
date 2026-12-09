@@ -101,8 +101,12 @@
 const SFX = n => { if (window.NZSFX) window.NZSFX.play(n); };
   const G = 2300, J1 = -820, J2 = -620, CEIL = 10;
   let st, last = 0, raf = 0, qs = [], qAll = [], TITLES = {};
-  const CHL = { main: 'スポーツ編', jiji: '時事・地域編' };
-  let CHN = store.get('nz_run_ch') === 'jiji' ? 'jiji' : 'main';
+  // 並びは 時事 → スポーツ → サッカー（2026-12-09）。はじめは時事
+  const CHL = { jiji: '時事・地域編', main: 'スポーツ編', soccer: 'サッカー編' };
+  const CHC = { jiji: '#86bde0', main: '#f2b64c', soccer: '#7fc49a' };
+  let CHN = CHL[store.get('nz_run_ch')] ? store.get('nz_run_ch') : 'jiji';
+  // 次に走るチャンネル（問題があるもの）
+  const otherCh = () => { const o = Object.keys(CHL), i = o.indexOf(CHN); for (let k = 1; k < o.length; k++) { const c = o[(i + k) % o.length]; if (!qAll.length || qAll.some(q => q.channel === c)) return c; } return o[(i + 1) % o.length]; };
   // 自己ベストはチャンネルごと（前の版の nz_run_best はスポーツ編として読む）
   // 遊び方：endless（どこまで走れるか）／ta（タイムアタック：ゲート5つを何秒で）
   let MODE = store.get('nz_run_mode') === 'ta' ? 'ta' : 'endless';
@@ -380,7 +384,7 @@ const SFX = n => { if (window.NZSFX) window.NZSFX.play(n); };
     const nd = need(), cs = nd > 5 ? 9 : 16, cg = nd > 5 ? 11 : 22, cy1 = nd > 5 ? 48 : 44;
     for (let i = 0; i < nd; i++) { cx.fillStyle = i < st.cards ? '#f2b64c' : 'rgba(255,240,215,.2)'; cx.fillRect(22 + i * cg, cy1, cs, cs); }
     cx.fillStyle = '#bfae95'; cx.font = '700 11px "Zen Kaku Gothic New", sans-serif'; cx.fillText('→ゲート', 134, 46);
-    cx.fillStyle = CHN === 'jiji' ? '#86bde0' : '#f2b64c'; cx.font = '700 10px "Zen Kaku Gothic New", sans-serif'; cx.fillText(CHL[CHN], 134, 60);
+    cx.fillStyle = CHC[CHN] || '#f2b64c'; cx.font = '700 10px "Zen Kaku Gothic New", sans-serif'; cx.fillText(CHL[CHN], 134, 60);
     if (st.shield) { cx.fillStyle = '#86bde0'; cx.font = f; cx.fillText('🛡', 190, 40); }
     if (st.msg) {
       cx.globalAlpha = Math.min(1, st.msg.life * 2); cx.textAlign = 'center'; cx.font = '800 22px "M PLUS Rounded 1c", sans-serif';
@@ -462,7 +466,7 @@ const SFX = n => { if (window.NZSFX) window.NZSFX.play(n); };
 
   /* ---------- 始める・終わる ---------- */
   function start(c) {
-    if (c === 'main' || c === 'jiji') { if (c !== CHN) qs = []; CHN = c; store.set('nz_run_ch', c); }
+    if (CHL[c]) { if (c !== CHN) qs = []; CHN = c; store.set('nz_run_ch', c); }
     fit(); reset();
     hideOv();
     last = performance.now();
@@ -489,12 +493,12 @@ const SFX = n => { if (window.NZSFX) window.NZSFX.play(n); };
         <div class="talk shima"><img src="${face('shima', f)}" alt="シマ先生"><p class="bubble">${msg}</p></div>
         <h3 class="q-vh">ゲートで出た問題の解説動画</h3><div class="q-vlist">${rows}</div>
         ${window.nzShareHTML ? window.nzShareHTML(`資料館ダッシュのタイムアタック（${CHL[CHN]}）で${fmt(t)}秒！ ゲート5つ、クイズ${okN}問正解 #なぜなぜ資料館`, URL_) : ''}
-        <div class="q-next" style="justify-content:flex-start"><button class="btn solid run-go" id="runAgain">もう1回 <span class="arr">→</span></button><button class="btn" id="runOther">${CHL[CHN === 'main' ? 'jiji' : 'main']}で走る</button></div></div>`, true);
+        <div class="q-next" style="justify-content:flex-start"><button class="btn solid run-go" id="runAgain">もう1回 <span class="arr">→</span></button><button class="btn" id="runOther">${CHL[otherCh()]}で走る</button></div></div>`, true);
     toGame();
     if (isBest && prev) FX.confetti(true); else if (okN === TA_GATES) FX.confetti(false);
     const again = document.getElementById('runAgain'), oth = document.getElementById('runOther');
     again.addEventListener('click', () => start(CHN));
-    oth.addEventListener('click', () => start(CHN === 'main' ? 'jiji' : 'main'));
+    { const oc = otherCh(); oth.addEventListener('click', () => start(oc)); }
     waitBtns([again, oth], 1000);
   }
   function over() {
@@ -516,19 +520,24 @@ const SFX = n => { if (window.NZSFX) window.NZSFX.play(n); };
         <div class="talk shima"><img src="${face('shima', f)}" alt="シマ先生"><p class="bubble">${msg}</p></div>
         ${rows ? `<h3 class="q-vh">ゲートで出た問題の解説動画</h3><div class="q-vlist">${rows}</div>` : ''}
         ${window.nzShareHTML ? window.nzShareHTML(`資料館ダッシュ（${CHL[CHN]}）で${s}点！ コトニちゃんと${Math.floor(st.dist)}m走りました #なぜなぜ資料館`, URL_) : ''}
-        <div class="q-next" style="justify-content:flex-start"><button class="btn solid" id="runAgain">もう1回 <span class="arr">→</span></button><button class="btn" id="runOther">${CHL[CHN === 'main' ? 'jiji' : 'main']}で走る</button></div></div>`, true);
+        <div class="q-next" style="justify-content:flex-start"><button class="btn solid" id="runAgain">もう1回 <span class="arr">→</span></button><button class="btn" id="runOther">${CHL[otherCh()]}で走る</button></div></div>`, true);
       FX.countUp(document.getElementById('runEndN'), s);
       if (s > prev && prev) { FX.confetti(true); SFX('fanfare'); }
       const again = document.getElementById('runAgain'), oth = document.getElementById('runOther');
       again.addEventListener('click', () => start(CHN));
-      oth.addEventListener('click', () => start(CHN === 'main' ? 'jiji' : 'main'));
+      { const oc = otherCh(); oth.addEventListener('click', () => start(oc)); }
       waitBtns([again, oth], 1000);
     }, 700);
   }
 
   /* ---------- 準備 ---------- */
-  fetch('data/quiz.json').then(r => r.json()).then(d => { qAll = (d.questions || []).filter(q => q.choices && q.choices.length === 3); }).catch(() => {});
-  fetch('videos.json').then(r => r.json()).then(d => { for (const k of ['main', 'jiji', 'log']) (d[k] || []).forEach(v => { TITLES[v.id] = v.title; }); }).catch(() => {});
+  fetch('data/quiz.json').then(r => r.json()).then(d => {
+    qAll = (d.questions || []).filter(q => q.choices && q.choices.length === 3);
+    // 問題がまだ無いチャンネル（始めたばかりのサッカー編など）は選べないようにする
+    document.querySelectorAll('[data-run-ch]').forEach(b => { if (!qAll.some(q => q.channel === b.dataset.runCh)) { b.disabled = true; b.textContent += '（準備中）'; } });
+    if (!qAll.some(q => q.channel === CHN)) CHN = 'jiji';
+  }).catch(() => {});
+  fetch('videos.json').then(r => r.json()).then(d => { for (const k of [...Object.keys(CHL), 'log']) (d[k] || []).forEach(v => { TITLES[v.id] = v.title; }); }).catch(() => {});
   fit();
   addEventListener('resize', fit);
   /* ---------- 全画面 ---------- */
@@ -575,8 +584,8 @@ const SFX = n => { if (window.NZSFX) window.NZSFX.play(n); };
   const bestLine = document.getElementById('runBestLine');
   const showBest = () => {
     if (!bestLine) return;
-    if (MODE === 'ta') { const m = taBest('main'), j = taBest('jiji'); bestLine.textContent = `最速タイム　スポーツ編 ${m ? fmt(m) + '秒' : 'まだ'} ／ 時事・地域編 ${j ? fmt(j) + '秒' : 'まだ'}`; }
-    else bestLine.textContent = `自己ベスト　スポーツ編 ${best('main')}点 ／ 時事・地域編 ${best('jiji')}点`;
+    if (MODE === 'ta') bestLine.textContent = '最速タイム　' + Object.keys(CHL).map(c => { const t = taBest(c); return `${CHL[c]} ${t ? fmt(t) + '秒' : 'まだ'}`; }).join(' ／ ');
+    else bestLine.textContent = '自己ベスト　' + Object.keys(CHL).map(c => `${CHL[c]} ${best(c)}点`).join(' ／ ');
   };
   ov.querySelectorAll('[data-run-mode]').forEach(b => {
     b.classList.toggle('on', b.dataset.runMode === MODE);

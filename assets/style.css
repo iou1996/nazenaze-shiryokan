@@ -11,6 +11,7 @@
     --amber-2: #ffd88a;
     --red: #e0533f;
     --blue: #86bde0;
+    --soccer: #7fc49a;   /* サッカー編（2026-12-09） */
     --paper: #f1e6cf;
     --ink: #1d150f;
     --radius: 24px;
@@ -995,3 +996,33 @@
   .latest-read { display: flex; align-items: center; justify-content: center; gap: 6px; padding: 10px 14px; border-radius: 14px; text-decoration: none; font-weight: 700; font-size: .9rem; color: var(--text); background: var(--surface); border: 1px solid var(--line-2); transition: border-color .2s, transform .2s var(--ease); }
   .latest-read:hover { border-color: var(--amber); transform: translateY(-2px); }
   .latest-read.jiji:hover { border-color: var(--blue); }
+  /* ===== サッカー編（2026-12-09 追加。.jiji の決まりをそのまま緑で） ===== */
+  .channel.soccer::before { background: radial-gradient(circle, rgba(127,196,154,.28), transparent 65%); }
+  .channel.soccer .tag { background: var(--soccer); }
+  .latest-card.soccer:hover { border-color: var(--soccer); }
+  .latest-card.soccer .tag { background: var(--soccer); }
+  .q-cat.soccer:hover:not(:disabled) { border-color: var(--soccer); }
+  .q-cat.soccer .tag { background: var(--soccer); }
+  .pop-card.soccer .tag { background: var(--soccer); }
+  .nl-tag.soccer { background: var(--soccer); }
+  .tl-tag.soccer { background: var(--soccer); }
+  .rd-card.soccer:hover { border-color: var(--soccer); }
+  .ny-ev.soccer::before { border-color: var(--soccer); }
+  .ny-ev.soccer time { color: var(--soccer); }
+  .d-tab.on.soccer { background: var(--soccer); border-color: var(--soccer); color: var(--ink); }
+  .btn.run-soccer { background: var(--soccer); border-color: var(--soccer); color: var(--ink); }
+  .latest-read.soccer:hover { border-color: var(--soccer); }
+  /* 3チャンネルを横に同じ幅で（2026-12-09 本人「対等に表示できるならなるべく対等に」） */
+  .channels { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  @media (max-width: 980px) { .channels { grid-template-columns: 1fr; } }
+  .latest { grid-template-columns: repeat(3, 1fr); max-width: 1160px; }
+  .latest-card { grid-template-columns: 1fr; align-items: start; }
+  @media (max-width: 760px) { .latest { grid-template-columns: 1fr; } .latest-card { grid-template-columns: 42% 1fr; align-items: center; } }
+  .q-pick { grid-template-columns: repeat(3, 1fr); }
+  @media (max-width: 720px) { .q-pick { grid-template-columns: 1fr; } }
+  .run-pick { grid-template-columns: repeat(3, 1fr); width: min(520px, 100%); }
+  @media (max-width: 400px) { .run-pick { grid-template-columns: repeat(3, 1fr); } .run-pick .btn { padding: 12px 4px; font-size: .82rem; } }
+  /* 今日の1問のタブは3つを1行に同じ幅で（2026-12-09） */
+  .d-tabs { display: grid !important; grid-template-columns: repeat(3, 1fr); }
+  .d-tab { justify-content: center; text-align: center; padding-left: 6px !important; padding-right: 6px !important; white-space: nowrap; }
+  @media (max-width: 420px) { .d-tabs { gap: 6px; } .d-tab { font-size: .74rem !important; letter-spacing: 0 !important; padding: 10px 2px !important; min-width: 0; } }

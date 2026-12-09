@@ -16,6 +16,7 @@
   --amber-2: #b47a22;
   --red: #b8382a;         /* 朱（ハンコ） */
   --blue: #2c5d80;        /* 藍（時事・地域編） */
+  --soccer: #2f6b45;      /* 深緑（サッカー編、2026-12-09） */
   --green: #2f7a4a;
   --paper: #fafbfc;
   --ink: #2a2017;
@@ -467,3 +468,13 @@ body.p-search .hdr-search { background: var(--ink); color: var(--paper); }
 .msum button.zero b { color: var(--ink); }
 .munis .mp h3 .rest { margin-left: 4px; }
 .munis .mp h3 .rest.zero { color: var(--ink); background: #f5b98a; padding: 0 5px; font-size: .78rem; }
+
+/* ---------- サッカー編（2026-12-09 追加。藍＝時事・朱＝スポーツと同じ重さで、深緑） ---------- */
+.btn.run-soccer { background: var(--soccer); border-color: var(--ink); color: var(--paper); box-shadow: 3px 3px 0 var(--ink); }
+.soccer .tag, .tag.soccer, .tl-tag.soccer, .nl-tag.soccer, .latest-card.soccer .tag, .pop-card.soccer .tag, .channel.soccer .tag, .q-cat.soccer .tag { color: var(--soccer) !important; }
+.latest-card.soccer, .pop-card.soccer, .rd-card.soccer, .nl-row.soccer { border-top-color: var(--soccer) !important; }
+.ny-ev.soccer time { color: var(--soccer); }
+.ny-ev.soccer::before { border-color: var(--soccer); }
+.d-tab.on.soccer { background: var(--soccer); color: var(--paper); border-color: var(--ink); }
+.run-wrap:not(.flow) .run-pick .btn.run-soccer { border-color: var(--paper); box-shadow: 3px 3px 0 #0e0a06; }
+.yg.soccer { border-top-color: var(--soccer); }
