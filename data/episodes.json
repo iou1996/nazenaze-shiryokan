@@ -136,6 +136,158 @@
 "published": "2026-12-09"
 },
 {
+"id": "zKxCKfDCskY",
+"channel": "main",
+"title": "なぜカブスは\"子熊\"？名付けたのは球団ではなく新聞だった　佐藤輝明・伊藤大海の新天地【MLB】",
+"lead": "この回は「シカゴの球団は、なぜカブス（子熊）なのか」に答えました。この名前を付けたのは球団ではなく、新聞です。新聞が若いチームを「若手たち」という意味で呼んだ名前を、球団とファンが120年以上守ってきた、というのが答えです。",
+"points": [
+{
+"h": "名前は新聞が付けていた",
+"t": "1870年代、この球団はホワイトストッキングス（白い靴下）と呼ばれていました。当時の球団名は、新聞が書いたあだ名でした。顔ぶれが変わるたびに呼び名も変わり、1890年からは子馬を意味するコルツ、1898年からは孤児たちを意味するオーファンズになりました。"
+},
+{
+"h": "昔の名前はライバルへ",
+"t": "1900年、シカゴにコミスキーがオーナーの新しい球団ができます。その球団が名乗ったのが、カブスがやめていたホワイトストッキングスでした。翌年、新聞が見出しでこれを縮めてホワイトソックスと書き、そちらが残りました。これも新聞が付けた名前です。"
+},
+{
+"h": "子熊が生まれた1行",
+"t": "1902年3月27日のシカゴ・デイリー・ニューズに「ザ・ニュー・カブス（新しいカブスたち）」という1行が出ます。研究者が最初の用例として挙げる記事ですが、署名はなく、当時この新聞にいた人は70年後の取材に、だれが思いついたか覚えていないと答えています。"
+},
+{
+"h": "カブは熊ではなく新人",
+"t": "この年に来たセレー監督が、チームを若い選手中心に入れかえました。当時の野球の世界で cub は若い選手を指す言葉です。辞書に出てくる最初の例は1530年で、意味は若いキツネでした。人に使うと未熟な新人のことで、新聞社も新米の記者をカブ・リポーターと呼んでいました。"
+},
+{
+"h": "答え：呼ばれて残った名前",
+"t": "1905年にはほとんどの新聞がカブスと書くようになり、1907年に監督のチャンスがカブス一本を求め、同じ年にワールドシリーズで優勝します。連覇した1908年のユニフォームに、ようやく子熊の絵が入りました。名前が先で、熊の絵はあとからです。"
+}
+],
+"timeline": [
+{
+"y": 1890,
+"text": "新聞がシカゴの球団をコルツ（子馬）と呼び始める"
+},
+{
+"y": 1902,
+"m": 3,
+"d": 27,
+"text": "シカゴ・デイリー・ニューズに「新しいカブスたち」の1行"
+},
+{
+"y": 1907,
+"text": "カブスがワールドシリーズで初優勝する"
+},
+{
+"y": 1908,
+"text": "連覇したカブスのユニフォームに子熊の絵が入る"
+},
+{
+"y": 1922,
+"text": "シカゴのフットボールのチームがベアーズを名乗る"
+},
+{
+"y": 1945,
+"m": 10,
+"d": 6,
+"text": "ワールドシリーズでヤギを連れた客が入場を断られる"
+},
+{
+"y": 1967,
+"m": 12,
+"d": 26,
+"text": "シカゴ・トリビューンに「ヤギの呪い」の言葉が出る"
+},
+{
+"y": 2016,
+"text": "カブスが108年ぶりにワールドシリーズで優勝する"
+}
+],
+"sources": [
+{
+"title": "How the Cubs got their name",
+"by": "MLB.com（Jordan Bastian）",
+"year": "2021",
+"url": "https://www.mlb.com/news/chicago-cubs-team-name-origin"
+},
+{
+"title": "The Evolution of Nicknames for the North Siders",
+"by": "SABR",
+"year": "2019",
+"url": "https://sabr.org/research/article/the-evolution-of-nicknames-for-the-north-siders/"
+},
+{
+"title": "Setting the Record Straight on Major League Team Nicknames",
+"by": "SABR（Ed Coen）",
+"year": "2019",
+"url": "https://sabr.org/journal/article/setting-the-record-straight-on-major-league-team-nicknames"
+},
+{
+"title": "ホワイトソックスの名前の歴史",
+"by": "MLB.com（Scott Merkin）",
+"year": "2021",
+"url": "https://www.mlb.com/news/chicago-white-sox-team-name-history"
+},
+{
+"title": "The Chicago White Sox of 1900",
+"by": "SABR",
+"url": "https://sabr.org/journal/article/the-chicago-white-sox-of-1900"
+},
+{
+"title": "Frank Selee（フランク・セレー監督）",
+"by": "SABR",
+"url": "https://sabr.org/bioproj/person/frank-selee/"
+},
+{
+"title": "cub（語の初出と意味）",
+"by": "Dictionary.com",
+"url": "https://www.dictionary.com/browse/cub"
+},
+{
+"title": "Baseball and Verse, From Tinker to Evers to Big Papi",
+"by": "Poetry Foundation",
+"url": "https://www.poetryfoundation.org/articles/68945/baseball-and-verse-from-tinker-to-evers-to-big-papi"
+},
+{
+"title": "Chicago Bears team history",
+"by": "Pro Football Hall of Fame",
+"url": "https://profootballhof.com/teams/chicago-bears/team-history"
+},
+{
+"title": "How did the Bears get their name?",
+"by": "WBEZ",
+"year": "2021",
+"url": "https://www.wbez.org/curious-city/2021/09/10/how-did-the-bears-get-the-name-monsters-of-the-midway"
+},
+{
+"title": "The Curse of the Billy Goat",
+"by": "SABR（Glen Sparks）",
+"url": "https://sabr.org/research/article/the-curse-of-the-billy-goat/"
+},
+{
+"title": "November 2, 2016: Cubs end World Series curse with thrilling Game 7 victory",
+"by": "SABR",
+"url": "https://sabr.org/gamesproj/game/november-2-2016-cubs-end-world-series-curse-with-thrilling-game-7-victory/"
+},
+{
+"title": "Game 7 delayed by rain entering 10th inning",
+"by": "MLB.com",
+"url": "https://www.mlb.com/news/game-7-delayed-by-rain-entering-10th-inning-c207537916"
+},
+{
+"title": "Chicago Cubs",
+"by": "Encyclopedia of Chicago",
+"url": "https://encyclopedia.chicagohistory.org/pages/121.html"
+},
+{
+"title": "カブスが佐藤輝明選手と6年契約を発表",
+"by": "MLB.com（Jordan Bastian）",
+"year": "2026",
+"url": "https://www.mlb.com/news/teruaki-sato-cubs-contract"
+}
+],
+"published": "2026-12-09"
+},
+{
 "id": "OE6LUlTKkQc",
 "channel": "jiji",
 "title": "グリーンピア津南はなぜ1億円で売られた？年金で建てたリゾートと50年前の場所選び【時事】",

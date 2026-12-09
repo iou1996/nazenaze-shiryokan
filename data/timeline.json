@@ -112,6 +112,12 @@
 "channel": "jiji"
 },
 {
+"y": 1890,
+"text": "新聞がシカゴの球団をコルツ（子馬）と呼び始める",
+"video": "zKxCKfDCskY",
+"channel": "main"
+},
+{
 "y": 1901,
 "text": "メジャーに「20秒で投げなければボール」の決まり",
 "video": "AawE8E3IyL0",
@@ -132,10 +138,30 @@
 "channel": "main"
 },
 {
+"y": 1902,
+"m": 3,
+"d": 27,
+"text": "シカゴ・デイリー・ニューズに「新しいカブスたち」の1行",
+"video": "zKxCKfDCskY",
+"channel": "main"
+},
+{
 "y": 1905,
 "text": "アルゼンチンのエストゥディアンテス・デ・ラ・プラタができる",
 "video": "r7V3T14p_n0",
 "channel": "soccer"
+},
+{
+"y": 1907,
+"text": "カブスがワールドシリーズで初優勝する",
+"video": "zKxCKfDCskY",
+"channel": "main"
+},
+{
+"y": 1908,
+"text": "連覇したカブスのユニフォームに子熊の絵が入る",
+"video": "zKxCKfDCskY",
+"channel": "main"
 },
 {
 "y": 1916,
@@ -173,6 +199,12 @@
 "y": 1922,
 "text": "ワールドシリーズ第2戦、「暗くなった」として引き分けに",
 "video": "j8cD3ifYkLQ",
+"channel": "main"
+},
+{
+"y": 1922,
+"text": "シカゴのフットボールのチームがベアーズを名乗る",
+"video": "zKxCKfDCskY",
 "channel": "main"
 },
 {
@@ -305,6 +337,14 @@
 "d": 12,
 "text": "フランクリン・ルーズベルト大統領が亡くなる",
 "video": "bnsArTrW42c",
+"channel": "main"
+},
+{
+"y": 1945,
+"m": 10,
+"d": 6,
+"text": "ワールドシリーズでヤギを連れた客が入場を断られる",
+"video": "zKxCKfDCskY",
 "channel": "main"
 },
 {
@@ -508,6 +548,14 @@
 "text": "住民基本台帳法ができる（はじめから公開原則）",
 "video": "1ZuZd4dm6PI",
 "channel": "jiji"
+},
+{
+"y": 1967,
+"m": 12,
+"d": 26,
+"text": "シカゴ・トリビューンに「ヤギの呪い」の言葉が出る",
+"video": "zKxCKfDCskY",
+"channel": "main"
 },
 {
 "y": 1968,
@@ -1748,6 +1796,12 @@
 "text": "余命7日の女の子をめぐるボードゲーム『命の砂時計』が発売される",
 "video": "kUq-M0iDhFY",
 "channel": "jiji"
+},
+{
+"y": 2016,
+"text": "カブスが108年ぶりにワールドシリーズで優勝する",
+"video": "zKxCKfDCskY",
+"channel": "main"
 },
 {
 "y": 2016,

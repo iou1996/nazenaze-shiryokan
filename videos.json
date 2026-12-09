@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-09 14:23",
+  "updated": "2026-12-10 00:30",
   "main": [
+    {
+      "id": "zKxCKfDCskY",
+      "url": "https://www.youtube.com/watch?v=zKxCKfDCskY",
+      "published": "2026-12-09",
+      "title": "なぜカブスは\"子熊\"？名付けたのは球団ではなく新聞だった　佐藤輝明・伊藤大海の新天地【MLB】"
+    },
     {
       "id": "gkd1RdjpSEc",
       "url": "https://www.youtube.com/watch?v=gkd1RdjpSEc",
@@ -358,6 +364,12 @@
   ],
   "news": [
     {
+      "id": "zKxCKfDCskY",
+      "title": "なぜカブスは\"子熊\"？名付けたのは球団ではなく新聞だった　佐藤輝明・伊藤大海の新天地【MLB】",
+      "channel": "main",
+      "published": "2026-12-09"
+    },
+    {
       "id": "r7V3T14p_n0",
       "title": "リベルタドーレス、ブラジル8連覇。代表は強いアルゼンチン、なぜクラブは勝てない？【サッカー】",
       "channel": "soccer",
@@ -368,12 +380,6 @@
       "title": "グリーンピア津南はなぜ1億円で売られた？年金で建てたリゾートと50年前の場所選び【時事】",
       "channel": "jiji",
       "published": "2026-12-06"
-    },
-    {
-      "id": "gkd1RdjpSEc",
-      "title": "【現地探訪】張本勲さんの東映、日本一の年に駒沢球場はもうなかった。なぜ？【プロ野球】",
-      "channel": "main",
-      "published": "2026-12-04"
     }
   ],
   "log": [
@@ -381,6 +387,12 @@
       "id": "r7V3T14p_n0",
       "title": "リベルタドーレス、ブラジル8連覇。代表は強いアルゼンチン、なぜクラブは勝てない？【サッカー】",
       "channel": "soccer",
+      "published": "2026-12-09"
+    },
+    {
+      "id": "zKxCKfDCskY",
+      "title": "なぜカブスは\"子熊\"？名付けたのは球団ではなく新聞だった　佐藤輝明・伊藤大海の新天地【MLB】",
+      "channel": "main",
       "published": "2026-12-09"
     },
     {
