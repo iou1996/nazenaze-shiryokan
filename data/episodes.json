@@ -1,6 +1,141 @@
 {
 "episodes": [
 {
+"id": "r7V3T14p_n0",
+"channel": "soccer",
+"title": "リベルタドーレス、ブラジル8連覇。代表は強いアルゼンチン、なぜクラブは勝てない？【サッカー】",
+"lead": "この回は「ワールドカップで優勝したアルゼンチンのクラブが、なぜ南米のクラブ大会リベルタドーレスで8年勝てないのか」に答えました。アルゼンチンは選手を育てる力があるのに、育った選手が若いうちにヨーロッパとブラジルへ出ていきます。ブラジルは売ったお金で南米の選手と監督を買う側に回れた、というのが答えです。",
+"points": [
+{
+"h": "8年続けてブラジルが優勝",
+"t": "リベルタドーレスは、南米のクラブの一番を決める大会で、1960年に始まりました。2019年から2026年まで、優勝は8年続けてブラジルのクラブです。アルゼンチンのクラブも決勝に3回来ていますが、3回とも負けました。ベスト8に残ったクラブの半分がブラジルだとしても、8年続けて勝つ見込みは256分の1（約0.4%）で、偶然ではまず起きない数字です。"
+},
+{
+"h": "代表の選手は、ほとんど外国のクラブに",
+"t": "2022年にワールドカップで優勝したアルゼンチン代表26人のうち、アルゼンチンのクラブにいた選手は1人だけでした。リーベルのマスタントゥオーノ選手は、17歳でレアル・マドリードへの移籍が決まりました。ペソの価値が下がり続けていて、選手は外でかせぎたく、クラブは外国に売ってユーロやドルを手に入れたいからです。"
+},
+{
+"h": "アルゼンチンの選手がブラジルへ",
+"t": "ブラジル1部の外国籍の選手は、2016年の53人から2026年は150人を超え、いちばん多いのはアルゼンチン人です。2026年の決勝で勝ったパルメイラスは、先発11人のうち7人が外国の選手で、そのうち3人がアルゼンチン人でした。8回の優勝のうち5回は、ポルトガル人の監督が率いています。"
+},
+{
+"h": "エストゥディアンテスの意地",
+"t": "2026年に決勝まで来たエストゥディアンテスは、選手の市場価値がリーベルの半分ほどのクラブです。準決勝ではフラメンゴの本拠地マラカナンで、40分以上を10人で戦い、キーパーのムスレラ選手がPK戦で3本止めました。決勝はパルメイラスに0対1で敗れました。"
+},
+{
+"h": "答え：ブラジルは買う側に回れた",
+"t": "南米のクラブは、どこも選手を売って成り立っています。その中でブラジルだけが、売ったお金で南米の選手とヨーロッパの監督を買い、勝てば賞金でまた買う、という回り方を作れました。アルゼンチンは、育てて売るところで終わっています。コトニちゃんの言葉では「育てた国より、買えた国が勝つ大会」です。"
+}
+],
+"timeline": [
+{
+"y": 1905,
+"text": "アルゼンチンのエストゥディアンテス・デ・ラ・プラタができる"
+},
+{
+"y": 1960,
+"text": "南米のクラブ大会コパ・リベルタドーレスが始まる"
+},
+{
+"y": 1968,
+"text": "エストゥディアンテスがマンチェスター・ユナイテッドを破り世界一に"
+},
+{
+"y": 2009,
+"text": "エストゥディアンテスがリベルタドーレスで4回目の優勝"
+},
+{
+"y": 2019,
+"text": "フラメンゴが優勝し、ブラジルのクラブの連覇が始まる"
+},
+{
+"y": 2022,
+"text": "アルゼンチン代表がワールドカップで優勝"
+},
+{
+"y": 2025,
+"text": "国別の優勝回数で、ブラジルがアルゼンチンに25対25で並ぶ"
+},
+{
+"y": 2026,
+"text": "パルメイラスがエストゥディアンテスに勝ち、ブラジルのクラブが8連覇"
+}
+],
+"sources": [
+{
+"title": "History（大会の歴史と名前）",
+"by": "CONMEBOL",
+"url": "https://www.conmebol.com/en/en/history/"
+},
+{
+"title": "ブラジルがアルゼンチンを抜き、最多優勝の国に",
+"by": "Telemundo",
+"url": "https://telemundo.com/deportes/deportes-noticias/brasil-supera-a-argentina-y-se-convierte-en-el-pais-con-mas-titulos-de-rcna611737"
+},
+{
+"title": "2026年 リベルタドーレス決勝",
+"by": "パルメイラス公式",
+"url": "https://www.palmeiras.com.br/jogo/?idjogo=5307"
+},
+{
+"title": "Libertadores domination: why Brazilian clubs are bossing the Copa",
+"by": "Planet Football",
+"year": "2021",
+"url": "https://www.planetfootball.com/in-depth/libertadores-domination-why-brazilian-clubs-are-bossing-the-copa"
+},
+{
+"title": "Monthly Report 95",
+"by": "CIES Football Observatory",
+"year": "2024",
+"url": "https://football-observatory.com/IMG/sites/mr/mr95/en/"
+},
+{
+"title": "2026年ワールドカップ アルゼンチン代表26人の所属",
+"by": "El Economista",
+"url": "https://eleconomista.com.ar/deportes/quien-es-quien-lista-argentina-mundial-2026-n95372"
+},
+{
+"title": "マスタントゥオーノ選手のレアル・マドリード移籍",
+"by": "ESPN",
+"url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/15299064/franco-mastantuono-fichaje-real-madrid-oficial-river"
+},
+{
+"title": "Brazil's football clubs dominate South America and the gap is getting bigger",
+"by": "Buenos Aires Times",
+"year": "2022",
+"url": "https://www.batimes.com.ar/news/sports/brazils-football-clubs-dominate-south-america-and-the-gap-is-getting-bigger.phtml"
+},
+{
+"title": "2016年 ブラジル1部の外国籍の選手",
+"by": "Lance",
+"url": "https://www.lance.com.br/brasileirao/argentina-pais-estrangeiros-com-mais-representantes-veja-lista-gringos-curiosidades.html"
+},
+{
+"title": "2026年 ブラジル1部は外国籍151人で開幕",
+"by": "O Liberal",
+"url": "https://www.oliberal.com/esportes/campeonato-brasileiro-inicia-edicao-de-2026-com-151-jogadores-estrangeiros-1.1077142"
+},
+{
+"title": "How Brazil is replacing young talent it loses to Europe",
+"by": "ESPN（ティム・ヴィッカリー）",
+"year": "2024",
+"url": "https://global.espn.com/football/story/_/id/39847067/conmebol-libertadores-preview-how-brazil-replacing-young-talent-loses-europe"
+},
+{
+"title": "ムスレラが3本止め、エストゥディアンテスがフラメンゴを破って決勝へ",
+"by": "Latin Times",
+"url": "https://www.latintimes.com/espanol/muslera-ataja-3-penales-estudiantes-elimino-al-flamengo-y-va-la-final-de-la-copa-libertadores-545495"
+},
+{
+"title": "ベロン会長インタビュー「アルゼンチンのサッカーの仕組みは行き詰まっている」",
+"by": "La Nación",
+"year": "2025",
+"url": "https://lanacion.com.ar/deportes/futbol/juan-sebastian-veron-a-fondo-queremos-crecer-y-el-sistema-del-futbol-argentino-esta-agotado-nid16012025"
+}
+],
+"published": "2026-12-09"
+},
+{
 "id": "OE6LUlTKkQc",
 "channel": "jiji",
 "title": "グリーンピア津南はなぜ1億円で売られた？年金で建てたリゾートと50年前の場所選び【時事】",
