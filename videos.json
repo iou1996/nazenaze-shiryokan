@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 16:34",
+  "updated": "2026-12-11 17:31",
   "main": [
     {
       "id": "zKxCKfDCskY",
@@ -178,6 +178,12 @@
   ],
   "jiji": [
     {
+      "id": "WYBYqyVIeiU",
+      "url": "https://www.youtube.com/watch?v=WYBYqyVIeiU",
+      "published": "2026-12-11",
+      "title": "北海道新幹線の札幌延伸、なぜ8年遅れ？2038年度末までかかる工区の事情【時事】"
+    },
+    {
       "id": "OE6LUlTKkQc",
       "url": "https://www.youtube.com/watch?v=OE6LUlTKkQc",
       "published": "2026-12-06",
@@ -342,11 +348,6 @@
   ],
   "popular": [
     {
-      "id": "hI0UEPL5nFg",
-      "title": "エスコンが来た北広島、人もお金も増えた？駅と人口と税金で答え合わせ【プロ野球・地域】",
-      "channel": "jiji"
-    },
-    {
       "id": "gkd1RdjpSEc",
       "title": "【現地探訪】張本勲さんの東映、日本一の年に駒沢球場はもうなかった。なぜ？【プロ野球】",
       "channel": "main"
@@ -360,14 +361,19 @@
       "id": "HjmTfcrn2qI",
       "title": "年俸調停、メジャーは640件で日本は7件。同じ制度がなぜ日本では使われない？【プロ野球・MLB】",
       "channel": "main"
+    },
+    {
+      "id": "5B4Rtf5kaTU",
+      "title": "芸備線をバスにしたら足は残る？国の案と、先にバスにした三江線の8年【時事】",
+      "channel": "jiji"
     }
   ],
   "news": [
     {
-      "id": "r7V3T14p_n0",
-      "title": "リベルタドーレス、ブラジル8連覇。代表は強いアルゼンチン、なぜクラブは勝てない？【サッカー】",
-      "channel": "soccer",
-      "published": "2026-12-09"
+      "id": "WYBYqyVIeiU",
+      "title": "北海道新幹線の札幌延伸、なぜ8年遅れ？2038年度末までかかる工区の事情【時事】",
+      "channel": "jiji",
+      "published": "2026-12-11"
     },
     {
       "id": "zKxCKfDCskY",
@@ -376,13 +382,19 @@
       "published": "2026-12-09"
     },
     {
-      "id": "OE6LUlTKkQc",
-      "title": "グリーンピア津南はなぜ1億円で売られた？年金で建てたリゾートと50年前の場所選び【時事】",
-      "channel": "jiji",
-      "published": "2026-12-06"
+      "id": "r7V3T14p_n0",
+      "title": "リベルタドーレス、ブラジル8連覇。代表は強いアルゼンチン、なぜクラブは勝てない？【サッカー】",
+      "channel": "soccer",
+      "published": "2026-12-09"
     }
   ],
   "log": [
+    {
+      "id": "WYBYqyVIeiU",
+      "title": "北海道新幹線の札幌延伸、なぜ8年遅れ？2038年度末までかかる工区の事情【時事】",
+      "channel": "jiji",
+      "published": "2026-12-11"
+    },
     {
       "id": "r7V3T14p_n0",
       "title": "リベルタドーレス、ブラジル8連覇。代表は強いアルゼンチン、なぜクラブは勝てない？【サッカー】",
