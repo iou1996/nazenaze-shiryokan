@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 00:30",
+  "updated": "2026-12-12 16:37",
   "main": [
     {
       "id": "zKxCKfDCskY",
@@ -376,15 +376,15 @@
       "published": "2026-12-11"
     },
     {
-      "id": "zKxCKfDCskY",
-      "title": "なぜカブスは\"子熊\"？名付けたのは球団ではなく新聞だった　佐藤輝明・伊藤大海の新天地【MLB】",
-      "channel": "main",
-      "published": "2026-12-09"
-    },
-    {
       "id": "r7V3T14p_n0",
       "title": "リベルタドーレス、ブラジル8連覇。代表は強いアルゼンチン、なぜクラブは勝てない？【サッカー】",
       "channel": "soccer",
+      "published": "2026-12-09"
+    },
+    {
+      "id": "zKxCKfDCskY",
+      "title": "なぜカブスは\"子熊\"？名付けたのは球団ではなく新聞だった　佐藤輝明・伊藤大海の新天地【MLB】",
+      "channel": "main",
       "published": "2026-12-09"
     }
   ],
@@ -739,6 +739,12 @@
     }
   ],
   "soccer": [
+    {
+      "id": "KXRZz5SwDEs",
+      "url": "https://www.youtube.com/watch?v=KXRZz5SwDEs",
+      "published": "",
+      "title": "観光地ヴェネツィアのサッカークラブ、なぜ島のスタジアムを出る？セリエAに残れるか【サッカー】"
+    },
     {
       "id": "r7V3T14p_n0",
       "url": "https://www.youtube.com/watch?v=r7V3T14p_n0",
