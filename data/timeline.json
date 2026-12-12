@@ -113,6 +113,12 @@
 },
 {
 "y": 1890,
+"text": "メジャーのガイドが、多く投げた投手に勝ちを付けると定める",
+"video": "wgHsmLr6OxU",
+"channel": "main"
+},
+{
+"y": 1890,
 "text": "新聞がシカゴの球団をコルツ（子馬）と呼び始める",
 "video": "zKxCKfDCskY",
 "channel": "main"
@@ -153,6 +159,12 @@
 },
 {
 "y": 1907,
+"text": "ヴェネツィアのサッカークラブができる",
+"video": "KXRZz5SwDEs",
+"channel": "soccer"
+},
+{
+"y": 1907,
 "text": "カブスがワールドシリーズで初優勝する",
 "video": "zKxCKfDCskY",
 "channel": "main"
@@ -164,9 +176,29 @@
 "channel": "main"
 },
 {
+"y": 1913,
+"text": "スタジアムのペンツォができる",
+"video": "KXRZz5SwDEs",
+"channel": "soccer"
+},
+{
+"y": 1914,
+"m": 9,
+"d": 19,
+"text": "フェデラル・リーグで、1球も投げずに勝ち投手になった先発が出る",
+"video": "wgHsmLr6OxU",
+"channel": "main"
+},
+{
 "y": 1916,
 "text": "クリーブランドの球団が袖に背番号を付ける",
 "video": "pduWqLeQuhc",
+"channel": "main"
+},
+{
+"y": 1916,
+"text": "ナショナル・リーグの書記長が「試合の前半」の通達を記録員に出す",
+"video": "wgHsmLr6OxU",
 "channel": "main"
 },
 {
@@ -238,6 +270,12 @@
 "channel": "main"
 },
 {
+"y": 1927,
+"text": "アメリカン・リーグの会長が交代し、勝ち投手の最低が4回になる",
+"video": "wgHsmLr6OxU",
+"channel": "main"
+},
+{
 "y": 1928,
 "m": 12,
 "d": 12,
@@ -264,6 +302,12 @@
 "text": "ア・リーグが背番号を全球団に義務づけ、固定に",
 "video": "pduWqLeQuhc",
 "channel": "main"
+},
+{
+"y": 1933,
+"text": "ヴェネツィア本島とイタリア本土をつなぐ車の橋ができる",
+"video": "KXRZz5SwDEs",
+"channel": "soccer"
 },
 {
 "y": 1935,
@@ -302,6 +346,12 @@
 "text": "米子と大阪を結ぶ航空路線ができる",
 "video": "DLQXzVG6JfI",
 "channel": "jiji"
+},
+{
+"y": 1939,
+"text": "巨人のスタルヒン投手が42勝する",
+"video": "wgHsmLr6OxU",
+"channel": "main"
 },
 {
 "y": 1939,
@@ -384,6 +434,12 @@
 "y": 1950,
 "text": "広島カープができる。1年目は41勝96敗",
 "video": "coCFQUTw_Y8",
+"channel": "main"
+},
+{
+"y": 1950,
+"text": "メジャーの公式記録員5人が「先発は5回」で合意する",
+"video": "wgHsmLr6OxU",
 "channel": "main"
 },
 {
@@ -501,6 +557,12 @@
 "channel": "main"
 },
 {
+"y": 1961,
+"text": "西鉄の稲尾投手が78試合404回を投げ42勝する",
+"video": "wgHsmLr6OxU",
+"channel": "main"
+},
+{
 "y": 1962,
 "text": "国鉄が浮いて走る鉄道の研究を始める",
 "video": "8QJ2oEr5LYM",
@@ -510,6 +572,14 @@
 "y": 1962,
 "text": "東映が借りた神宮を本拠地にして日本一になった",
 "video": "gkd1RdjpSEc",
+"channel": "main"
+},
+{
+"y": 1962,
+"m": 3,
+"d": 30,
+"text": "コミッショナーの裁定で、スタルヒン投手の記録が42勝に戻る",
+"video": "wgHsmLr6OxU",
 "channel": "main"
 },
 {
@@ -1537,6 +1607,12 @@
 },
 {
 "y": 2009,
+"text": "FCヴェネツィアが2回めの破産で、当時5部のセリエDへ落ちる",
+"video": "KXRZz5SwDEs",
+"channel": "soccer"
+},
+{
+"y": 2009,
 "text": "エストゥディアンテスがリベルタドーレスで4回目の優勝",
 "video": "r7V3T14p_n0",
 "channel": "soccer"
@@ -1583,6 +1659,12 @@
 "text": "韓国の共同募金会で幹部の募金の流用が分かる",
 "video": "ZnS325xCVng",
 "channel": "jiji"
+},
+{
+"y": 2011,
+"text": "ユヴェントスが自分たちのスタジアムに移る",
+"video": "KXRZz5SwDEs",
+"channel": "soccer"
 },
 {
 "y": 2011,
@@ -1760,6 +1842,12 @@
 "text": "サウジアラビア中心の連合軍がイエメンへの空爆を始める",
 "video": "J83cs36oS2s",
 "channel": "jiji"
+},
+{
+"y": 2015,
+"text": "3回めの破産のあと、アメリカの投資家たちがFCヴェネツィアを買い取る",
+"video": "KXRZz5SwDEs",
+"channel": "soccer"
 },
 {
 "y": 2015,
@@ -2041,6 +2129,12 @@
 "text": "総務省の調査で、睡眠がいちばん長いのは青森県の8時間8分",
 "video": "kSADf4Vx2kk",
 "channel": "jiji"
+},
+{
+"y": 2021,
+"text": "FCヴェネツィアがセリエAに上がる",
+"video": "KXRZz5SwDEs",
+"channel": "soccer"
 },
 {
 "y": 2021,
@@ -2736,6 +2830,14 @@
 "text": "東京都が東京アプリの代理申請を認めると発表",
 "video": "YOgnf4eU1eo",
 "channel": "jiji"
+},
+{
+"y": 2026,
+"m": 10,
+"d": 26,
+"text": "新スタジアムを40年運営する契約を、市とFCヴェネツィアが結ぶ",
+"video": "KXRZz5SwDEs",
+"channel": "soccer"
 },
 {
 "y": 2026,

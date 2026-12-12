@@ -1,6 +1,297 @@
 {
 "episodes": [
 {
+"id": "KXRZz5SwDEs",
+"channel": "soccer",
+"title": "観光地ヴェネツィアのサッカークラブ、なぜ島のスタジアムを出る？セリエAに残れるか【サッカー】",
+"lead": "この回は「FCヴェネツィアは、どう生まれ変わるのか」に答えました。船で行く島のスタジアムは町の顔ですが、持ち主は市で、広げることもできません。答えは、イタリア本土に40年自分たちで回せる家を持つことです。",
+"points": [
+{
+"h": "船で行くスタジアム",
+"t": "ヴェネツィアの本島はおよそ550平方キロメートルの潟に浮かび、町の中は車が入れません。スタジアムのペンツォは本島の東のはし、サンテレナにあって、水上バスで15分から30分で着きます。相手チームのサポーターには専用の船が出て、途中でサン・マルコにも止まります。"
+},
+{
+"h": "クラブの側から見ると困る",
+"t": "ペンツォができたのは1913年で、席は1万2,000ほど、まわりは運河と家なので広げられません。駐車場もなく、まわりの町から来ると2時間かかることもあります。2021年にセリエAへ上がったときは3か月ほどでスタンドを3つ作り直し、2022年からのシーズンにはピッチに水がたまって試合の開始が遅れました。"
+},
+{
+"h": "イタリア本土に引っ越す",
+"t": "ヴェネツィア市の人口はおよそ25万人で、その7割はイタリア本土に住み、昔からの島の町に住むのはおよそ4万8,500人です。新しいスタジアムはマルコ・ポーロ空港から2キロたらずのテッセラに建ち、席はおよそ1万8,500、駐車場も作ります。2026年10月26日に市とクラブが契約を結び、建てるのは市、クラブが40年借りて運営します。"
+},
+{
+"h": "10年で3回つぶれた",
+"t": "このクラブは2005年・2009年・2015年と会社がつぶれ、2回めと3回めはアマチュアのセリエDからの出直しでした。2015年にアメリカの投資家たちが買い取り、6年でセリエAへ戻ります。2026年5月にはこのシーズンの資金集めで1億ユーロを集めたと発表し、使い道に新しいスタジアムが挙がっています。"
+},
+{
+"h": "答え：自分たちの家を持つこと",
+"t": "シマ先生の見方では、生まれ変わりとは自分の家を持つことです。島のスタジアムは町の顔ですが、持ち主は市で、3回つぶれたクラブには腰をすえる家がありませんでした。セリエAに残れるかは1月の補強しだいで、2026年12月7日にサッスオーロに2対1で勝って勝ち点10の17位、残り24試合で24点のペースを落とさないことが課題です。"
+}
+],
+"timeline": [
+{
+"y": 1907,
+"text": "ヴェネツィアのサッカークラブができる"
+},
+{
+"y": 1913,
+"text": "スタジアムのペンツォができる"
+},
+{
+"y": 1933,
+"text": "ヴェネツィア本島とイタリア本土をつなぐ車の橋ができる"
+},
+{
+"y": 2009,
+"text": "FCヴェネツィアが2回めの破産で、当時5部のセリエDへ落ちる"
+},
+{
+"y": 2011,
+"text": "ユヴェントスが自分たちのスタジアムに移る"
+},
+{
+"y": 2015,
+"text": "3回めの破産のあと、アメリカの投資家たちがFCヴェネツィアを買い取る"
+},
+{
+"y": 2021,
+"text": "FCヴェネツィアがセリエAに上がる"
+},
+{
+"y": 2026,
+"m": 10,
+"d": 26,
+"text": "新スタジアムを40年運営する契約を、市とFCヴェネツィアが結ぶ"
+}
+],
+"sources": [
+{
+"title": "クラブの歴史",
+"by": "FCヴェネツィア公式",
+"url": "https://en.veneziafc.it/club/history"
+},
+{
+"title": "スタディオ・ペンツォ",
+"by": "FCヴェネツィア公式",
+"url": "https://www.veneziafc.it/en/stadiopenzo"
+},
+{
+"title": "新スタジアムの管理契約（2026年10月26日）",
+"by": "FCヴェネツィア公式",
+"year": "2026",
+"url": "https://en.veneziafc.it/news/venezia-fc-and-the-city-of-venice-sign-the-concession-agreement-for-the-management-of-the-new-stadium"
+},
+{
+"title": "新しい出資と1億ユーロの資金集め（2026年5月7日）",
+"by": "FCヴェネツィア公式",
+"year": "2026",
+"url": "https://veneziafc.it/en/news/drake-brings-together-new-ownership-as-venezia-fc-announces-strategic-investment-from-tim-leiweke-and-francesca-bodie-as-part-of-eur100-million-fund-raise-during-2025-26-season"
+},
+{
+"title": "大運河の昇格パレード（2026年5月9日）",
+"by": "Corriere dello Sport",
+"year": "2026",
+"url": "https://www.corrieredellosport.it/news/calcio/serie-b/venezia/2026/05/09-148511801/il_venezia_torna_in_serie_a_e_festeggia_sul_canal_grande_il_corteo_speciale_sull_acqua"
+},
+{
+"title": "ペンツォとセリエA",
+"by": "Il Post",
+"year": "2021",
+"url": "https://www.ilpost.it/2021/09/20/venezia-penzo-serie-a-calcio/"
+},
+{
+"title": "欧州の新スタジアム226とイタリアの6つ",
+"by": "TMW（Tuttomercatoweb）",
+"url": "https://www.tuttomercatoweb.com/serie-a/in-europa-226-nuovi-stadi-dal-2007-in-italia-solo-sei-in-a-eta-media-56-anni-2130289"
+},
+{
+"title": "入島料のしくみ",
+"by": "Sky TG24",
+"year": "2026",
+"url": "https://tg24.sky.it/economia/2026/04/04/nuovo-contributo-accesso-venezia-come-funziona"
+},
+{
+"title": "旧市街の人口",
+"by": "Espansione TV",
+"year": "2024",
+"url": "https://espansionetv.it/2025/01/06/ancora-in-calo-nel-2024-residenti-a-venezia-sono-48-500"
+},
+{
+"title": "2015年の再出発",
+"by": "Calcio e Finanza",
+"year": "2015",
+"url": "https://www.calcioefinanza.it/2015/10/09/venezia-fc-si-riparte-dalla-d-tacopina-riporteremo-il-club-in-serie-a/"
+},
+{
+"title": "2026-27年のユニフォームとNOCTA",
+"by": "Football Italia",
+"url": "https://football-italia.net/venezia-unveil-new-2026-27-shirt-design-drake/"
+},
+{
+"title": "ストロッパ監督の解任",
+"by": "TMW（Tuttomercatoweb）",
+"url": "https://www.tuttomercatoweb.com/serie-a/venezia-perde-tempo-comunicato-ufficiale-esonero-stroppa-2282790"
+},
+{
+"title": "ニコラ監督と1月の補強",
+"by": "TMW（Tuttomercatoweb）",
+"url": "https://www.tuttomercatoweb.com/serie-a/venezia-davide-nicola-mosse-mercato-gennaio-2291563"
+}
+],
+"published": "2026-12-12"
+},
+{
+"id": "wgHsmLr6OxU",
+"channel": "main",
+"title": "なぜ勝ち投手は「5回」？決めたのは1950年の記録員5人、理由はどこにもなかった【プロ野球・MLB】",
+"lead": "この回は「なぜ先発は5回を投げないと勝ち投手になれないのか」に答えました。5回という線を決めたのは、1950年1月にメジャーの公式記録員5人が結んだ合意です。ただ、なぜ5回なのかという理由は、論文にも規則にも書かれていませんでした。",
+"points": [
+{
+"h": "勝ち投手の決まりは3つ",
+"t": "先発が勝ち投手になるには、5回を投げ終える、そのときチームが勝っている、そのリードを最後まで守る、の3つがそろう必要があります。雨などで5回で終わった試合は、先発は4回でよいことになっています。先発が5回未満で降りた試合では、記録員がいちばん効果的だった救援投手を選びます。"
+},
+{
+"h": "最初から5回ではなかった",
+"t": "投手に勝ちを付けようと考えたのは1880年代の野球記者で、1890年のガイドでは、多くの回を投げたほうに勝ちを付けていました。1916年にナショナル・リーグの書記長が「試合の前半を投げていなければ勝ちにしない」と通達を出しますが、アメリカン・リーグは従いませんでした。1923年、アメリカン・リーグで5回の目安が守られたのは1割もありません。"
+},
+{
+"h": "1950年、記録員5人の合意",
+"t": "1949年7月にコミッショナーが公式記録員の委員会をつくり、1950年1月半ばに委員5人が「先発は5回」で合意しました。委員長はニューヨーク・タイムズの記者で、当時は新聞記者が公式記録員を務めていました。同じ年に規則書が10章に組み直され、「先発は5回」は第10章に入ります。"
+},
+{
+"h": "日本では42勝がもめた",
+"t": "日本で公認野球規則が初めて出たのは1956年で、戦前は記録員の判断で勝ち投手を決めていました。1939年のスタルヒン投手の42勝は、戦後の見直しで2試合を外されて40勝に減ります。1961年に稲尾投手が42勝すると、1962年3月30日にコミッショナーが当時の記録員の判断を尊重して42勝へ戻し、いまもNPBの記録は42勝の2人が並んでいます。"
+},
+{
+"h": "答え：理由は書かれていない",
+"t": "決めた経緯を書いた論文にも規則にも、5回にした理由は書かれていません。それでも2026年のメジャーでは、5回の前に降りた先発が2010年の15%から32%へ増え、先発の半分近くが5回のすぐ前と後ろで降りています。投手の力を測る数字としては勝ち星はもう記念品ですが、数え方が同じだから昔の記録と並べられる、というのがシマ先生の見方です。"
+}
+],
+"timeline": [
+{
+"y": 1890,
+"text": "メジャーのガイドが、多く投げた投手に勝ちを付けると定める"
+},
+{
+"y": 1914,
+"m": 9,
+"d": 19,
+"text": "フェデラル・リーグで、1球も投げずに勝ち投手になった先発が出る"
+},
+{
+"y": 1916,
+"text": "ナショナル・リーグの書記長が「試合の前半」の通達を記録員に出す"
+},
+{
+"y": 1927,
+"text": "アメリカン・リーグの会長が交代し、勝ち投手の最低が4回になる"
+},
+{
+"y": 1939,
+"text": "巨人のスタルヒン投手が42勝する"
+},
+{
+"y": 1950,
+"text": "メジャーの公式記録員5人が「先発は5回」で合意する"
+},
+{
+"y": 1961,
+"text": "西鉄の稲尾投手が78試合404回を投げ42勝する"
+},
+{
+"y": 1962,
+"m": 3,
+"d": 30,
+"text": "コミッショナーの裁定で、スタルヒン投手の記録が42勝に戻る"
+}
+],
+"sources": [
+{
+"title": "Origin of the Modern Pitching Win",
+"by": "SABR（Vaccaro）",
+"url": "https://sabr.org/journal/article/origin-of-the-modern-pitching-win/"
+},
+{
+"title": "Winning Pitcher: Starting Pitchers' Wins of Less Than Five Innings",
+"by": "SABR（Luebbers）",
+"url": "https://sabr.org/journal/article/winning-pitcher-luebbers-starting-pitchers-wins-of-less-than-five-innings/"
+},
+{
+"title": "記録の規則の年ごとの改正（1950年から）",
+"by": "Retrosheet",
+"url": "https://retrosheet.org/rules/ScoringRulesYearbyYear1950-.pdf"
+},
+{
+"title": "菅谷齊さんのコラム",
+"by": "東京プロ野球記者OBクラブ",
+"url": "https://tokyo-proyakyukisya-obclub.jp/archives/1473"
+},
+{
+"title": "記録員コラム：公認野球規則のはじまり",
+"by": "NPB",
+"url": "https://npb.jp/news/detail/20200228_03.html"
+},
+{
+"title": "記録員コラム：勝利投手の決まり",
+"by": "NPB",
+"url": "https://npb.jp/news/detail/20170627_04.html"
+},
+{
+"title": "歴代最高記録　シーズン勝利",
+"by": "NPB",
+"url": "https://npb.jp/bis/history/ssp_w.html"
+},
+{
+"title": "稲尾和久投手の1961年",
+"by": "Number Web",
+"url": "https://number.bunshun.jp/articles/-/854561?page=4"
+},
+{
+"title": "2026年 沢村賞",
+"by": "NPB",
+"year": "2026",
+"url": "https://npb.jp/award/2026/shosawa.html"
+},
+{
+"title": "2026年の沢村賞の選考",
+"by": "デイリースポーツ",
+"year": "2026",
+"url": "https://www.daily.co.jp/tigers/2026/10/27/0020970666.shtml"
+},
+{
+"title": "沢村賞の基準の変更",
+"by": "デイリースポーツ",
+"year": "2025",
+"url": "https://www.daily.co.jp/baseball/2025/10/27/0019638397.shtml"
+},
+{
+"title": "先発に6回を求める案",
+"by": "ESPN",
+"year": "2024",
+"url": "https://global.espn.com/mlb/story/_/id/40847173/mlb-rule-changes-2024-six-inning-starting-pitcher-injuries-tommy-john"
+},
+{
+"title": "アトランティック・リーグの試み",
+"by": "ESPN",
+"url": "https://www.espn.com/mlb/story/_/id/33510179/mlb-tweaking-double-hook-dh-rules-trial-atlantic-league"
+},
+{
+"title": "シャーザー投手の案",
+"by": "Sports Illustrated",
+"url": "https://www.si.com/mlb/save-starting-pitching-max-scherzer-radical-rules-change"
+},
+{
+"title": "メジャーの先発の回数・割合・勝ち・防御率の集計元",
+"by": "MLB Stats API（メジャー公式の記録）",
+"url": "https://statsapi.mlb.com/"
+},
+{
+"title": "プロ野球記録大鑑",
+"by": "宇佐美徹也"
+}
+],
+"published": "2026-12-12"
+},
+{
 "id": "WYBYqyVIeiU",
 "channel": "jiji",
 "title": "北海道新幹線の札幌延伸、なぜ8年遅れ？2038年度末までかかる工区の事情【時事】",
