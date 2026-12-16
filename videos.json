@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 16:59",
+  "updated": "2026-12-16 18:10",
   "main": [
     {
       "id": "wgHsmLr6OxU",
@@ -186,7 +186,7 @@
     {
       "id": "GHLrZDMpgRY",
       "url": "https://www.youtube.com/watch?v=GHLrZDMpgRY",
-      "published": "",
+      "published": "2026-12-16",
       "title": "トキエアはどうなる？乗る人は増えたのに民事再生　ホリエモンが来ても足りなかった「後ろ盾」【時事】"
     },
     {
@@ -382,6 +382,12 @@
   ],
   "news": [
     {
+      "id": "GHLrZDMpgRY",
+      "title": "トキエアはどうなる？乗る人は増えたのに民事再生　ホリエモンが来ても足りなかった「後ろ盾」【時事】",
+      "channel": "jiji",
+      "published": "2026-12-16"
+    },
+    {
       "id": "wgHsmLr6OxU",
       "title": "なぜ勝ち投手は「5回」？決めたのは1950年の記録員5人、理由はどこにもなかった【プロ野球・MLB】",
       "channel": "main",
@@ -392,15 +398,15 @@
       "title": "観光地ヴェネツィアのサッカークラブ、なぜ島のスタジアムを出る？セリエAに残れるか【サッカー】",
       "channel": "soccer",
       "published": "2026-12-12"
-    },
-    {
-      "id": "WYBYqyVIeiU",
-      "title": "北海道新幹線の札幌延伸、なぜ8年遅れ？2038年度末までかかる工区の事情【時事】",
-      "channel": "jiji",
-      "published": "2026-12-11"
     }
   ],
   "log": [
+    {
+      "id": "GHLrZDMpgRY",
+      "title": "トキエアはどうなる？乗る人は増えたのに民事再生　ホリエモンが来ても足りなかった「後ろ盾」【時事】",
+      "channel": "jiji",
+      "published": "2026-12-16"
+    },
     {
       "id": "wgHsmLr6OxU",
       "title": "なぜ勝ち投手は「5回」？決めたのは1950年の記録員5人、理由はどこにもなかった【プロ野球・MLB】",
