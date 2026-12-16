@@ -1,6 +1,179 @@
 {
 "episodes": [
 {
+"id": "GHLrZDMpgRY",
+"channel": "jiji",
+"title": "トキエアはどうなる？乗る人は増えたのに民事再生　ホリエモンが来ても足りなかった「後ろ盾」【時事】",
+"lead": "新潟のトキエアは、乗る人が1年で2割以上増えたのに、2026年12月15日に民事再生を申し立てました。決算や国内外の似た会社とくらべて、足りなかったのはお客さんではなく、苦しいときも支え続ける「後ろ盾」だった、と答えました。",
+"points": [
+{
+"h": "乗る人は増えたのに民事再生",
+"t": "トキエアは、乗る人が1年で約2万人増え、席の埋まる割合も6割まで来ていました。それでも2026年12月15日、民事再生を申し立てました。会社を続けながら借金の返し方を決め直す手続きで、飛行機は全便いつもどおり飛んでいます。"
+},
+{
+"h": "100円の売上に316円",
+"t": "2026年3月までの1年、売上は約12億円、かかったお金は約37億円でした。持ち物を全部売っても借金が残る「債務超過」で、新潟県からも11億6千万円を借りていました。"
+},
+{
+"h": "満席でも届かない固定費",
+"t": "飛ばなくてもかかる固定費は、1年で約32億円でした。6割埋まって12億円なら、満席でも約20億円で、いまの便の数では届きません。機体が3機しかなく、1機止まるだけで欠航が続いたことも重荷でした。"
+},
+{
+"h": "続いた会社には支える相手",
+"t": "北海道エアシステムにはJALと北海道、韓国の済州航空には大企業と地元が出資していました。イギリスのローガンエアには政府との契約や郵便の仕事があります。トキエアは売上の9割以上が運賃で、ひとりで背負っていました。"
+},
+{
+"h": "答え：まず、お金を出す相手",
+"t": "シマ先生の答えは、トキエアが飛び続けるのに要るのは、まずお金を出す相手だ、ということです。お客さんを増やすことはもうやっています。足りないのは、売上が今の3倍近くに届くまで、手を引かずに支える相手です。"
+}
+],
+"timeline": [
+{
+"y": 2002,
+"text": "北海道のAIRDOが民事再生を申し立てる"
+},
+{
+"y": 2005,
+"text": "韓国初の格安航空会社・漢城航空が飛びはじめる"
+},
+{
+"y": 2008,
+"text": "韓国の漢城航空が運航を止める"
+},
+{
+"y": 2015,
+"m": 1,
+"text": "スカイマークが民事再生を申し立てる（負債約710億円）"
+},
+{
+"y": 2020,
+"text": "新潟の航空会社トキエアができる"
+},
+{
+"y": 2024,
+"m": 1,
+"text": "トキエアが最初の便を新潟から丘珠へ飛ばす"
+},
+{
+"y": 2025,
+"m": 10,
+"text": "堀江貴文さんがトキエアの取締役になる"
+},
+{
+"y": 2026,
+"m": 12,
+"d": 15,
+"text": "トキエアが民事再生の手続きを申し立てる"
+}
+],
+"sources": [
+{
+"title": "トキエア お知らせ（民事再生手続開始の申立て）",
+"by": "トキエア",
+"year": "2026",
+"url": "https://tokiair.com/news/7459/"
+},
+{
+"title": "トキエアの民事再生",
+"by": "TRAICY",
+"year": "2026",
+"url": "https://www.traicy.com/posts/20261215396475/"
+},
+{
+"title": "トキエアの民事再生を伝える記事",
+"by": "日本経済新聞",
+"year": "2026",
+"url": "https://www.nikkei.com/article/DGXZQOCC14B5R0U6A211C2000000/"
+},
+{
+"title": "トキエアを伝える記事",
+"by": "新潟日報",
+"year": "2026",
+"url": "https://www.niigata-nippo.co.jp/articles/-/961332"
+},
+{
+"title": "トキエアの民事再生を伝える記事",
+"by": "時事通信",
+"year": "2026",
+"url": "https://jiji.com/jc/article?g=eco&k=2026121500662"
+},
+{
+"title": "新潟空港の利用状況",
+"by": "新潟県",
+"url": "https://www.pref.niigata.lg.jp/sec/kuko/20260501kuukouriyoujyoukyou.html"
+},
+{
+"title": "新潟空港の路線",
+"by": "新潟県",
+"year": "2026",
+"url": "https://www.pref.niigata.lg.jp/uploaded/attachment/499199.pdf"
+},
+{
+"title": "トキエアの戦略",
+"by": "Business Insider Japan",
+"year": "2025",
+"url": "https://www.businessinsider.jp/article/2510-tokiair-strategy/"
+},
+{
+"title": "トキエア",
+"by": "Aviation Wire",
+"url": "https://www.aviationwire.jp/archives/314924"
+},
+{
+"title": "ANAHD、エア・ドゥとソラシドエアを完全子会社化へ",
+"by": "Aviation Wire",
+"url": "https://www.aviationwire.jp/archives/353251"
+},
+{
+"title": "ANAと北海道国際航空の業務提携",
+"by": "全日本空輸",
+"year": "2002",
+"url": "https://www.ana.co.jp/pr/02-0709/02_airdo_01.html"
+},
+{
+"title": "北海道国際航空の再生計画",
+"by": "国土交通省",
+"year": "2002",
+"url": "https://www.mlit.go.jp/kisha/kisha02/12/121106_.html"
+},
+{
+"title": "スカイマークの再生",
+"by": "トラベルボイス",
+"year": "2015",
+"url": "https://www.travelvoice.jp/20150805-48171"
+},
+{
+"title": "スカイマークの便数",
+"by": "トラベル Watch",
+"year": "2015",
+"url": "https://travel.watch.impress.co.jp/docs/news/20150821_717260.html"
+},
+{
+"title": "フジドリームエアラインズと鈴与",
+"by": "tabiris",
+"url": "https://tabiris.com/archives/sky-fda"
+},
+{
+"title": "2025 Aviation Bankruptcy Update",
+"by": "Holland & Knight",
+"year": "2026",
+"url": "https://www.hklaw.com/en/insights/publications/2026/02/2025-aviation-bankruptcy-update"
+},
+{
+"title": "民事再生の手続き",
+"by": "裁判所",
+"url": "https://www.courts.go.jp/saiban/syurui/hasan/index.html"
+},
+{
+"title": "The potential of turboprops for reducing aviation fuel consumption",
+"by": "Ryerson & Hansen（Transportation Research Part D）",
+"year": "2010",
+"url": "https://its.berkeley.edu/publications/potential-turboprops-reducing-aviation-fuel-consumption"
+}
+],
+"published": "2026-12-16"
+},
+{
 "id": "KXRZz5SwDEs",
 "channel": "soccer",
 "title": "観光地ヴェネツィアのサッカークラブ、なぜ島のスタジアムを出る？セリエAに残れるか【サッカー】",
