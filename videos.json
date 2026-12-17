@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 10:23",
+  "updated": "2026-12-18 04:40",
   "main": [
     {
       "id": "wgHsmLr6OxU",
@@ -382,6 +382,12 @@
   ],
   "news": [
     {
+      "id": "K1b_ICkjULM",
+      "title": "レッドブル・ザルツブルクはなぜ一強ではなくなった？南野・ハーランドがいたクラブが3年優勝なし【サッカー】",
+      "channel": "soccer",
+      "published": "2026-12-17"
+    },
+    {
       "id": "GHLrZDMpgRY",
       "title": "トキエアはどうなる？乗る人は増えたのに民事再生　ホリエモンが来ても足りなかった「後ろ盾」【時事】",
       "channel": "jiji",
@@ -392,15 +398,15 @@
       "title": "なぜ勝ち投手は「5回」？決めたのは1950年の記録員5人、理由はどこにもなかった【プロ野球・MLB】",
       "channel": "main",
       "published": "2026-12-12"
-    },
-    {
-      "id": "KXRZz5SwDEs",
-      "title": "観光地ヴェネツィアのサッカークラブ、なぜ島のスタジアムを出る？セリエAに残れるか【サッカー】",
-      "channel": "soccer",
-      "published": "2026-12-12"
     }
   ],
   "log": [
+    {
+      "id": "K1b_ICkjULM",
+      "title": "レッドブル・ザルツブルクはなぜ一強ではなくなった？南野・ハーランドがいたクラブが3年優勝なし【サッカー】",
+      "channel": "soccer",
+      "published": "2026-12-17"
+    },
     {
       "id": "GHLrZDMpgRY",
       "title": "トキエアはどうなる？乗る人は増えたのに民事再生　ホリエモンが来ても足りなかった「後ろ盾」【時事】",
@@ -781,6 +787,12 @@
     }
   ],
   "soccer": [
+    {
+      "id": "K1b_ICkjULM",
+      "url": "https://www.youtube.com/watch?v=K1b_ICkjULM",
+      "published": "2026-12-17",
+      "title": "レッドブル・ザルツブルクはなぜ一強ではなくなった？南野・ハーランドがいたクラブが3年優勝なし【サッカー】"
+    },
     {
       "id": "KXRZz5SwDEs",
       "url": "https://www.youtube.com/watch?v=KXRZz5SwDEs",
