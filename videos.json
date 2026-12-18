@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-18 08:33",
+  "updated": "2026-12-19 04:40",
   "main": [
+    {
+      "id": "vAwP6MMClBw",
+      "url": "https://www.youtube.com/watch?v=vAwP6MMClBw",
+      "published": "2026-12-18",
+      "title": "自分の記録が抜かれる日、衣笠祥雄は球場にいた。カル・リプケンと休まなかった2人【プロ野球・MLB】"
+    },
     {
       "id": "wgHsmLr6OxU",
       "url": "https://www.youtube.com/watch?v=wgHsmLr6OxU",
@@ -174,15 +180,15 @@
       "url": "https://www.youtube.com/watch?v=VW8JoGDPAJY",
       "published": "2026-10-19",
       "title": "44年ぶりワールドシリーズ！なぜブルワーズはリーグを移った？【MLB】"
-    },
-    {
-      "id": "OQp0bJRDWeM",
-      "url": "https://www.youtube.com/watch?v=OQp0bJRDWeM",
-      "published": "2026-10-18",
-      "title": "なぜ近鉄は1つも負けずに優勝を逃したのか？伝説の10.19、川崎球場の2試合【プロ野球】"
     }
   ],
   "jiji": [
+    {
+      "id": "-e1aVm7D_xA",
+      "url": "https://www.youtube.com/watch?v=-e1aVm7D_xA",
+      "published": "2026-12-18",
+      "title": "いわき市はなぜ14市町村で合併した？炭鉱の町が石炭の次を取りに行った1966年"
+    },
     {
       "id": "GHLrZDMpgRY",
       "url": "https://www.youtube.com/watch?v=GHLrZDMpgRY",
@@ -382,25 +388,37 @@
   ],
   "news": [
     {
+      "id": "-e1aVm7D_xA",
+      "title": "いわき市はなぜ14市町村で合併した？炭鉱の町が石炭の次を取りに行った1966年",
+      "channel": "jiji",
+      "published": "2026-12-18"
+    },
+    {
+      "id": "vAwP6MMClBw",
+      "title": "自分の記録が抜かれる日、衣笠祥雄は球場にいた。カル・リプケンと休まなかった2人【プロ野球・MLB】",
+      "channel": "main",
+      "published": "2026-12-18"
+    },
+    {
       "id": "K1b_ICkjULM",
       "title": "レッドブル・ザルツブルクはなぜ一強ではなくなった？南野・ハーランドがいたクラブが3年優勝なし【サッカー】",
       "channel": "soccer",
       "published": "2026-12-17"
-    },
-    {
-      "id": "GHLrZDMpgRY",
-      "title": "トキエアはどうなる？乗る人は増えたのに民事再生　ホリエモンが来ても足りなかった「後ろ盾」【時事】",
-      "channel": "jiji",
-      "published": "2026-12-16"
-    },
-    {
-      "id": "wgHsmLr6OxU",
-      "title": "なぜ勝ち投手は「5回」？決めたのは1950年の記録員5人、理由はどこにもなかった【プロ野球・MLB】",
-      "channel": "main",
-      "published": "2026-12-12"
     }
   ],
   "log": [
+    {
+      "id": "-e1aVm7D_xA",
+      "title": "いわき市はなぜ14市町村で合併した？炭鉱の町が石炭の次を取りに行った1966年",
+      "channel": "jiji",
+      "published": "2026-12-18"
+    },
+    {
+      "id": "vAwP6MMClBw",
+      "title": "自分の記録が抜かれる日、衣笠祥雄は球場にいた。カル・リプケンと休まなかった2人【プロ野球・MLB】",
+      "channel": "main",
+      "published": "2026-12-18"
+    },
     {
       "id": "K1b_ICkjULM",
       "title": "レッドブル・ザルツブルクはなぜ一強ではなくなった？南野・ハーランドがいたクラブが3年優勝なし【サッカー】",
