@@ -329,6 +329,12 @@
 },
 {
 "y": 1933,
+"text": "地元クラブのアウストリア・ザルツブルクができた",
+"video": "K1b_ICkjULM",
+"channel": "soccer"
+},
+{
+"y": 1933,
 "text": "ヴェネツィア本島とイタリア本土をつなぐ車の橋ができる",
 "video": "KXRZz5SwDEs",
 "channel": "soccer"
@@ -406,6 +412,13 @@
 "channel": "main"
 },
 {
+"y": 1942,
+"m": 12,
+"text": "入山採炭と湯本町が坑内の湯を町へ送る協定を結んだ",
+"video": "-e1aVm7D_xA",
+"channel": "jiji"
+},
+{
 "y": 1945,
 "m": 4,
 "d": 12,
@@ -471,6 +484,12 @@
 "text": "松竹ロビンスの小西得郎監督が胴上げ。プロ野球で初めてとされる",
 "video": "xEbL1BaO7Ic",
 "channel": "main"
+},
+{
+"y": 1951,
+"text": "いわきを中心に83の炭鉱が動いていた",
+"video": "-e1aVm7D_xA",
+"channel": "jiji"
 },
 {
 "y": 1951,
@@ -588,6 +607,12 @@
 },
 {
 "y": 1962,
+"text": "いわき地区が国の産炭地域に指定された",
+"video": "-e1aVm7D_xA",
+"channel": "jiji"
+},
+{
+"y": 1962,
 "text": "国鉄が浮いて走る鉄道の研究を始める",
 "video": "8QJ2oEr5LYM",
 "channel": "jiji"
@@ -614,6 +639,14 @@
 },
 {
 "y": 1964,
+"m": 3,
+"d": 3,
+"text": "常磐・郡山地区が新産業都市に指定された",
+"video": "-e1aVm7D_xA",
+"channel": "jiji"
+},
+{
+"y": 1964,
 "m": 10,
 "text": "東京オリンピックで駒沢が4競技の会場になった",
 "video": "gkd1RdjpSEc",
@@ -636,6 +669,14 @@
 "text": "ブレーブスがミルウォーキーからアトランタへ移る",
 "video": "VW8JoGDPAJY",
 "channel": "main"
+},
+{
+"y": 1966,
+"m": 10,
+"d": 1,
+"text": "14市町村の対等合併でいわき市ができた",
+"video": "-e1aVm7D_xA",
+"channel": "jiji"
 },
 {
 "y": 1967,
@@ -700,6 +741,22 @@
 "text": "シアトル・パイロッツがミルウォーキーへ移りブルワーズに",
 "video": "VW8JoGDPAJY",
 "channel": "main"
+},
+{
+"y": 1970,
+"m": 10,
+"d": 19,
+"text": "衣笠祥雄さんの連続試合出場が始まった",
+"video": "vAwP6MMClBw",
+"channel": "main"
+},
+{
+"y": 1971,
+"m": 4,
+"d": 29,
+"text": "磐城礦業所が閉山し4,702人が職を離れた",
+"video": "-e1aVm7D_xA",
+"channel": "jiji"
 },
 {
 "y": 1972,
@@ -796,6 +853,12 @@
 },
 {
 "y": 1976,
+"text": "いわきの坑内掘りが終わった",
+"video": "-e1aVm7D_xA",
+"channel": "jiji"
+},
+{
+"y": 1976,
 "text": "日本シリーズ第6戦、巨人が0対7から8対7でサヨナラ勝ち",
 "video": "bnsArTrW42c",
 "channel": "main"
@@ -834,6 +897,14 @@
 "channel": "main"
 },
 {
+"y": 1979,
+"m": 8,
+"d": 1,
+"text": "衣笠祥雄さんが死球で左の肩甲骨にひびが入った",
+"video": "vAwP6MMClBw",
+"channel": "main"
+},
+{
 "y": 1980,
 "text": "Lakoff と Johnson が著書で「時間はお金」のたとえを指摘する",
 "video": "kUq-M0iDhFY",
@@ -867,6 +938,14 @@
 "y": 1982,
 "text": "落合博満選手、28歳で1回目の三冠王をとる",
 "video": "YIjYMYX11pQ",
+"channel": "main"
+},
+{
+"y": 1982,
+"m": 5,
+"d": 30,
+"text": "カル・リプケンさんの連続試合出場が始まった",
+"video": "vAwP6MMClBw",
 "channel": "main"
 },
 {
@@ -967,6 +1046,14 @@
 "d": 26,
 "text": "落合選手が中日と契約、日本人選手で初めて年俸1億円をこえる",
 "video": "YIjYMYX11pQ",
+"channel": "main"
+},
+{
+"y": 1987,
+"m": 6,
+"d": 13,
+"text": "衣笠祥雄さんが2131試合でゲーリッグさんを超えた",
+"video": "vAwP6MMClBw",
 "channel": "main"
 },
 {
@@ -1177,6 +1264,14 @@
 "channel": "main"
 },
 {
+"y": 1995,
+"m": 9,
+"d": 6,
+"text": "リプケンさんが2131試合でゲーリッグさんを超えた",
+"video": "vAwP6MMClBw",
+"channel": "main"
+},
+{
 "y": 1996,
 "text": "オリックス、巨人を破り日本一（主力はイチロー選手）",
 "video": "4890HltKZM4",
@@ -1199,6 +1294,14 @@
 "text": "広島市との混同を避けるため、北広島市が発足した",
 "video": "hI0UEPL5nFg",
 "channel": "jiji"
+},
+{
+"y": 1996,
+"m": 6,
+"d": 13,
+"text": "リプケンさんが2215試合で衣笠祥雄さんに並んだ",
+"video": "vAwP6MMClBw",
+"channel": "main"
 },
 {
 "y": 1996,
@@ -1248,6 +1351,14 @@
 "y": 1998,
 "text": "ブルワーズ、ナショナル・リーグへ移る",
 "video": "VW8JoGDPAJY",
+"channel": "main"
+},
+{
+"y": 1998,
+"m": 9,
+"d": 20,
+"text": "リプケンさんが自ら外れ連続2632試合で止まった",
+"video": "vAwP6MMClBw",
 "channel": "main"
 },
 {
@@ -1502,6 +1613,12 @@
 },
 {
 "y": 2005,
+"text": "レッドブルがクラブを買い取り色が赤と白になった",
+"video": "K1b_ICkjULM",
+"channel": "soccer"
+},
+{
+"y": 2005,
 "text": "ピアジンスキーが振り逃げで一塁へ、ホワイトソックスがサヨナラ勝ち",
 "video": "qrkjF9BKU74",
 "channel": "main"
@@ -1523,6 +1640,12 @@
 "m": 9,
 "text": "津南町が国からグリーンピア津南を引き取った",
 "video": "OE6LUlTKkQc",
+"channel": "jiji"
+},
+{
+"y": 2006,
+"text": "夕張市が財政破綻を表明した",
+"video": "-e1aVm7D_xA",
 "channel": "jiji"
 },
 {
@@ -1699,6 +1822,12 @@
 },
 {
 "y": 2010,
+"text": "紫のアウストリア・ザルツブルクが3部まで上がった",
+"video": "K1b_ICkjULM",
+"channel": "soccer"
+},
+{
+"y": 2010,
 "text": "16の研究・約138万人をまとめた、短い睡眠と死亡の論文が出る",
 "video": "kSADf4Vx2kk",
 "channel": "jiji"
@@ -1762,6 +1891,13 @@
 "text": "アップルのスティーブ・ジョブズ氏がCEOを辞任した",
 "video": "yMl116R2olg",
 "channel": "jiji"
+},
+{
+"y": 2011,
+"m": 11,
+"text": "2人が東北の被災地で子どもたちに野球を教えた",
+"video": "vAwP6MMClBw",
+"channel": "main"
 },
 {
 "y": 2011,
@@ -1909,6 +2045,12 @@
 "text": "サウジアラビア中心の連合軍がイエメンへの空爆を始める",
 "video": "J83cs36oS2s",
 "channel": "jiji"
+},
+{
+"y": 2015,
+"text": "紫のアウストリア・ザルツブルクが2部まで上がった",
+"video": "K1b_ICkjULM",
+"channel": "soccer"
 },
 {
 "y": 2015,
@@ -2431,6 +2573,14 @@
 "channel": "main"
 },
 {
+"y": 2023,
+"m": 9,
+"d": 26,
+"text": "紫と赤のザルツブルクがカップ戦で初めて対戦した",
+"video": "K1b_ICkjULM",
+"channel": "soccer"
+},
+{
 "y": 2024,
 "text": "富山と山陰の21社がジェイキャスに5億円ほど出資",
 "video": "DLQXzVG6JfI",
@@ -2490,6 +2640,14 @@
 "text": "建設の仕事にも残業時間の上限規制が入る",
 "video": "WYBYqyVIeiU",
 "channel": "jiji"
+},
+{
+"y": 2024,
+"m": 5,
+"d": 19,
+"text": "レッドブル・ザルツブルクが7対1で勝ち優勝を逃した",
+"video": "K1b_ICkjULM",
+"channel": "soccer"
 },
 {
 "y": 2024,
@@ -2636,6 +2794,14 @@
 "text": "テジェス選手がマリナーズを解雇されレンジャーズへ",
 "video": "bKBMciK7L00",
 "channel": "main"
+},
+{
+"y": 2025,
+"m": 6,
+"d": 7,
+"text": "紫のアウストリア・ザルツブルクが2部に昇格した",
+"video": "K1b_ICkjULM",
+"channel": "soccer"
 },
 {
 "y": 2025,
@@ -3001,6 +3167,14 @@
 "text": "アジアカップの延期が発表される",
 "video": "J83cs36oS2s",
 "channel": "jiji"
+},
+{
+"y": 2026,
+"m": 11,
+"d": 6,
+"text": "紫のファン4,000人以上がレッドブルの本拠地に集まった",
+"video": "K1b_ICkjULM",
+"channel": "soccer"
 },
 {
 "y": 2026,

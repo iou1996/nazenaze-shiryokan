@@ -1,6 +1,486 @@
 {
 "episodes": [
 {
+"id": "-e1aVm7D_xA",
+"channel": "jiji",
+"title": "いわき市はなぜ14市町村で合併した？炭鉱の町が石炭の次を取りに行った1966年",
+"lead": "福島県のいわき市は、1966年に14の市町村が1つになってできた、当時日本でいちばん広い市でした。同じ石炭の町でも、1960年の人口を100とすると2020年のいわきは96、北海道の夕張は7です。この差がどこから来たのかを、合併のねらいからたどります。",
+"points": [
+{
+"h": "本州最大の炭田があった",
+"t": "いわきを含む一帯は常磐炭田と呼ばれ、本州でいちばん石炭が埋まっていた所です。茨城県日立市のあたりから福島県富岡町まで、炭鉱が130余りありました。市の資料では1951年に83の炭鉱が動いていて、働く人は2万2千人あまりです。"
+},
+{
+"h": "温泉と石炭が同じ地下に",
+"t": "湯本は古くからの温泉町で、同じ地面の下に石炭がありました。深く掘ると湯が坑内に流れこみ、町の旅館の温泉が止まります。1942年に炭鉱の会社と湯本町が協定を結び、坑内から出た湯を管で町へ送ることにしました。市の記念誌はこれを「対立から共存へ」と書いています。"
+},
+{
+"h": "石油に押されて小さい炭鉱から閉山",
+"t": "昭和30年代に、エネルギーの主役が石炭から石油へ移ります。常磐の石炭は層が薄く、坑道が低く、温泉の熱で暑いという弱みもありました。炭鉱の数は1951年の83から1960年には33に減り、1962年には国の産炭地域に指定されています。"
+},
+{
+"h": "合併を動かしたのは炭鉱と組合",
+"t": "1964年、いわきのあたりは郡山と組んで新産業都市の指定を受けます。国が見ていたのは小名浜の港でしたが、法律の23条は指定された地域に合併で規模を整えるよう求めていました。指定と合併を動かした中心は炭鉱と労働組合だった、と澤口恵一さんの論文は書いています。"
+},
+{
+"h": "答え：石炭の次を取りに行った",
+"t": "いわき市の資料は、石炭に代わる新産業を育てることが急務だったので新産業都市の指定を受け、その遂行のために14市町村が合併した、と書いています。いちばん大きい磐城礦業所が閉まるのは5年後の1971年ですが、小さい炭鉱は1955年ごろから閉まり続けていました。次の仕事を作ったのは炭鉱の会社、人を受け止めたのは広い市。この2つがそろっていた合併です。"
+}
+],
+"timeline": [
+{
+"y": 1942,
+"m": 12,
+"text": "入山採炭と湯本町が坑内の湯を町へ送る協定を結んだ"
+},
+{
+"y": 1951,
+"text": "いわきを中心に83の炭鉱が動いていた"
+},
+{
+"y": 1962,
+"text": "いわき地区が国の産炭地域に指定された"
+},
+{
+"y": 1964,
+"m": 3,
+"d": 3,
+"text": "常磐・郡山地区が新産業都市に指定された"
+},
+{
+"y": 1966,
+"m": 10,
+"d": 1,
+"text": "14市町村の対等合併でいわき市ができた"
+},
+{
+"y": 1971,
+"m": 4,
+"d": 29,
+"text": "磐城礦業所が閉山し4,702人が職を離れた"
+},
+{
+"y": 1976,
+"text": "いわきの坑内掘りが終わった"
+},
+{
+"y": 2006,
+"text": "夕張市が財政破綻を表明した"
+}
+],
+"sources": [
+{
+"title": "いわき市の歩み",
+"by": "いわき市",
+"url": "https://www.city.iwaki.lg.jp/www/contents/1001000004062/simple/iwaki-history.pdf"
+},
+{
+"title": "いわき市 市制施行50周年記念誌",
+"by": "いわき市",
+"url": "https://www.city.iwaki.lg.jp/50syunenkinenshi.pdf"
+},
+{
+"title": "石炭産業の衰退と漸次的撤退の戦略：常磐炭田の事例から",
+"by": "澤口恵一（大正大學研究紀要96輯）",
+"year": "2011",
+"url": "https://tais.repo.nii.ac.jp/record/52/files/%E6%BE%A4%E5%8F%A3%E6%81%B5%E4%B8%80%E3%80%8C%E7%9F%B3%E7%82%AD%E7%94%A3%E6%A5%AD%E3%81%AE%E8%A1%B0%E9%80%80%E3%81%A8%E6%BC%B8%E6%AC%A1%E7%9A%84%E6%92%A4%E9%80%80%E3%81%AE%E6%88%A6%E7%95%A5%EF%BC%8D%E5%B8%B8%E7%A3%90%E7%82%AD%E7%94%B0%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%8B%E3%82%89%EF%BC%8D%E3%80%8D.pdf"
+},
+{
+"title": "磐城礦業所の閉山についての論文",
+"by": "嶋崎尚子（早稲田大学リポジトリ）",
+"year": "2004",
+"url": "https://waseda.repo.nii.ac.jp/record/2010/files/80992_49.pdf"
+},
+{
+"title": "産業政策の中のいわき（下）",
+"by": "土谷幸久（いわき明星大学大学院人文学研究科紀要14号）",
+"year": "2017",
+"url": "https://isu.repo.nii.ac.jp/record/49/files/2017_14kiyou_03_%E5%9C%9F%E8%B0%B7%E5%B9%B8%E4%B9%85.pdf"
+},
+{
+"title": "新産業都市建設促進法（昭和37年法律第117号）",
+"by": "衆議院",
+"url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04019620510117.htm"
+},
+{
+"title": "郡山市の合併",
+"by": "郡山市",
+"url": "https://www.city.koriyama.lg.jp/uploaded/attachment/90671.pdf"
+},
+{
+"title": "スパリゾートハワイアンズ 沿革",
+"by": "常磐興産",
+"url": "http://www.hawaiians.co.jp/corporate/history/"
+},
+{
+"title": "令和7年国勢調査 速報（いわき市の人口）",
+"by": "いわき市",
+"url": "https://www.city.iwaki.lg.jp/www/contents/1779171020308/files/r7sokuhou_gaiyou.pdf"
+},
+{
+"title": "人口推移",
+"by": "夕張市",
+"url": "https://www.city.yubari.lg.jp/uploaded/attachment/6651.pdf"
+},
+{
+"title": "夕張市 人口ビジョン",
+"by": "夕張市",
+"url": "https://www.city.yubari.lg.jp/uploaded/attachment/6788.pdf"
+},
+{
+"title": "夕張市の借金の返済についての記事",
+"by": "北海道新聞",
+"url": "https://www.hokkaido-np.co.jp/article/1282497/"
+},
+{
+"title": "産業基盤弱体後の地域振興に関する研究──旧産炭地 筑豊地域を対象に",
+"by": "竹村潤・安武敦子（長崎大学工学研究科研究報告47巻88号）",
+"year": "2016",
+"url": "https://nagasaki-u.repo.nii.ac.jp/record/3833/files/47_88_10.pdf"
+},
+{
+"title": "産業構造変化後の市街地形成に関する研究 その2──田川市を対象に",
+"by": "杉本悠・安武敦子（長崎大学工学研究科研究報告52巻98号）",
+"year": "2022",
+"url": "https://nagasaki-u.repo.nii.ac.jp/record/27041/files/52_98_67.pdf"
+},
+{
+"title": "いわきFC対北海道コンサドーレ札幌（2026年11月29日）",
+"by": "Jリーグ",
+"url": "https://www.jleague.jp/match/j2/2026/112913/live-commentary/"
+},
+{
+"title": "ドーレくん プロフィール",
+"by": "Jリーグ",
+"url": "https://www.jleague.jp/mascot/2023/profile/sapporo.html"
+}
+],
+"published": "2026-12-18"
+},
+{
+"id": "vAwP6MMClBw",
+"channel": "main",
+"title": "自分の記録が抜かれる日、衣笠祥雄は球場にいた。カル・リプケンと休まなかった2人【プロ野球・MLB】",
+"lead": "広島の衣笠祥雄さんは2215試合、メジャーリーグのカル・リプケンさんは2632試合、連続で出つづけました。2人は記録について聞かれると、どちらも「記録が目的ではない」と答えています。では何のために休まなかったのか。答えは2人で違いました。",
+"points": [
+{
+"h": "席を取られる怖さ",
+"t": "衣笠さんの連続出場は1970年10月19日、後楽園の巨人戦で始まりました。1980年の雑誌の取材では、記録のためばかりではない、「いつ交代させられるか分らないという危機感」もあったと答えています。1日休めばその日に出た人が使われる。だから出つづけました。"
+},
+{
+"h": "骨にひびが入った次の日に代打",
+"t": "1979年8月1日、衣笠さんは死球で左の肩甲骨にひびが入り、全治2週間と診断されます。次の日の7回裏、代打で出て3球ともフルスイングし、三振でした。けがを押して出るこの姿から「鉄人」と呼ばれます。翌1980年には飯田徳治さんの日本記録を超えました。"
+},
+{
+"h": "2131試合で世界一になった日",
+"t": "1987年6月13日、広島市民球場の中日戦で2131試合めに出て、ルー・ゲーリッグさんの2130試合を超えました。5回のあと1人でマウンドに上がり、「私に野球を与えてくれた神様に感謝します」と話しています。同じ6月に国民栄誉賞を受け、10月22日の2215試合めが最後の試合になりました。"
+},
+{
+"h": "抜かれる日に球場で始球式",
+"t": "1996年6月13日、リプケンさんが2215試合めに出て衣笠さんに並びます。その日のカンザスシティの球場に、衣笠さんがいました。翌日は試合前にホームプレートで贈り物を交換し、衣笠さんが始球式で投げ、リプケンさんが受けています。その夜の2216試合めで記録は抜かれました。"
+},
+{
+"h": "答え：怖さと責任",
+"t": "衣笠さんの理由は席を失う怖さ、リプケンさんの理由はチームへの責任でした。リプケンさんは、相手が好投手の日に代わりを頼むほうが身勝手だと考え、1998年9月20日に自分から外れて2632試合で止めています。違う理由で同じ毎日を選んだ2人は、2011年に東北の被災地で一緒に子どもたちに野球を教えました。"
+}
+],
+"timeline": [
+{
+"y": 1970,
+"m": 10,
+"d": 19,
+"text": "衣笠祥雄さんの連続試合出場が始まった"
+},
+{
+"y": 1979,
+"m": 8,
+"d": 1,
+"text": "衣笠祥雄さんが死球で左の肩甲骨にひびが入った"
+},
+{
+"y": 1982,
+"m": 5,
+"d": 30,
+"text": "カル・リプケンさんの連続試合出場が始まった"
+},
+{
+"y": 1987,
+"m": 6,
+"d": 13,
+"text": "衣笠祥雄さんが2131試合でゲーリッグさんを超えた"
+},
+{
+"y": 1995,
+"m": 9,
+"d": 6,
+"text": "リプケンさんが2131試合でゲーリッグさんを超えた"
+},
+{
+"y": 1996,
+"m": 6,
+"d": 13,
+"text": "リプケンさんが2215試合で衣笠祥雄さんに並んだ"
+},
+{
+"y": 1998,
+"m": 9,
+"d": 20,
+"text": "リプケンさんが自ら外れ連続2632試合で止まった"
+},
+{
+"y": 2011,
+"m": 11,
+"text": "2人が東北の被災地で子どもたちに野球を教えた"
+}
+],
+"sources": [
+{
+"title": "The Streak",
+"by": "カル・リプケン（The Players' Tribune）",
+"year": "2015",
+"url": "https://www.theplayerstribune.com/articles/cal-ripken-jr-streak-orioles"
+},
+{
+"title": "Ripken ties world record",
+"by": "AP（Spokesman-Review掲載）",
+"year": "1996",
+"url": "https://www.spokesman.com/stories/1996/jun/14/ripken-ties-world-record"
+},
+{
+"title": "Ripken breaks Kinugasa's streak",
+"by": "UPI",
+"year": "1996",
+"url": "https://www.upi.com/Archives/1996/06/14/Ripken-breaks-Kinugasas-streak/4163834724800/"
+},
+{
+"title": "The streak is over: Ripken sits out after 2,632 straight starts",
+"by": "AP（Deseret News掲載）",
+"year": "1998",
+"url": "https://www.deseret.com/1998/9/21/19402221/the-streak-is-over-ripken-sits-out-after-2-632-straight-starts"
+},
+{
+"title": "September 20, 1998: Cal Ripken decides to end consecutive game streak at 2,632",
+"by": "SABR",
+"url": "https://sabr.org/gamesproj/game/september-20-1998-cal-ripken-decides-to-end-consecutive-game-streak-at-2632"
+},
+{
+"title": "Sachio Kinugasa, Japanese Iron Man, Dies at 71",
+"by": "ニューヨーク・タイムズ（SABR掲載）",
+"url": "https://sabr.org/latest/sandomir-sachio-kinugasa-japanese-iron-man-dies-at-71/"
+},
+{
+"title": "Cal Ripken Jr.",
+"by": "アメリカ野球殿堂",
+"url": "https://baseballhall.org/hall-of-famers/ripken-cal"
+},
+{
+"title": "衣笠祥雄さんの連続出場についての記事",
+"by": "近藤正高（文春オンライン）",
+"year": "2017",
+"url": "https://bunshun.jp/articles/-/2885"
+},
+{
+"title": "衣笠祥雄さんとカル・リプケンさんについての記事",
+"by": "近藤隆夫（マイナビニュース）",
+"year": "2021",
+"url": "https://news.mynavi.jp/article/20210721-1927003/"
+},
+{
+"title": "今日は何の日：6月13日",
+"by": "nippon.com",
+"url": "https://www.nippon.com/ja/japan-topics/today0613/"
+},
+{
+"title": "2011年の東北での野球教室についての記事",
+"by": "朝日新聞英語版（JDAアーカイブ）",
+"year": "2011",
+"url": "https://jdarchive.org/api/item/1531979"
+},
+{
+"title": "カル・リプケンさんの2011年の来日",
+"by": "TOMODACHI",
+"url": "https://usjapantomodachi.org/?p=90"
+},
+{
+"title": "日本の連続試合出場の記録",
+"by": "baseballinfo",
+"url": "https://baseballinfo.net/records/streak"
+},
+{
+"title": "中野拓夢選手の連続出場についての記事",
+"by": "デイリースポーツ",
+"year": "2026",
+"url": "https://www.daily.co.jp/tigers/2026/07/18/0020606567.shtml"
+},
+{
+"title": "Matt Olson plays in 798th straight game",
+"by": "MLB.com",
+"url": "https://www.mlb.com/news/matt-olson-plays-in-798th-straight-game"
+},
+{
+"title": "MLB's few remaining iron men",
+"by": "USA Today",
+"url": "https://sports.yahoo.com/mlbs-few-remaining-iron-men-113514223.html"
+},
+{
+"title": "休養日数と故障についての研究",
+"by": "Chalmersほか（Orthopaedic Journal of Sports Medicine）",
+"year": "2024",
+"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11179481"
+}
+],
+"published": "2026-12-18"
+},
+{
+"id": "K1b_ICkjULM",
+"channel": "soccer",
+"title": "レッドブル・ザルツブルクはなぜ一強ではなくなった？南野・ハーランドがいたクラブが3年優勝なし【サッカー】",
+"lead": "オーストリアのレッドブル・ザルツブルクは、10年続けてリーグを制したあと、3年優勝していません。2024年5月19日には7対1で勝ったのに、2点差で優勝を逃しました。弱くなったのか、ほかが強くなったのか。勝ち点のペースで確かめます。",
+"points": [
+{
+"h": "紫のクラブが赤と白になった",
+"t": "もとは1933年にできた地元のアウストリア・ザルツブルクで、色は紫と白でした。2005年にレッドブルがクラブを買い取り、名前も色も変わります。クラブは「伝統もない、歴史もない、記録もない新しいクラブだ」と言い、紫のファンはその秋にスタジアムを去りました。"
+},
+{
+"h": "安く買って育てて売る",
+"t": "10連覇を作ったのは、お金の額より使い方でした。世界じゅうから若い選手を安く連れてきて、試合に出して高く売ります。南野拓実選手は2015年にセレッソ大阪から来て5年在籍し、ハーランド選手と同じ2020年1月にリヴァプールへ移りました。"
+},
+{
+"h": "勝ち点を半分にする決まり",
+"t": "このリーグは12チームで22試合を戦ったあと、全チームの勝ち点を半分にして、上の6チームで10試合を戦います。2023年からのシーズンは、ザルツブルクの4点差が2点差になり、最終節は7対1で勝ちながらグラーツに2点差で抜かれました。この決まりは2026年からのシーズンでなくなっています。"
+},
+{
+"h": "ほかのクラブが同じやり方を取り入れた",
+"t": "グラーツは2020年に34歳のシッカーさんがスポーツディレクターになり、外国の若い選手を育てて売る形と、前から奪いにいくプレスを取り入れました。6位から優勝まで来ています。2025年からのシーズンに優勝したリンツのLASKは、ザルツブルクの3分の1ほどの売上でした。"
+},
+{
+"h": "答え：リーグが追いついた",
+"t": "ザルツブルクの1試合あたりの勝ち点は、10連覇のころが平均2.29で、優勝を逃した年も今季も2.27です。ペースは変わらないのに順位だけ下がりました。ただ2023年の夏から3年で監督は5人めで、首位のまま解任したことも2回あります。追いつかれた側のあせりも重なりました。"
+}
+],
+"timeline": [
+{
+"y": 1933,
+"text": "地元クラブのアウストリア・ザルツブルクができた"
+},
+{
+"y": 2005,
+"text": "レッドブルがクラブを買い取り色が赤と白になった"
+},
+{
+"y": 2010,
+"text": "紫のアウストリア・ザルツブルクが3部まで上がった"
+},
+{
+"y": 2015,
+"text": "紫のアウストリア・ザルツブルクが2部まで上がった"
+},
+{
+"y": 2023,
+"m": 9,
+"d": 26,
+"text": "紫と赤のザルツブルクがカップ戦で初めて対戦した"
+},
+{
+"y": 2024,
+"m": 5,
+"d": 19,
+"text": "レッドブル・ザルツブルクが7対1で勝ち優勝を逃した"
+},
+{
+"y": 2025,
+"m": 6,
+"d": 7,
+"text": "紫のアウストリア・ザルツブルクが2部に昇格した"
+},
+{
+"y": 2026,
+"m": 11,
+"d": 6,
+"text": "紫のファン4,000人以上がレッドブルの本拠地に集まった"
+}
+],
+"sources": [
+{
+"title": "レッドブル・ザルツブルクの10連覇",
+"by": "Red Bull",
+"url": "https://www.redbull.com/id-id/red-bull-salzburg-10-in-a-row"
+},
+{
+"title": "Sturm Graz end Red Bull dominance in Austria",
+"by": "FotMob",
+"url": "https://www.fotmob.com/topnews/12406-sturm-graz-end-red-bull-dominance-austria"
+},
+{
+"title": "2025-26シーズンのLASKの優勝についての記事",
+"by": "Sport1",
+"year": "2026",
+"url": "https://www.sport1.de/news/internationaler-fussball/2026/05/sensations-meisterschaft-perfekt"
+},
+{
+"title": "勝ち点を半分にする決まりの廃止についての記事",
+"by": "vol.at",
+"url": "https://www.vol.at/punkteteilung-in-bundesliga-faellt-mit-kommender-saison/9744611"
+},
+{
+"title": "クラブの年度決算（2024/25）",
+"by": "オーストリア・ブンデスリーガ",
+"year": "2025",
+"url": "https://cdn.bundesliga.at/downloads/2025-12-01/Ver%C3%B6ffentlichung_Klub-JA_20250630.pdf"
+},
+{
+"title": "20 Jahre Red Bull Salzburg",
+"by": "Ballverliebt",
+"url": "https://ballverliebt.substack.com/p/20-jahre-red-bull-salzburg-teil-4"
+},
+{
+"title": "レッドブルの選手の道筋についての記事",
+"by": "Analytics FC",
+"year": "2025",
+"url": "https://analyticsfc.co.uk/blog/2025/03/04/mcg-pathways-red-bull/"
+},
+{
+"title": "レール監督の就任についての記事",
+"by": "Salzburg24",
+"url": "https://www.salzburg24.at/sport/fussball/bundesliga/wilder-poker-um-wunschtrainer-danny-roehl-ist-neuer-red-bull-salzburg-coach-art-328772"
+},
+{
+"title": "Red Bull übernimmt den SV Salzburg",
+"by": "Der Standard",
+"year": "2005",
+"url": "https://derstandard.at/2006686/Red-Bull-uebernimmt-den-SV-Salzburg"
+},
+{
+"title": "Austria: Red Bull Salzburg",
+"by": "When Saturday Comes",
+"url": "https://www.wsc.co.uk/the-archive/austria-red-bull-salzburg/"
+},
+{
+"title": "アウストリア・ザルツブルクの2部昇格についての記事",
+"by": "Salzburg24",
+"year": "2025",
+"url": "https://www.salzburg24.at/sport/fussball/unterhaus/keiner-hat-es-uns-zugetraut-austria-salzburg-zurueck-im-profi-fussball-art-292100"
+},
+{
+"title": "1部のスタジアムの決まり",
+"by": "オーストリア・ブンデスリーガ",
+"year": "2026",
+"url": "https://cdn.bundesliga.at/website_content/2026-06-17/BL1-Stadionbestimmungen_ab%2001072026_inkl%20Anlage%201.pdf"
+},
+{
+"title": "紫のクラブの新スタジアムについての記事",
+"by": "weekend.at",
+"url": "https://www.weekend.at/bundesland/salzburg/austria-salzburg-neues-stadion-liefering"
+},
+{
+"title": "RB大宮アルディージャについての記事",
+"by": "ゲキサカ",
+"url": "https://web.gekisaka.jp/news/jleague/detail/%3F412723-412723-fl"
+}
+],
+"published": "2026-12-17"
+},
+{
 "id": "GHLrZDMpgRY",
 "channel": "jiji",
 "title": "トキエアはどうなる？乗る人は増えたのに民事再生　ホリエモンが来ても足りなかった「後ろ盾」【時事】",
