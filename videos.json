@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 09:23",
+  "updated": "2026-12-24 00:30",
   "main": [
     {
       "id": "vAwP6MMClBw",
@@ -388,6 +388,12 @@
   ],
   "news": [
     {
+      "id": "1fQET7R5H04",
+      "title": "オセアニア王者は14回優勝しても、なぜ世界に行けない？国内リーグを飛びこしたOFCプロリーグ【サッカー】",
+      "channel": "soccer",
+      "published": "2026-12-23"
+    },
+    {
       "id": "-e1aVm7D_xA",
       "title": "いわき市はなぜ14市町村で合併した？炭鉱の町が石炭の次を取りに行った1966年",
       "channel": "jiji",
@@ -398,15 +404,15 @@
       "title": "自分の記録が抜かれる日、衣笠祥雄は球場にいた。カル・リプケンと休まなかった2人【プロ野球・MLB】",
       "channel": "main",
       "published": "2026-12-18"
-    },
-    {
-      "id": "K1b_ICkjULM",
-      "title": "レッドブル・ザルツブルクはなぜ一強ではなくなった？南野・ハーランドがいたクラブが3年優勝なし【サッカー】",
-      "channel": "soccer",
-      "published": "2026-12-17"
     }
   ],
   "log": [
+    {
+      "id": "1fQET7R5H04",
+      "title": "オセアニア王者は14回優勝しても、なぜ世界に行けない？国内リーグを飛びこしたOFCプロリーグ【サッカー】",
+      "channel": "soccer",
+      "published": "2026-12-23"
+    },
     {
       "id": "-e1aVm7D_xA",
       "title": "いわき市はなぜ14市町村で合併した？炭鉱の町が石炭の次を取りに行った1966年",
@@ -805,6 +811,12 @@
     }
   ],
   "soccer": [
+    {
+      "id": "1fQET7R5H04",
+      "url": "https://www.youtube.com/watch?v=1fQET7R5H04",
+      "published": "2026-12-23",
+      "title": "オセアニア王者は14回優勝しても、なぜ世界に行けない？国内リーグを飛びこしたOFCプロリーグ【サッカー】"
+    },
     {
       "id": "K1b_ICkjULM",
       "url": "https://www.youtube.com/watch?v=K1b_ICkjULM",

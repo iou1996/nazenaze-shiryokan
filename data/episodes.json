@@ -1,6 +1,155 @@
 {
 "episodes": [
 {
+"id": "1fQET7R5H04",
+"channel": "soccer",
+"title": "オセアニア王者は14回優勝しても、なぜ世界に行けない？国内リーグを飛びこしたOFCプロリーグ【サッカー】",
+"lead": "この回は「なぜオセアニアは、国内リーグを飛びこしてプロのリーグを作ったのか」に答えました。国内リーグを捨てたのではなく、国の中でプロを作れなかったので、国をまたいで上に1段足した、というのが答えです。ただし、国内リーグを勝ち上がったクラブは、世界への切符を1つなくしました。",
+"points": [
+{
+"h": "0対10で負けたアマチュア王者",
+"t": "ニュージーランドのオークランド・シティは、給料が出ないアマチュアのクラブです。2025年のクラブワールドカップではバイエルンに0対10で負けました。ある選手は「大会は4週間あるのに、年休が4週間ない」と話し、足りないぶんは無給で休んでいます。それでも2014年のモロッコの大会では世界3位になりました。"
+},
+{
+"h": "王者の決まり方と、世界への切符",
+"t": "それぞれの国のリーグで勝ったクラブが、OFCチャンピオンズリーグに集まります。そこで勝ったクラブがオセアニアの王者で、オークランド・シティは14回勝っています。2025年まではこの王者が、クラブワールドカップとインターコンチネンタルカップに出ていました。2026年から、その切符はプロリーグへ移りました。"
+},
+{
+"h": "2026年にできたOFCプロリーグ",
+"t": "2026年1月に、OFCが初めてのプロのリーグを始めました。出るのは8クラブで、国のリーグの成績ではなく、申しこみと審査で選ばれています。24件の申しこみから13クラブが書類を出し、8つが受かりました。島から島への移動が長いので、1つの町にクラブが集まってまとめて試合をします。お金は、フィジー協会の会長によればサウジアラビアの観光庁が4年で2,000万ドルを出します。"
+},
+{
+"h": "国の中にプロがなかった",
+"t": "フィジー協会は2017年に「2020年までに国内にプロのリーグを作る」と発表しましたが、まだできていません。ニュージーランドの国内リーグは、協会の決まりでクラブが選手をプロとして契約できず、払えるのはかかった費用までです。プロリーグの責任者は「OFCは、加盟協会のどこにもプロのリーグがない、ただ1つの連盟だった」と話しています。島の国は人口が少なく、放送料もスポンサーも大きくは集まりません。"
+},
+{
+"h": "答え：捨てたのではなく、上に1段足した",
+"t": "国内リーグを捨てたのではありません。国の中でプロを作れなかったので、国をまたいで上に1段足しました。ただ、国内リーグを勝ち上がったクラブの世界への道は1つ減りました。オークランド・シティは申しこまず、申しこんだウェリントン・フェニックスは落選して説明を求めています。正式な加盟11か国のうち5か国からは1つもクラブが入っていません。"
+}
+],
+"timeline": [
+{
+"y": 1999,
+"text": "サウスメルボルンがオセアニアのクラブ王者になる"
+},
+{
+"y": 2006,
+"text": "オーストラリアがオセアニアからアジアへ移る"
+},
+{
+"y": 2014,
+"text": "オークランド・シティがクラブワールドカップで世界3位"
+},
+{
+"y": 2017,
+"text": "フィジー協会が「2020年までに国内プロリーグ」を発表"
+},
+{
+"y": 2019,
+"text": "OFCがプロリーグを調べるタスクフォースを作る"
+},
+{
+"y": 2022,
+"m": 11,
+"text": "OFCの理事会がドーハでプロリーグの計画を承認"
+},
+{
+"y": 2025,
+"m": 6,
+"d": 15,
+"text": "オークランド・シティがバイエルンに0対10で負ける"
+},
+{
+"y": 2026,
+"m": 1,
+"text": "OFCプロリーグが開幕する"
+}
+],
+"sources": [
+{
+"title": "プロリーグに選ばれたクラブと2029年の予選",
+"by": "OFC（オセアニアサッカー連盟）",
+"url": "https://www.oceaniafootball.com/preferred-clubs-announced-for-historic-ofc-professional-league/"
+},
+{
+"title": "OFCプロリーグ決勝 サウスメルボルン 1-2 オークランドFC",
+"by": "OFC（オセアニアサッカー連盟）",
+"url": "https://www.oceaniafootball.com/competition-list/ofc-pro-league-2026-final-2729305697/south-melbourne-fc-auckland-fc-1-2-2729305738/"
+},
+{
+"title": "OFCチャンピオンズリーグ2026 大会のふりかえり",
+"by": "OFC（オセアニアサッカー連盟）",
+"url": "https://www.oceaniafootball.com/ofc-mens-champions-league-2026-tournament-review/"
+},
+{
+"title": "OFC Pro League format explained（大会の形）",
+"by": "OFCプロリーグ",
+"url": "https://www.ofcproleague.com/news/ofc-pro-league-format-explained/"
+},
+{
+"title": "オークランドFCがOFCプロリーグ初代王者に",
+"by": "オークランドFC公式",
+"url": "https://aucklandfc.co.nz/news/auckland-make-history-as-ofc-pro-league-champions/"
+},
+{
+"title": "アル・アハリ対オークランドFC、ジッダでインターコンチネンタルカップ開幕",
+"by": "FIFA",
+"url": "https://inside.fifa.com/organisation/news/al-ahli-auckland-fc-kick-off-intercontinental-cup-2026-jeddah"
+},
+{
+"title": "オークランド・シティのOFCプロリーグについての声明",
+"by": "Scoop",
+"year": "2025",
+"url": "https://www.scoop.co.nz/stories/CU2503/S00056/auckland-city-fc-wishes-to-clarify-its-position-regarding-the-ofc-pro-league-following-recent-media-inquiries.htm"
+},
+{
+"title": "OFCプロリーグの選考についてのクラブ声明",
+"by": "ウェリントン・フェニックス公式",
+"url": "https://wellingtonphoenix.com/news/club-statement-on-ofc-pro-league-licensing-decision/"
+},
+{
+"title": "OFCプロリーグの始まりとお金",
+"by": "ESPN",
+"url": "https://global.espn.com/football/story/_/id/46862560/ofc-pro-league-clubs-season-start-all-need-know"
+},
+{
+"title": "サウジアラビアの資金がOFCプロリーグの立ち上げを支える",
+"by": "Inside World Football",
+"year": "2025",
+"url": "https://www.insideworldfootball.com/2025/10/28/saudi-money-helps-launch-ofc-pro-league-oceania/"
+},
+{
+"title": "OFCプロリーグの創設8クラブ",
+"by": "RNZ",
+"url": "https://www.rnz.co.nz/international/pacific-news/581415/meet-the-eight-founding-clubs-of-the-ofc-pro-league"
+},
+{
+"title": "2027年のOFCプロリーグ決勝はホニアラへ",
+"by": "RNZ",
+"url": "https://www.rnz.co.nz/news/pacific/1759519/ofc-pro-league-final-moves-to-honiara-for-2027-season"
+},
+{
+"title": "フィジーでサッカーは職業ではない（ブルース・ヒューズ選手の話）",
+"by": "Oceania Football Center",
+"year": "2026",
+"url": "https://oceaniafootballcenter.org/2026/09/07/football-is-not-a-career-in-fiji-bruce-hughes-explains-bog-absence-and-highlights-reality-facing-local-players/"
+},
+{
+"title": "新しいオセアニアのプロリーグが世界のサッカーの先を支える（リーグ責任者の話）",
+"by": "NIT",
+"year": "2026",
+"url": "https://nit.com.au/19-01-2026/22174/new-oceania-professional-football-league-future-proofs-the-world-game"
+},
+{
+"title": "バイエルン対オークランド・シティ",
+"by": "サッカーキング",
+"year": "2025",
+"url": "https://www.soccer-king.jp/news/world/cwc/20250616/2029281.html"
+}
+],
+"published": "2026-12-23"
+},
+{
 "id": "-e1aVm7D_xA",
 "channel": "jiji",
 "title": "いわき市はなぜ14市町村で合併した？炭鉱の町が石炭の次を取りに行った1966年",
