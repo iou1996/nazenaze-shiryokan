@@ -1,6 +1,170 @@
 {
 "episodes": [
 {
+"id": "JxUYLGMRZYI",
+"channel": "jiji",
+"title": "AIRDOはなぜANAの下に入るのか？運賃半額で始まった北海道の翼のこれから【時事】",
+"lead": "北海道の航空会社AIRDOが、なぜANAホールディングスの完全子会社になるのかを調べました。席の85%が埋まって過去最高なのに、利益は前の年より4割減っています。運賃の半額化を掲げて生まれた会社が、破綻をへてANAと組み、いまどこへ向かうのかをたどります。",
+"points": [
+{
+"h": "運賃を半分にするために生まれた",
+"t": "1996年、新千歳と羽田のあいだに入るためにできた会社です。当時この路線はJAL・ANA・JASの大手3社で分け合っていて、運賃が下がりませんでした。お金を出したのは地元の企業家と、道民と、道内の自治体です。高い運賃を自分たちで下げようとしました。"
+},
+{
+"h": "100万人乗っても破綻した",
+"t": "1998年12月の初便は1日3往復だけでした。羽田は飛べる回数に枠があり、その枠を大手がほとんど持っていたからです。乗る人は2000年末に100万人に届きましたが、大手も同じ路線で運賃を下げてきました。2002年6月、民事再生を申し立てます。"
+},
+{
+"h": "運賃だけは手放さなかった",
+"t": "立て直しを引き受けたのはANAでした。ANAは座席の半分を買い取り、整備も訓練も空港の仕事も引き受けます。売れ残っても返さないハード・ブロックという形です。ただし運賃だけは、それぞれが自分で決めると契約に書かれました。"
+},
+{
+"h": "北海道エアシステムとは逆",
+"t": "同じ北海道でも、北海道エアシステムはJASと北海道が一緒に作った会社で、丘珠空港から道内を飛びます。JALが一度は離れ、2014年に買い戻しました。北海道と札幌市はいまも株主に残っています。組んだ大手も、作ったほうも、AIRDOとは逆です。"
+},
+{
+"h": "答え：運賃を決めるうちは残る",
+"t": "大手が20%以上持つと羽田の枠を返す決まりが2026年5月になくなり、その年の10月に基本合意が出ました。シマ先生の答えは「AIRDOは残る」です。運賃を自分で決めているうちは、ANAの子会社でも北海道の翼。決められなくなった日が、ほんとうにANAになる日です。"
+}
+],
+"timeline": [
+{
+"y": 1996,
+"m": 11,
+"text": "北海道国際航空（のちのAIRDO）が生まれる"
+},
+{
+"y": 1997,
+"m": 9,
+"text": "北海道エアシステムがJASと北海道の出資で誕生"
+},
+{
+"y": 1998,
+"m": 12,
+"d": 20,
+"text": "北海道国際航空が羽田—新千歳で初便を飛ばす"
+},
+{
+"y": 2002,
+"m": 6,
+"d": 25,
+"text": "北海道国際航空が東京地裁に民事再生を申し立て"
+},
+{
+"y": 2003,
+"m": 2,
+"d": 1,
+"text": "AIRDOの便にANAの便名が付く共同運航が開始"
+},
+{
+"y": 2012,
+"m": 10,
+"text": "北海道国際航空が社名を株式会社AIRDOに変更"
+},
+{
+"y": 2022,
+"m": 10,
+"text": "AIRDOとソラシドエアが同じ持株会社の下に入る"
+},
+{
+"y": 2026,
+"m": 10,
+"d": 29,
+"text": "ANAHDがAIRDOの完全子会社化で基本合意"
+}
+],
+"sources": [
+{
+"title": "株式交換に向けた基本合意",
+"by": "ANAホールディングス・リージョナルプラスウイングス",
+"year": "2026",
+"url": "https://www.regionalplus.co.jp/newsrelease/pdf/88ca90be0cb5e5657de5c8fbea48bc29bf0be74f.pdf"
+},
+{
+"title": "2026年3月期 決算について",
+"by": "AIRDO",
+"year": "2026",
+"url": "https://www.airdo.jp/corporate/pdf/20260529_001.pdf"
+},
+{
+"title": "2026年3月期 決算",
+"by": "リージョナルプラスウイングス",
+"year": "2026",
+"url": "https://www.regionalplus.co.jp/newsrelease/pdf/8cc59cc708580ad8c0188e5b830a19fae4b626e9.pdf"
+},
+{
+"title": "沿革",
+"by": "AIRDO",
+"url": "https://www.airdo.jp/corporate/info/history/"
+},
+{
+"title": "ANA・北海道国際航空 業務提携",
+"by": "全日本空輸",
+"year": "2002",
+"url": "https://www.ana.co.jp/pr/02-0709/02_airdo_01.html"
+},
+{
+"title": "平成14年度 企業結合の事例（ANAとADOのコードシェア）",
+"by": "公正取引委員会",
+"url": "https://www.jftc.go.jp/dk/kiketsu/jirei/h14mokuji/h14jirei3.html"
+},
+{
+"title": "日本航空と日本エアシステムの統合",
+"by": "公正取引委員会",
+"url": "https://www.jftc.go.jp/dk/kiketsu/toukeishiryo/mondai/h13jirei10-01.html"
+},
+{
+"title": "北海道国際航空の再生計画",
+"by": "国土交通省",
+"year": "2002",
+"url": "https://www.mlit.go.jp/kisha/kisha02/12/121106_.html"
+},
+{
+"title": "北海道国際航空 民事再生",
+"by": "帝国データバンク",
+"year": "2002",
+"url": "https://www.tdb.co.jp/report/bankruptcy/flash/950/"
+},
+{
+"title": "ANA support critical to Air Do survival",
+"by": "FlightGlobal",
+"year": "2002",
+"url": "https://flightglobal.com/ana-support-critical-to-air-do-survival-/44247.article"
+},
+{
+"title": "知事定例記者会見（2009年9月15日）",
+"by": "北海道",
+"year": "2009",
+"url": "https://www.pref.hokkaido.lg.jp/ss/tkk/hodo/pressconference/h21/h210915gpc.html"
+},
+{
+"title": "北海道エアシステム JALが再び子会社に",
+"by": "Aviation Wire",
+"year": "2014",
+"url": "https://www.aviationwire.jp/archives/48241"
+},
+{
+"title": "ANAHD、エア・ドゥとソラシドエアを完全子会社化へ",
+"by": "Aviation Wire",
+"year": "2026",
+"url": "https://www.aviationwire.jp/archives/353251"
+},
+{
+"title": "社説（2026年10月31日）",
+"by": "北海道新聞",
+"year": "2026",
+"url": "https://www.hokkaido-np.co.jp/article/1400441/"
+},
+{
+"title": "バニラエア最終便",
+"by": "Aviation Wire",
+"year": "2019",
+"url": "https://www.aviationwire.jp/archives/188028"
+}
+],
+"published": "2026-12-24"
+},
+{
 "id": "1fQET7R5H04",
 "channel": "soccer",
 "title": "オセアニア王者は14回優勝しても、なぜ世界に行けない？国内リーグを飛びこしたOFCプロリーグ【サッカー】",
