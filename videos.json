@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-25 09:05",
+  "updated": "2026-12-26 00:30",
   "main": [
+    {
+      "id": "_6Y2shAhwds",
+      "url": "https://www.youtube.com/watch?v=_6Y2shAhwds",
+      "published": "2026-12-25",
+      "title": "『武士道』の新渡戸稲造は野球を責めた。なぜアメリカ生まれの野球が武士道に？【高校野球】"
+    },
     {
       "id": "vAwP6MMClBw",
       "url": "https://www.youtube.com/watch?v=vAwP6MMClBw",
@@ -174,12 +180,6 @@
       "url": "https://www.youtube.com/watch?v=j8cD3ifYkLQ",
       "published": "2026-10-20",
       "title": "CSの5勝先取、ベーブ・ルースの時代にもあった？【プロ野球・MLB】"
-    },
-    {
-      "id": "VW8JoGDPAJY",
-      "url": "https://www.youtube.com/watch?v=VW8JoGDPAJY",
-      "published": "2026-10-19",
-      "title": "44年ぶりワールドシリーズ！なぜブルワーズはリーグを移った？【MLB】"
     }
   ],
   "jiji": [
@@ -388,6 +388,12 @@
   ],
   "news": [
     {
+      "id": "_6Y2shAhwds",
+      "title": "『武士道』の新渡戸稲造は野球を責めた。なぜアメリカ生まれの野球が武士道に？【高校野球】",
+      "channel": "main",
+      "published": "2026-12-25"
+    },
+    {
       "id": "JxUYLGMRZYI",
       "title": "AIRDOはなぜANAの下に入るのか？運賃半額で始まった北海道の翼のこれから【時事】",
       "channel": "jiji",
@@ -398,15 +404,15 @@
       "title": "オセアニア王者は14回優勝しても、なぜ世界に行けない？国内リーグを飛びこしたOFCプロリーグ【サッカー】",
       "channel": "soccer",
       "published": "2026-12-23"
-    },
-    {
-      "id": "-e1aVm7D_xA",
-      "title": "いわき市はなぜ14市町村で合併した？炭鉱の町が石炭の次を取りに行った1966年",
-      "channel": "jiji",
-      "published": "2026-12-18"
     }
   ],
   "log": [
+    {
+      "id": "_6Y2shAhwds",
+      "title": "『武士道』の新渡戸稲造は野球を責めた。なぜアメリカ生まれの野球が武士道に？【高校野球】",
+      "channel": "main",
+      "published": "2026-12-25"
+    },
     {
       "id": "JxUYLGMRZYI",
       "title": "AIRDOはなぜANAの下に入るのか？運賃半額で始まった北海道の翼のこれから【時事】",
