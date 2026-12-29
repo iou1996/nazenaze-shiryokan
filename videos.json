@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-29 11:54",
+  "updated": "2026-12-30 06:47",
   "main": [
+    {
+      "id": "XCqSXDJsQZI",
+      "url": "https://www.youtube.com/watch?v=XCqSXDJsQZI",
+      "published": "2026-12-29",
+      "title": "大リーグは止まったのに、ゲレーロJr.はなぜ試合？ウインターリーグを8か所めぐる【MLB・プロ野球】"
+    },
     {
       "id": "_6Y2shAhwds",
       "url": "https://www.youtube.com/watch?v=_6Y2shAhwds",
@@ -174,12 +180,6 @@
       "url": "https://www.youtube.com/watch?v=3uvWRKGnt2o",
       "published": "2026-10-21",
       "title": "セ・リーグも指名打者へ。なぜピッチャーは打たなくなった？【プロ野球・MLB】"
-    },
-    {
-      "id": "j8cD3ifYkLQ",
-      "url": "https://www.youtube.com/watch?v=j8cD3ifYkLQ",
-      "published": "2026-10-20",
-      "title": "CSの5勝先取、ベーブ・ルースの時代にもあった？【プロ野球・MLB】"
     }
   ],
   "jiji": [
@@ -381,32 +381,44 @@
       "channel": "jiji"
     },
     {
-      "id": "5B4Rtf5kaTU",
-      "title": "芸備線をバスにしたら足は残る？国の案と、先にバスにした三江線の8年【時事】",
-      "channel": "jiji"
+      "id": "wgHsmLr6OxU",
+      "title": "なぜ勝ち投手は「5回」？決めたのは1950年の記録員5人、理由はどこにもなかった【プロ野球・MLB】",
+      "channel": "main"
     }
   ],
   "news": [
+    {
+      "id": "XCqSXDJsQZI",
+      "title": "大リーグは止まったのに、ゲレーロJr.はなぜ試合？ウインターリーグを8か所めぐる【MLB・プロ野球】",
+      "channel": "main",
+      "published": "2026-12-29"
+    },
+    {
+      "id": "6gQz6pnVJlw",
+      "title": "ナポリもパルマも潰れた。イタリアのクラブは、なぜ戻ってくるのか？【サッカー】",
+      "channel": "soccer",
+      "published": "2026-12-29"
+    },
     {
       "id": "_6Y2shAhwds",
       "title": "『武士道』の新渡戸稲造は野球を責めた。なぜアメリカ生まれの野球が武士道に？【高校野球】",
       "channel": "main",
       "published": "2026-12-25"
-    },
-    {
-      "id": "JxUYLGMRZYI",
-      "title": "AIRDOはなぜANAの下に入るのか？運賃半額で始まった北海道の翼のこれから【時事】",
-      "channel": "jiji",
-      "published": "2026-12-24"
-    },
-    {
-      "id": "1fQET7R5H04",
-      "title": "オセアニア王者は14回優勝しても、なぜ世界に行けない？国内リーグを飛びこしたOFCプロリーグ【サッカー】",
-      "channel": "soccer",
-      "published": "2026-12-23"
     }
   ],
   "log": [
+    {
+      "id": "XCqSXDJsQZI",
+      "title": "大リーグは止まったのに、ゲレーロJr.はなぜ試合？ウインターリーグを8か所めぐる【MLB・プロ野球】",
+      "channel": "main",
+      "published": "2026-12-29"
+    },
+    {
+      "id": "6gQz6pnVJlw",
+      "title": "ナポリもパルマも潰れた。イタリアのクラブは、なぜ戻ってくるのか？【サッカー】",
+      "channel": "soccer",
+      "published": "2026-12-29"
+    },
     {
       "id": "_6Y2shAhwds",
       "title": "『武士道』の新渡戸稲造は野球を責めた。なぜアメリカ生まれの野球が武士道に？【高校野球】",
@@ -823,6 +835,12 @@
     }
   ],
   "soccer": [
+    {
+      "id": "6gQz6pnVJlw",
+      "url": "https://www.youtube.com/watch?v=6gQz6pnVJlw",
+      "published": "2026-12-29",
+      "title": "ナポリもパルマも潰れた。イタリアのクラブは、なぜ戻ってくるのか？【サッカー】"
+    },
     {
       "id": "1fQET7R5H04",
       "url": "https://www.youtube.com/watch?v=1fQET7R5H04",
