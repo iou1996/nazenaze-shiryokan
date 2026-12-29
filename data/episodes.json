@@ -1,6 +1,322 @@
 {
 "episodes": [
 {
+"id": "6gQz6pnVJlw",
+"channel": "soccer",
+"title": "ナポリもパルマも潰れた。イタリアのクラブは、なぜ戻ってくるのか？【サッカー】",
+"lead": "この回は「イタリアのサッカークラブは、こんなに潰れるのに、なぜ戻ってくるのか」に答えました。潰れるのは会社で、出直す機会をもらうのは街だからです。4つのクラブの潰れ方と、連盟の決まりから見ていきます。",
+"points": [
+{
+"h": "名門のナポリもパルマも潰れた",
+"t": "マラドーナ選手がいたナポリは、6,000万ユーロを超える借金を返せず、2004年に破産しました。中田英寿選手がいたパルマは、2015年2月に1ユーロで売られ、翌月に破産しています。それでもナポリは3部から、パルマは4部から、どちらも3年で1部に戻りました。"
+},
+{
+"h": "審査や税金で外されるクラブもある",
+"t": "リーグに出るには、毎年お金の審査を受けて登録します。パレルモは2019年に登録が認められず、2部から外されました。キエーヴォは約1,800万ユーロの税金がたまって2021年に外され、元主将のペリシエさんが9部から新しいクラブで出直しました。"
+},
+{
+"h": "潰れるのは南だけではない",
+"t": "25シーズンぶんの破産やリーグからの除外を数え、プロのクラブの数で割ると、南部と島は北部の1.7倍を超えました。ただ、パルマもキエーヴォも、長友佑都選手がいたチェゼーナも北のクラブです。南の問題だけでは片づけられません。"
+},
+{
+"h": "戻れても、損をする人がいる",
+"t": "会社が潰れると、持ち物を売ったお金を順番に分けるので、代金を待つお店の分は足りなくなることがあります。フェラーラのSPALのように、3回潰れたクラブもあります。いまの決まりでは、1部や2部のクラブが消えたら、いちばん高くても4部からの出直しです。"
+},
+{
+"h": "答え：出直す機会は街にある",
+"t": "連盟の規則では、クラブが登録できなかったとき、その街に、新しい会社での参加を認めることができます。会社は終わっても、街と応援する人は残ります。シマ先生の見方では、クラブは街のものなので、だれに売るかをもっときびしく見るべきです。"
+}
+],
+"timeline": [
+{
+"y": 1987,
+"text": "ナポリがイタリアの1部リーグで初めて優勝する"
+},
+{
+"y": 2001,
+"text": "小さな地区のクラブ、キエーヴォが初めてイタリア1部に上がる"
+},
+{
+"y": 2002,
+"m": 8,
+"d": 1,
+"text": "フィオレンティーナがプロの大会から外され、市長が新会社を作る"
+},
+{
+"y": 2004,
+"text": "マラドーナ選手がいたナポリが破産する"
+},
+{
+"y": 2015,
+"m": 3,
+"text": "1ユーロで売られたパルマが、翌月に破産する"
+},
+{
+"y": 2019,
+"m": 7,
+"text": "パレルモが登録を認められず、イタリア2部から外される"
+},
+{
+"y": 2021,
+"text": "キエーヴォが税金の未払いで、イタリア2部から外される"
+},
+{
+"y": 2023,
+"text": "ナポリがマラドーナ選手のとき以来のイタリア1部優勝をする"
+}
+],
+"sources": [
+{
+"title": "規則 第52条の改定",
+"by": "イタリアサッカー連盟",
+"url": "https://www.figc.it/media/252817/116-modifica-art-52-comma-10-delle-noif.pdf"
+},
+{
+"title": "規則 第20条の2",
+"by": "イタリアサッカー連盟",
+"url": "https://www.figc.it/media/146668/testo-art-20bis-noif-rev.pdf"
+},
+{
+"title": "The dark side of the ball（持ち主が分からないクラブの研究）",
+"by": "Addesa・Riccardi",
+"year": "2026",
+"url": "https://transcrime.it/wp-content/uploads/2026/11/Addesa_Riccardi_2026_The-dark-side-of-the-ball_paper.pdf"
+},
+{
+"title": "プロ・ピアチェンツァの除外",
+"by": "Il Post",
+"year": "2019",
+"url": "https://www.ilpost.it/2019/02/18/pro-piacenza-esclusione/"
+},
+{
+"title": "ナポリ、破産から優勝まで",
+"by": "Sportmediaset",
+"year": "2023",
+"url": "https://www.sportmediaset.mediaset.it/speciale/napoli-scudetto-2023/de-laurentiis-dal-fallimento-allo-scudetto-sogno-coronato-dopo-19-anni_63945218-202302k.shtml"
+},
+{
+"title": "パルマの破産",
+"by": "Il Fatto Quotidiano",
+"year": "2015",
+"url": "https://www.ilfattoquotidiano.it/2015/06/22/parma-calcio-e-fallito-nessuna-offerta-dacquisto-riparte-dalla-serie-d/1803263/"
+},
+{
+"title": "パルマの株",
+"by": "Calcio e Finanza",
+"year": "2024",
+"url": "https://www.calcioefinanza.it/2024/10/09/krause-sale-al-99-del-parma-nuovo-inizio-esce-dal-club/"
+},
+{
+"title": "パルマの街の人たちの会社、140人から430人へ",
+"by": "ParmaPress24",
+"year": "2016",
+"url": "https://parmapress24.it/via-al-parma-calcio-tutti-domani-sottoscrizioni-lazionariato-popolare/"
+},
+{
+"title": "パレルモの破産",
+"by": "Corriere dello Sport",
+"year": "2019",
+"url": "https://www.corrieredellosport.it/news/calcio/2019/10/18-62355183/palermo_ufficiale_il_fallimento_della_societa_"
+},
+{
+"title": "キエーヴォとペリシエさん",
+"by": "Il Post",
+"year": "2025",
+"url": "https://www.ilpost.it/2025/03/05/chievo-verona-che-fine-ha-fatto-storia-pellissier/"
+},
+{
+"title": "チェゼーナの破産",
+"by": "Sky Sport",
+"year": "2018",
+"url": "https://sport.sky.it/calcio/serie-b/2018/07/16/fallimento-cesena-dilettanti"
+},
+{
+"title": "フィオレンティーナの破産",
+"by": "La Nazione",
+"url": "https://www.lanazione.it/speciali/100anni-fiorentina/retrocessione-indagini-e-fallimento-lera-8f681a89"
+},
+{
+"title": "フィオレンティーナの100周年",
+"by": "ANSA",
+"year": "2026",
+"url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/08/24/dalle-bandiere-a-eventi-celebrativi-al-via-festa-firenze-per-100-anni_887f1f24-37f7-49c4-a130-f64e3791e6a0.html"
+},
+{
+"title": "SPALの借金",
+"by": "Il Resto del Carlino",
+"url": "https://www.ilrestodelcarlino.it/ferrara/cronaca/fallimento-spal-199-creditori-17-milioni-debiti-d3bhh7r1"
+},
+{
+"title": "潰れたクラブの一覧",
+"by": "Archistadia",
+"url": "https://archistadia.it/calcio-italiano-fallimenti-elenco-club-catania/"
+}
+],
+"published": "2026-12-29"
+},
+{
+"id": "XCqSXDJsQZI",
+"channel": "main",
+"title": "大リーグは止まったのに、ゲレーロJr.はなぜ試合？ウインターリーグを8か所めぐる【MLB・プロ野球】",
+"lead": "この回は「休みのはずの冬に、なぜ野球の試合をするのか」に答えました。台湾からドミニカまで8か所を回ると、冬の野球は、育てる・売り込む・優勝を争うと、国や地域ごとに目的が違っていました。",
+"points": [
+{
+"h": "大リーグが止まっても試合はある",
+"t": "大リーグは2026年12月2日からロックアウトに入り、球団が選手を締め出しています。それでも12月21日、ゲレーロJr.選手はドミニカのリセイというチームで試合に出ました。冬に開かれる各国の野球のリーグを、まとめてウインターリーグと呼びます。"
+},
+{
+"h": "台湾とオーストラリアは育てる冬",
+"t": "台湾のアジアウインターリーグは、ほとんどが24歳以下の選手で、勝ち負けより若手に試合をさせるための場です。2016年には吉田正尚選手が54打数30安打を打ちました。オーストラリアでは、2018年に4勝11敗だった今永昇太選手が、6試合で4勝0敗、防御率0.51を残しています。"
+},
+{
+"h": "沖縄は売り込む冬",
+"t": "沖縄のジャパンウィンターリーグは、選手がお金を払って参加し、スカウトに見てもらう場です。作ったのは、大学の4年間で公式戦に出られなかった鷲﨑一誠さんです。1回めの2022年は約70人が参加して、10人が新しいチームと契約しました。"
+},
+{
+"h": "カリブは優勝を争う冬",
+"t": "メキシコのリーグには、ひと冬に300万人が入った年もあります。ベネズエラでは、10月のカラカス対マガジャネスに3万4,950人が集まりました。メキシコ・ドミニカ・プエルトリコ・ベネズエラの優勝チームは、2月のカリビアンシリーズでもう一度戦います。"
+},
+{
+"h": "答え：国ごとに冬の目的が違う",
+"t": "台湾とオーストラリアは育てる冬、沖縄は売り込む冬、カリブは優勝を争う冬です。ゲレーロJr.選手には、ケガで2027年の開幕に遅れると、その間の給料が出ないおそれもありました。それでも、子どものころからあこがれたチームで打席に立ちました。"
+}
+],
+"timeline": [
+{
+"y": 1878,
+"m": 12,
+"text": "キューバの冬の野球リーグで、最初の試合がハバナで行われる"
+},
+{
+"y": 1947,
+"text": "黒人のジャッキー・ロビンソン選手が大リーグにデビューする"
+},
+{
+"y": 1949,
+"text": "カリブの優勝チームが戦うカリビアンシリーズが始まる"
+},
+{
+"y": 1961,
+"text": "キューバでプロのスポーツが禁止され、冬の野球リーグが終わる"
+},
+{
+"y": 2010,
+"text": "オーストラリアン・ベースボールリーグが始まる"
+},
+{
+"y": 2012,
+"text": "台湾でアジアウインターリーグが始まる"
+},
+{
+"y": 2022,
+"text": "沖縄で1回めのジャパンウィンターリーグが開かれる"
+},
+{
+"y": 2026,
+"m": 12,
+"d": 2,
+"text": "大リーグの球団が選手を締め出すロックアウトが始まる"
+}
+],
+"sources": [
+{
+"title": "12月21日のリセイの試合",
+"by": "Diario Libre",
+"year": "2026",
+"url": "https://www.diariolibre.com/deportes/beisbol/2026/12/21/lidom-licey-vence-a-las-estrellas-en-el-debut-de-guerrero-jr-y-uribe/3755814"
+},
+{
+"title": "ゲレーロJr.選手とドミニカのウインターリーグ",
+"by": "MLB.com",
+"url": "https://www.mlb.com/news/vladimir-guerrero-jr-wants-to-play-in-dominican-winter-league"
+},
+{
+"title": "カサス選手の満塁本塁打",
+"by": "MLB.com",
+"url": "https://www.mlb.com/news/triston-casas-hits-grand-slam-in-dominican-winter-league"
+},
+{
+"title": "ゲレーロJr.選手の給料とケガ",
+"by": "Revista Mercado",
+"url": "https://revistamercado.do/empresas/sport-business/vladimir-guerrero-jr-licey-quien-paga-seguro-cuanto-arriesga/"
+},
+{
+"title": "アジアウインターリーグの決勝",
+"by": "中央社フォーカス台湾",
+"year": "2026",
+"url": "https://japan.focustaiwan.tw/entertainment-sport/202612080007"
+},
+{
+"title": "吉田正尚選手の台湾での成績",
+"by": "ベースボールチャンネル",
+"year": "2016",
+"url": "https://www.baseballchannel.jp/npb/25835/"
+},
+{
+"title": "ジャパンウィンターリーグ2026",
+"by": "琉球新報",
+"year": "2026",
+"url": "https://ryukyushimpo.jp/prtimes/entry-5284684.html"
+},
+{
+"title": "ジャパンウィンターリーグの創設者と参加費",
+"by": "Sportiva（集英社）",
+"year": "2022",
+"url": "https://sportiva.shueisha.co.jp/clm/baseball/npb/2022/12/27/jwl/"
+},
+{
+"title": "今永昇太選手のオーストラリアでの成績",
+"by": "Sportiva（集英社）",
+"year": "2024",
+"url": "https://sportiva.shueisha.co.jp/clm/baseball/mlb/2024/03/25/post_13/"
+},
+{
+"title": "平山功太選手のオーストラリアからの帰国",
+"by": "デイリースポーツ",
+"year": "2026",
+"url": "https://www.daily.co.jp/baseball/2026/12/22/0021160023.shtml"
+},
+{
+"title": "メキシコのリーグの順位",
+"by": "PSN",
+"year": "2026",
+"url": "https://psn.si/lmp-juegos-posiciones-rm-136/2026/12/21/"
+},
+{
+"title": "関根大気選手のメキシコでの首位打者",
+"by": "Full-Count",
+"year": "2023",
+"url": "https://full-count.jp/2023/12/31/post1495525/"
+},
+{
+"title": "リンドア選手とプエルトリコ対ドミニカの試合",
+"by": "World Baseball Network",
+"url": "https://www.worldbaseball.com/news/duelo-del-caribe-a-brief-winter-homecoming-for-lindor-and-hernandez-but-could-th-mxba3ozx"
+},
+{
+"title": "1947年のハバナとジャッキー・ロビンソン選手",
+"by": "SABR（アメリカ野球学会）",
+"url": "https://sabr.org/journal/article/jackie-robinsons-1947-breakthrough-began-in-havana/"
+},
+{
+"title": "ドミニカの野球の歴史",
+"by": "SABR（アメリカ野球学会）",
+"url": "https://sabr.org/research/article/early-history-of-baseball-in-the-dominican-republic"
+},
+{
+"title": "カリビアンシリーズの始まり",
+"by": "SABR（アメリカ野球学会）",
+"url": "https://sabr.org/journal/article/napbl-gathering-in-miami-gave-birth-to-the-caribbean-series/"
+},
+{
+"title": "キューバの冬のリーグ",
+"by": "アメリカ野球殿堂",
+"url": "https://baseballhall.org/discover/hall-of-famers-played-in-cuban-winter-league"
+}
+],
+"published": "2026-12-29"
+},
+{
 "id": "_6Y2shAhwds",
 "channel": "main",
 "title": "『武士道』の新渡戸稲造は野球を責めた。なぜアメリカ生まれの野球が武士道に？【高校野球】",

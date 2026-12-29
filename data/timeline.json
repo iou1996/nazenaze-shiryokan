@@ -111,6 +111,13 @@
 "channel": "main"
 },
 {
+"y": 1878,
+"m": 12,
+"text": "キューバの冬の野球リーグで、最初の試合がハバナで行われる",
+"video": "XCqSXDJsQZI",
+"channel": "main"
+},
+{
 "y": 1884,
 "text": "広島県から25戸103人が移り住み、北広島の開拓が始まった",
 "video": "hI0UEPL5nFg",
@@ -487,6 +494,12 @@
 },
 {
 "y": 1947,
+"text": "黒人のジャッキー・ロビンソン選手が大リーグにデビューする",
+"video": "XCqSXDJsQZI",
+"channel": "main"
+},
+{
+"y": 1947,
 "text": "日本で共同募金（赤い羽根）が始まる",
 "video": "ZnS325xCVng",
 "channel": "jiji"
@@ -503,6 +516,12 @@
 "y": 1949,
 "text": "イタリアのトリノが飛行機事故で選手18人を失う",
 "video": "eazoFTNdHDo",
+"channel": "main"
+},
+{
+"y": 1949,
+"text": "カリブの優勝チームが戦うカリビアンシリーズが始まる",
+"video": "XCqSXDJsQZI",
 "channel": "main"
 },
 {
@@ -654,6 +673,12 @@
 "y": 1961,
 "text": "西鉄の稲尾投手が78試合404回を投げ42勝する",
 "video": "wgHsmLr6OxU",
+"channel": "main"
+},
+{
+"y": 1961,
+"text": "キューバでプロのスポーツが禁止され、冬の野球リーグが終わる",
+"video": "XCqSXDJsQZI",
 "channel": "main"
 },
 {
@@ -1101,6 +1126,12 @@
 },
 {
 "y": 1987,
+"text": "ナポリがイタリアの1部リーグで初めて優勝する",
+"video": "6gQz6pnVJlw",
+"channel": "soccer"
+},
+{
+"y": 1987,
 "m": 6,
 "d": 13,
 "text": "衣笠祥雄さんが2131試合でゲーリッグさんを超えた",
@@ -1541,6 +1572,12 @@
 },
 {
 "y": 2001,
+"text": "小さな地区のクラブ、キエーヴォが初めてイタリア1部に上がる",
+"video": "6gQz6pnVJlw",
+"channel": "soccer"
+},
+{
+"y": 2001,
 "text": "宮崎のシーガイアが会社更生法を申請する",
 "video": "HtUqn5YxvK4",
 "channel": "jiji"
@@ -1606,6 +1643,14 @@
 "channel": "jiji"
 },
 {
+"y": 2002,
+"m": 8,
+"d": 1,
+"text": "フィオレンティーナがプロの大会から外され、市長が新会社を作る",
+"video": "6gQz6pnVJlw",
+"channel": "soccer"
+},
+{
 "y": 2003,
 "text": "個人情報保護法ができる",
 "video": "1ZuZd4dm6PI",
@@ -1650,6 +1695,12 @@
 "text": "Suicaが改札の外の買い物にも使えるようになる",
 "video": "-kTZ6YfmJJc",
 "channel": "jiji"
+},
+{
+"y": 2004,
+"text": "マラドーナ選手がいたナポリが破産する",
+"video": "6gQz6pnVJlw",
+"channel": "soccer"
 },
 {
 "y": 2004,
@@ -1947,6 +1998,12 @@
 },
 {
 "y": 2010,
+"text": "オーストラリアン・ベースボールリーグが始まる",
+"video": "XCqSXDJsQZI",
+"channel": "main"
+},
+{
+"y": 2010,
 "text": "米ベル市の幹部の高額な給料が報道で明らかになった",
 "video": "yuqUsKsVGxw",
 "channel": "jiji"
@@ -2031,6 +2088,12 @@
 "video": "WYBYqyVIeiU",
 "channel": "jiji",
 "fy": true
+},
+{
+"y": 2012,
+"text": "台湾でアジアウインターリーグが始まる",
+"video": "XCqSXDJsQZI",
+"channel": "main"
 },
 {
 "y": 2012,
@@ -2196,6 +2259,13 @@
 "text": "スカイマークが民事再生を申し立てる（負債約710億円）",
 "video": "GHLrZDMpgRY",
 "channel": "jiji"
+},
+{
+"y": 2015,
+"m": 3,
+"text": "1ユーロで売られたパルマが、翌月に破産する",
+"video": "6gQz6pnVJlw",
+"channel": "soccer"
 },
 {
 "y": 2015,
@@ -2398,6 +2468,13 @@
 },
 {
 "y": 2019,
+"m": 7,
+"text": "パレルモが登録を認められず、イタリア2部から外される",
+"video": "6gQz6pnVJlw",
+"channel": "soccer"
+},
+{
+"y": 2019,
 "m": 9,
 "text": "ウィーワークの創業者アダム・ニューマン氏がCEOを退いた",
 "video": "yMl116R2olg",
@@ -2465,6 +2542,12 @@
 "text": "最高裁が、車にGPSをつけるのは「見張り」に当たらないと判断",
 "video": "tTIq2tt96w4",
 "channel": "jiji"
+},
+{
+"y": 2021,
+"text": "キエーヴォが税金の未払いで、イタリア2部から外される",
+"video": "6gQz6pnVJlw",
+"channel": "soccer"
 },
 {
 "y": 2021,
@@ -2574,6 +2657,12 @@
 },
 {
 "y": 2022,
+"text": "沖縄で1回めのジャパンウィンターリーグが開かれる",
+"video": "XCqSXDJsQZI",
+"channel": "main"
+},
+{
+"y": 2022,
 "m": 2,
 "text": "ペロトンの共同創業者ジョン・フォーリー氏がCEOを退いた",
 "video": "yMl116R2olg",
@@ -2628,6 +2717,12 @@
 "text": "山本由伸選手がベストナインで満票に1票足りない",
 "video": "1NJglwC6w_I",
 "channel": "main"
+},
+{
+"y": 2023,
+"text": "ナポリがマラドーナ選手のとき以来のイタリア1部優勝をする",
+"video": "6gQz6pnVJlw",
+"channel": "soccer"
 },
 {
 "y": 2023,
@@ -3419,6 +3514,14 @@
 "video": "WYBYqyVIeiU",
 "channel": "jiji",
 "fy": true
+},
+{
+"y": 2026,
+"m": 12,
+"d": 2,
+"text": "大リーグの球団が選手を締め出すロックアウトが始まる",
+"video": "XCqSXDJsQZI",
+"channel": "main"
 },
 {
 "y": 2026,
