@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 10:17",
+  "updated": "2026-12-31 06:14",
   "main": [
     {
       "id": "XCqSXDJsQZI",
@@ -184,6 +184,12 @@
   ],
   "jiji": [
     {
+      "id": "gVkM4y7dNVE",
+      "url": "https://www.youtube.com/watch?v=gVkM4y7dNVE",
+      "published": "2026-12-30",
+      "title": "平成筑豊鉄道はなぜ終わる？炭鉱が消えたあと、37年支えたものは何か【時事】"
+    },
+    {
       "id": "JxUYLGMRZYI",
       "url": "https://www.youtube.com/watch?v=JxUYLGMRZYI",
       "published": "2026-12-24",
@@ -356,12 +362,6 @@
       "url": "https://www.youtube.com/watch?v=aNahxLI_JGc",
       "published": "2026-10-26",
       "title": "フランスの高校生デモ、なぜ大人もイタリアの学生も加わった？教室40度と先生不足【時事】"
-    },
-    {
-      "id": "tTIq2tt96w4",
-      "url": "https://www.youtube.com/watch?v=tTIq2tt96w4",
-      "published": "2026-10-24",
-      "title": "ストーカーにGPS、なぜ今までつけられなかった？3つの壁【ストーカー規制法】"
     }
   ],
   "popular": [
@@ -388,6 +388,12 @@
   ],
   "news": [
     {
+      "id": "gVkM4y7dNVE",
+      "title": "平成筑豊鉄道はなぜ終わる？炭鉱が消えたあと、37年支えたものは何か【時事】",
+      "channel": "jiji",
+      "published": "2026-12-30"
+    },
+    {
       "id": "XCqSXDJsQZI",
       "title": "大リーグは止まったのに、ゲレーロJr.はなぜ試合？ウインターリーグを8か所めぐる【MLB・プロ野球】",
       "channel": "main",
@@ -398,15 +404,15 @@
       "title": "ナポリもパルマも潰れた。イタリアのクラブは、なぜ戻ってくるのか？【サッカー】",
       "channel": "soccer",
       "published": "2026-12-29"
-    },
-    {
-      "id": "_6Y2shAhwds",
-      "title": "『武士道』の新渡戸稲造は野球を責めた。なぜアメリカ生まれの野球が武士道に？【高校野球】",
-      "channel": "main",
-      "published": "2026-12-25"
     }
   ],
   "log": [
+    {
+      "id": "gVkM4y7dNVE",
+      "title": "平成筑豊鉄道はなぜ終わる？炭鉱が消えたあと、37年支えたものは何か【時事】",
+      "channel": "jiji",
+      "published": "2026-12-30"
+    },
     {
       "id": "XCqSXDJsQZI",
       "title": "大リーグは止まったのに、ゲレーロJr.はなぜ試合？ウインターリーグを8か所めぐる【MLB・プロ野球】",
