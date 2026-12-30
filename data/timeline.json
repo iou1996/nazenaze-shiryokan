@@ -167,6 +167,12 @@
 "channel": "main"
 },
 {
+"y": 1895,
+"text": "田川線に、線路2本分の広さのトンネルができる",
+"video": "gVkM4y7dNVE",
+"channel": "jiji"
+},
+{
 "y": 1896,
 "text": "一高が横浜の外国人チームに29対4で勝つ",
 "video": "_6Y2shAhwds",
@@ -236,6 +242,12 @@
 "text": "連覇したカブスのユニフォームに子熊の絵が入る",
 "video": "zKxCKfDCskY",
 "channel": "main"
+},
+{
+"y": 1911,
+"text": "直方と田川を結ぶ伊田線の線路が、全線で2本になる",
+"video": "gVkM4y7dNVE",
+"channel": "jiji"
 },
 {
 "y": 1911,
@@ -715,6 +727,12 @@
 },
 {
 "y": 1964,
+"text": "福岡県田川市の大きな炭鉱、三井田川が閉山する",
+"video": "gVkM4y7dNVE",
+"channel": "jiji"
+},
+{
+"y": 1964,
 "m": 3,
 "d": 3,
 "text": "常磐・郡山地区が新産業都市に指定された",
@@ -938,6 +956,12 @@
 "text": "日本シリーズ第6戦、巨人が0対7から8対7でサヨナラ勝ち",
 "video": "bnsArTrW42c",
 "channel": "main"
+},
+{
+"y": 1976,
+"text": "福岡県の筑豊から炭鉱がなくなる",
+"video": "gVkM4y7dNVE",
+"channel": "jiji"
 },
 {
 "y": 1976,
@@ -1179,6 +1203,14 @@
 "channel": "main"
 },
 {
+"y": 1989,
+"m": 10,
+"d": 1,
+"text": "平成筑豊鉄道が3つの路線で開業する",
+"video": "gVkM4y7dNVE",
+"channel": "jiji"
+},
+{
 "y": 1990,
 "text": "落合博満選手が日本人で初めて調停を申請",
 "video": "HjmTfcrn2qI",
@@ -1222,6 +1254,12 @@
 "text": "松井秀喜選手、夏の甲子園で5打席続けて敬遠される",
 "video": "ETPjSGwUL4U",
 "channel": "main"
+},
+{
+"y": 1992,
+"text": "平成筑豊鉄道の石炭の輸送が終わる",
+"video": "gVkM4y7dNVE",
+"channel": "jiji"
 },
 {
 "y": 1992,
@@ -1736,6 +1774,13 @@
 "y": 2004,
 "text": "ネットの下火のあとにフェイスブックが生まれる",
 "video": "S7y7SqS1u9E",
+"channel": "jiji"
+},
+{
+"y": 2004,
+"m": 3,
+"text": "平成筑豊鉄道のセメントの輸送が終わり、貨物がなくなる",
+"video": "gVkM4y7dNVE",
 "channel": "jiji"
 },
 {
@@ -3529,6 +3574,14 @@
 "d": 15,
 "text": "トキエアが民事再生の手続きを申し立てる",
 "video": "GHLrZDMpgRY",
+"channel": "jiji"
+},
+{
+"y": 2026,
+"m": 12,
+"d": 24,
+"text": "平成筑豊鉄道を2029年3月で終えることに沿線の会議が合意する",
+"video": "gVkM4y7dNVE",
 "channel": "jiji"
 },
 {
