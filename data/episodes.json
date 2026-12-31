@@ -1,6 +1,186 @@
 {
 "episodes": [
 {
+"id": "sEK1i7_TbgA",
+"channel": "soccer",
+"title": "2016年の王者が3部で7位。レスターは、なぜ独走できないのか？【サッカー】",
+"lead": "この回は「2016年のプレミア王者レスターは、なぜ3部で独走できないのか」に答えました。ピッチの外で負った傷を治しながら、チームを作り直している途中だからです。落ちた道と、お金の中身から見ていきます。",
+"points": [
+{
+"h": "元王者が、3部で7位",
+"t": "レスターは2016年、優勝のオッズ5,000倍からプレミアリーグで優勝しました。それから10年、いまは3部にいます。2026年12月26日の時点で7位です。昇格をかけたプレーオフに出られる6位までは勝ち点2ですが、そのまま2部に上がれる2位までは10離れています。"
+},
+{
+"h": "2年続けて落ち、勝ち点も引かれた",
+"t": "2025年4月にプレミアから2部へ、2026年4月に2部から3部へ落ちました。その途中の2026年2月には、3年間の赤字が決まりの上限を2,080万ポンド超えたとして、勝ち点を6点引かれています。順位は17位から20位に下がりました。"
+},
+{
+"h": "売上は6倍でも、自由に使えない",
+"t": "3部での売上は6,000万ポンドほどの見込みで、3部の平均の約6倍です。でも、プレミアから落ちたクラブがもらえるお金は、残りを担保にして先に借りたと報じられています。人件費も3割から4割は減らす必要がある、とスカイスポーツは見ています。"
+},
+{
+"h": "3部を1年で抜けたクラブもある",
+"t": "同じプレミア王者のブラックバーンは、2017年に3部へ落ち、1年で2部に戻りました。プレミアから2年続けて3部まで落ちたクラブは、レスターのほかに4つあり、うち2つが1年で抜けています。落ちてきたクラブだから勝てない、とは言えません。"
+},
+{
+"h": "答え：傷を治しながら、作り直し中",
+"t": "給料が売上を超える年が続き、勝ち点を失い、これからのお金も先に借りました。だから今は主力を売り、移籍金なしの選手も集めて、新しい監督と作り直しています。シマ先生は、1年で2部に戻れる、ただし2位以内ではなくプレーオフで、と見ています。"
+}
+],
+"timeline": [
+{
+"y": 1995,
+"text": "ブラックバーンがプレミアリーグで優勝する"
+},
+{
+"y": 2016,
+"text": "レスターがオッズ5,000倍からプレミアリーグで優勝する"
+},
+{
+"y": 2017,
+"text": "元プレミア王者のブラックバーンが3部に落ちる"
+},
+{
+"y": 2018,
+"text": "3部も経験したウルヴスが、プレミアリーグに戻る"
+},
+{
+"y": 2023,
+"m": 5,
+"text": "レスターが最終戦に勝っても、プレミアリーグから落ちる"
+},
+{
+"y": 2024,
+"m": 11,
+"d": 29,
+"text": "ファン・ニステルローイさんがレスターの監督になる"
+},
+{
+"y": 2025,
+"m": 4,
+"text": "レスターがリヴァプールに負け、2部への降格が決まる"
+},
+{
+"y": 2026,
+"m": 4,
+"d": 21,
+"text": "レスターがハル・シティと引き分け、3部への降格が決まる"
+}
+],
+"sources": [
+{
+"title": "リーグ1の順位表（2026年12月26日）",
+"by": "Sky Sports",
+"year": "2026",
+"url": "https://www.skysports.com/league-1-table"
+},
+{
+"title": "ハル戦で3部降格",
+"by": "Sky Sports",
+"year": "2026",
+"url": "https://www.skysports.com/football/news/11712/13534641/leicester-city-2-2-hull-city-foxes-relegated-to-league-one-just-10-years-after-premier-league-title"
+},
+{
+"title": "3部の収入の見込み",
+"by": "Sky Sports",
+"year": "2026",
+"url": "https://www.skysports.com/football/news/12040/13534814/leicester-city-relegated-to-league-one-this-could-be-catastrophic-for-the-club"
+},
+{
+"title": "勝ち点6の剥奪についての声明",
+"by": "プレミアリーグ",
+"year": "2026",
+"url": "https://www.premierleague.com/en/news/4581043/premier-league-statement-leicester-city-05-february-2026"
+},
+{
+"title": "勝ち点6の剥奪の決定の要約",
+"by": "プレミアリーグ",
+"year": "2026",
+"url": "https://resources.premierleague.pulselive.com/premierleague/document/2026/02/05/0aadcd7f-4fc3-4c42-8ee6-ea1b89a4493b/Summary-of-Commission-Decision-Premier-League-v-LCFC-February-2026.pdf"
+},
+{
+"title": "控訴の棄却についての声明",
+"by": "プレミアリーグ",
+"year": "2026",
+"url": "https://www.premierleague.com/en/news/4624942/premier-league-statement-appeal-decision-on-leicester-city-080426"
+},
+{
+"title": "2024年9月の管轄の決定",
+"by": "プレミアリーグ",
+"year": "2024",
+"url": "https://www.premierleague.com/en/news/4051235"
+},
+{
+"title": "勝ち点剥奪で20位に下がる",
+"by": "GOAL",
+"year": "2026",
+"url": "https://www.goal.com/en-in/lists/leicester-city-hit-with-points-deduction-and-fall-to-20th-in-championship-after-breaching-premier-league-rules/blt65136aff4e46900f"
+},
+{
+"title": "2024-25の決算",
+"by": "レスター・シティ",
+"url": "https://www.lcfc.com/media-article/leicester-city-financial-statements-for-the-year-ended-30-june-2025"
+},
+{
+"title": "2021-22の決算",
+"by": "Sky Sports",
+"url": "https://www.skysports.com/football/news/11095/12828270/leicester-city-announce-club-record-loss-of-gbp92-5m-in-latest-accounts-for-2021-22-season"
+},
+{
+"title": "2022-23の決算",
+"by": "Sky Sports",
+"url": "https://www.skysports.com/football/news/11095/13106633/leicester-reveal-losses-for-2022-23-premier-league-season-amid-charges-for-breaching-profit-and-sustainability-rules"
+},
+{
+"title": "借金と手元のお金の分析",
+"by": "The Esk",
+"year": "2026",
+"url": "https://theesk.org/2026/04/20/the-analysis-series-leicester-citys-fall-from-grace/"
+},
+{
+"title": "落下傘のお金を担保にした借り入れ",
+"by": "FourFourTwo",
+"year": "2026",
+"url": "https://www.fourfourtwo.com/team/leicester-city-on-brink-of-financial-armageddon-after-huge-parachute-payments-revelation-report"
+},
+{
+"title": "マーティン監督の就任",
+"by": "レスター・シティ",
+"year": "2026",
+"url": "https://www.lcfc.com/media-article/russell-martin-leicester-city-lcfc-manager-first-words-quotes-appointment"
+},
+{
+"title": "月間最優秀監督の候補",
+"by": "レスター・シティ",
+"year": "2026",
+"url": "https://www.lcfc.com/media-article/leicester-city-russell-martin-nominated-manager-of-the-month-award"
+},
+{
+"title": "ヴァーディ選手の退団",
+"by": "レスター・シティ",
+"url": "https://www.lcfc.com/media-article/jamie-vardy-depart-leicester-city-lcfc-premier-league-news"
+},
+{
+"title": "2023年の降格",
+"by": "Al Jazeera",
+"year": "2023",
+"url": "https://www.aljazeera.com/sports/2023/5/28/leicester-leeds-relegated-from-premier-league-as-everton-survive"
+},
+{
+"title": "ファン・ニステルローイ監督の就任",
+"by": "Al Jazeera",
+"year": "2024",
+"url": "https://www.aljazeera.com/sports/2024/11/29/leicester-sign-van-nistelrooy-as-manager-after-his-impressive-man-utd-spell"
+},
+{
+"title": "ブラックバーンの3部降格",
+"by": "Sky Sports",
+"url": "https://www.skysports.com/football/news/11748/10867013/brentford-1-3-blackburn-rovers-win-but-go-down"
+}
+],
+"published": "2026-12-31"
+},
+{
 "id": "gVkM4y7dNVE",
 "channel": "jiji",
 "title": "平成筑豊鉄道はなぜ終わる？炭鉱が消えたあと、37年支えたものは何か【時事】",
