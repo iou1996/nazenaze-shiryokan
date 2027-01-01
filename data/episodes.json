@@ -1,6 +1,325 @@
 {
 "episodes": [
 {
+"id": "9ttsYin8IQA",
+"channel": "soccer",
+"title": "61連勝なのに世界記録じゃない？トルクメニスタンのFCアルカダグ、国内リーグ全勝のなぜ【サッカー】",
+"lead": "トルクメニスタンのFCアルカダグは、国内リーグで110試合戦って110試合とも勝ち、公式戦の連勝は61まで伸びました。それでもギネス世界記録の連勝は、34連勝のアルヒラルのままです。なぜ認められていないのかを、ギネスの答えとアジアでの成績から見ていきます。",
+"points": [
+{
+"h": "万博で見た「世界一」の国",
+"t": "2025年6月4日、大阪・関西万博のトルクメニスタン館に行きました。展示の棚には、1列に並んだ自転車のギネス世界記録の認定証があります。首都アシガバートの白い大理石の建物543棟も世界一です。ただ、61連勝はギネスのサイトに載っていません。"
+},
+{
+"h": "開幕3日前に加わったチーム",
+"t": "2023年のリーグは8クラブで始まる予定でしたが、開幕3日前にサッカー連盟が臨時の総会を開き、アルカダグの加盟を決めました。選手は代表の中心を土台に、6つのクラブから27人です。選手を登録できる期間も、2月28日までから4月13日までに延びました。クラブの名前は、前の大統領の呼び名です。"
+},
+{
+"h": "110戦110勝と、ひやりとした試合",
+"t": "4年間で110試合、引き分けもなく全部勝ちです。2025年6月の代表候補30人のうち、17人がアルカダグの選手でした。ただ楽勝ばかりではなく、1点差の勝ちはリーグだけで18試合あります。アディショナルタイムのPKで勝った試合もあり、審判がひいきしているという声が出ていると、ガーディアンが伝えました。不正が確かめられたわけではありません。"
+},
+{
+"h": "ギネスの答えは「情報が少ない」",
+"t": "2024年、ギネスの広報は、トルクメニスタンのリーグは手に入る詳しい情報が比較的少なく、記録を調べるのに足りないと答えました。情報の少なさは、リーグの運営と競争の水準が求めるものより低いことの表れかもしれない、とも言っています。不正には触れていません。ギネスは試合を細かく見ていて、PK戦の勝ちを数えず記録を減らした例もあります。"
+},
+{
+"h": "答え：国内の110勝より、アジアの11勝",
+"t": "アジアの大会での成績は23試合で11勝5分け7敗です。シマ先生は、負けるかもしれない相手に勝ったアジアの11勝のほうがすごいと見ています。アルアラビには2回負けてから、3回目に3対0で勝って決勝へ進みました。負けた記録があるから、その勝ちの重さが分かります。"
+}
+],
+"timeline": [
+{
+"y": 1991,
+"text": "トルクメニスタンがソ連から独立する"
+},
+{
+"y": 2013,
+"text": "アシガバートの白い大理石の建物543棟が世界一に認定"
+},
+{
+"y": 2019,
+"m": 6,
+"d": 1,
+"text": "アシガバートで1,995人の自転車が1列に並び世界記録"
+},
+{
+"y": 2022,
+"text": "セルダル・ベルディムハメドフさんが大統領になる"
+},
+{
+"y": 2023,
+"m": 4,
+"d": 1,
+"text": "サッカー連盟がFCアルカダグの加盟を決める"
+},
+{
+"y": 2024,
+"m": 11,
+"d": 1,
+"text": "FCアルカダグ、アルアラビに2対3で負け連勝が止まる"
+},
+{
+"y": 2025,
+"m": 5,
+"d": 10,
+"text": "FCアルカダグがAFCチャレンジリーグで優勝"
+},
+{
+"y": 2026,
+"m": 5,
+"d": 16,
+"text": "ガンバ大阪がアルナスルに1対0で勝ち優勝"
+}
+],
+"sources": [
+{
+"title": "Most consecutive association football victories (all competitions, men's football)",
+"by": "ギネス世界記録",
+"url": "https://www.guinnessworldrecords.com/world-records/607241-most-consecutive-association-football-victories-all-competitions-mens-footba"
+},
+{
+"title": "Longest single line of bicycles",
+"by": "ギネス世界記録",
+"url": "https://www.guinnessworldrecords.com/world-records/longest-single-line-of-bicycles"
+},
+{
+"title": "Highest density of white marble-clad buildings",
+"by": "ギネス世界記録",
+"url": "https://www.guinnessworldrecords.com/world-records/highest-density-of-white-marble-clad-buildings"
+},
+{
+"title": "Arkadag FC: the Turkmenistan club chasing a world record",
+"by": "ガーディアン",
+"year": "2024",
+"url": "https://www.theguardian.com/football/2024/apr/16/arkadag-turkmenistan-al-hilal-world-record-football"
+},
+{
+"title": "Arkadag FC、トルクメニスタンのサッカーに関する記事",
+"by": "アルジャジーラ",
+"year": "2023",
+"url": "https://www.aljazeera.com/sports/2023/12/29/arkadag-fc-turkmenistan-football-project-asia-afc"
+},
+{
+"title": "トルクメニスタンのリーグ成績（2023〜2026年）",
+"by": "RSSSF",
+"url": "https://www.rsssf.org/tablest/turkm2026.html"
+},
+{
+"title": "連盟の発表（アルカダグの加盟）",
+"by": "トルクメニスタンサッカー連盟",
+"url": "https://tff.com.tm/news/1582"
+},
+{
+"title": "アルカダグ市に関する記事",
+"by": "RFE/RL",
+"url": "https://www.rferl.org/a/32483375.html"
+},
+{
+"title": "Arkadag edge Svay Rieng to lift title",
+"by": "AFC（アジアサッカー連盟）",
+"url": "https://www.the-afc.com/en/club/afc_challenge_league.html/news/arkadag-edge-svay-rieng-to-lift-title"
+},
+{
+"title": "ガンバ大阪のACL2優勝",
+"by": "ゲキサカ",
+"url": "https://web.gekisaka.jp/news/acl/detail/%3F451521-451521-fl"
+},
+{
+"title": "Guinness World Records clarification: The New Saints FC",
+"by": "ウェールズサッカー協会",
+"url": "https://faw.cymru/cymru-leagues/news/guinness-world-records-clarification-the-new-saints-fc/"
+},
+{
+"title": "East Kilbride break Ajax's record for consecutive victories",
+"by": "Sky Sports",
+"url": "https://www.skysports.com/football/news/11781/10646476/east-kilbride-break-ajaxs-record-for-consecutive-victories-with-3-1-win"
+},
+{
+"title": "報道の自由度ランキング（トルクメニスタン）",
+"by": "国境なき記者団",
+"url": "https://rsf.org/en/country/turkmenistan"
+},
+{
+"title": "World Report 2026 トルクメニスタンの章",
+"by": "ヒューマン・ライツ・ウォッチ",
+"year": "2026",
+"url": "https://www.hrw.org/world-report/2026/country-chapters/turkmenistan"
+},
+{
+"title": "Freedom in the World 2026（トルクメニスタン）",
+"by": "フリーダムハウス",
+"year": "2026",
+"url": "https://freedomhouse.org/country/turkmenistan/freedom-world/2026"
+},
+{
+"title": "BTI 国別報告（トルクメニスタン）",
+"by": "ベルテルスマン財団",
+"url": "https://bti-project.org/en/reports/country-report/TKM"
+},
+{
+"title": "トルクメニスタンに関する理事会声明（2026年9月11日）",
+"by": "IMF（国際通貨基金）",
+"year": "2026",
+"url": "https://www.imf.org/en/news/articles/2026/09/11/pr26287-turkmenistan-statement-by-the-imf-executive-board"
+},
+{
+"title": "万博のトルクメニスタン館に関する記事",
+"by": "オリコン",
+"url": "https://www.oricon.co.jp/news/2388887/full/"
+}
+],
+"published": "2027-01-01"
+},
+{
+"id": "Qto9DWfqCKE",
+"channel": "main",
+"title": "高橋ユニオンズはなぜ3年で消えた？78歳のオーナーが自腹で支えた川崎球場の球団【プロ野球】",
+"lead": "高橋ユニオンズは、1954年にパ・リーグで始まり、3年で消えた球団です。オーナーの名字がそのまま球団名になり、足りないお金はその人の自腹で出していました。弱かったから消えたのか、お客さんが来なかったから消えたのかを、数字で見ていきます。",
+"points": [
+{
+"h": "78歳で引き受けたオーナー",
+"t": "1953年のパ・リーグは7球団で、いつも1つが試合に入れませんでした。そこで大映の社長でリーグ総裁の永田雅一さんが、もう1球団つくるよう高橋龍太郎さんに頼みます。高橋さんは大日本麦酒の元社長で、このとき78歳でした。会社の球団ではなく、高橋さん個人の球団です。"
+},
+{
+"h": "勝てないと500万円",
+"t": "加盟が認められる11日前、パ・リーグは勝率3割5分に届かない球団から制裁金500万円を取る決まりをつくりました。その前の決まりは、3割5分を割ったら次の年は休場というものでした。約束されていた一流選手はそろわず、戦力外の選手をもらうのにもお金を求められました。"
+},
+{
+"h": "3年間の戦いとトンボ鉛筆",
+"t": "1年目は53勝84敗3分けで6位と、制裁金を免れました。2年目はトンボ鉛筆が名前を出してトンボユニオンズになり、スタルヒン投手がプロ野球初の300勝をあげます。ただ成績は42勝98敗1分けの最下位で、制裁金を科されました。トンボ鉛筆は1年で離れ、高橋さんは球団のために家まで売りました。"
+},
+{
+"h": "落とせなかった最後の1試合",
+"t": "3年目の9月末で47勝96敗4分け、3割5分に届くには残り7試合で5勝ぶんが必要でした。最終戦の相手はこの年4位の毎日オリオンズで、勝たなければ500万円です。4対1から9回裏に2点を返されながら4対3で勝ち、勝率3割5分1厘でぎりぎり届きました。その4か月半後、大映との合併が決まります。"
+},
+{
+"h": "答え：支える会社がいなかった",
+"t": "3年間の勝ち数は大映と6勝差しかなく、入場者も東映と大きくは離れていません。1958年に29勝だった近鉄は、そのあと46年続きました。違うのは、苦しいときにお金を出せる会社が後ろにいたかどうかです。高橋さんは1人で、それでも78歳から3年間、球団をもたせました。"
+}
+],
+"timeline": [
+{
+"y": 1953,
+"m": 12,
+"d": 14,
+"text": "パ・リーグ、勝率3割5分未満に制裁金500万円を決める"
+},
+{
+"y": 1954,
+"text": "高橋ユニオンズがパ・リーグに加わり、1年目は6位"
+},
+{
+"y": 1955,
+"m": 1,
+"d": 17,
+"text": "球団名がトンボユニオンズに変わる"
+},
+{
+"y": 1956,
+"m": 10,
+"d": 8,
+"text": "高橋ユニオンズ、最後の試合で毎日に4対3で勝つ"
+},
+{
+"y": 1957,
+"m": 2,
+"d": 25,
+"text": "高橋ユニオンズと大映の合併が決まる"
+},
+{
+"y": 1958,
+"text": "大映と毎日も合併し、パ・リーグが6球団になる"
+},
+{
+"y": 1988,
+"m": 10,
+"d": 19,
+"text": "近鉄、川崎球場の2試合で優勝を逃す"
+}
+],
+"sources": [
+{
+"title": "パシフィック・リーグの歴史",
+"by": "日本野球機構（NPB）",
+"url": "https://npb.jp/pl/history.html"
+},
+{
+"title": "年度別成績 1954年 パシフィック・リーグ",
+"by": "日本野球機構（NPB）",
+"year": "1954",
+"url": "https://npb.jp/bis/yearly/pacificleague_1954.html"
+},
+{
+"title": "年度別成績 1955年 パシフィック・リーグ",
+"by": "日本野球機構（NPB）",
+"year": "1955",
+"url": "https://npb.jp/bis/yearly/pacificleague_1955.html"
+},
+{
+"title": "年度別成績 1956年 パシフィック・リーグ",
+"by": "日本野球機構（NPB）",
+"year": "1956",
+"url": "https://npb.jp/bis/yearly/pacificleague_1956.html"
+},
+{
+"title": "年度別成績 1958年 パシフィック・リーグ",
+"by": "日本野球機構（NPB）",
+"year": "1958",
+"url": "https://npb.jp/bis/yearly/pacificleague_1958.html"
+},
+{
+"title": "パシフィック・リーグ 年度別入場者数",
+"by": "日本野球機構（NPB）",
+"url": "https://npb.jp/statistics/attendance_yearly_pl.pdf"
+},
+{
+"title": "週刊ベースボール（高橋ユニオンズの記事）",
+"by": "ベースボール・マガジン社",
+"year": "2017",
+"url": "https://column.sp.baseball.findfriends.jp/?pid=column_detail&id=097-20170904-12"
+},
+{
+"title": "週刊ベースボール（高橋ユニオンズの記事）",
+"by": "ベースボール・マガジン社",
+"year": "2020",
+"url": "https://column.sp.baseball.findfriends.jp/?id=097-20201002-12&pid=column_detail"
+},
+{
+"title": "プロ野球の球団史の記事",
+"by": "ダイヤモンド・オンライン（広尾晃）",
+"url": "https://diamond.jp/articles/-/372979"
+},
+{
+"title": "高橋ユニオンズに関する記事",
+"by": "文春オンライン",
+"url": "https://bunshun.jp/articles/-/5439"
+},
+{
+"title": "プロ野球の球団に関する記事",
+"by": "現代ビジネス（二宮清純）",
+"url": "https://gendai.media/articles/-/126611"
+},
+{
+"title": "佐々木信也さんインタビュー",
+"by": "web Sportiva（集英社）",
+"year": "2023",
+"url": "https://sportiva.shueisha.co.jp/clm/baseball/npb/2023/01/23/26/?page=2"
+},
+{
+"title": "チームの歴史",
+"by": "千葉ロッテマリーンズ",
+"url": "https://www.marines.co.jp/corp/history/"
+},
+{
+"title": "球団拡張に関する記事（2026年6月17日）",
+"by": "デイリースポーツ",
+"year": "2026",
+"url": "https://www.daily.co.jp/baseball/2026/06/17/0020487336.shtml"
+}
+],
+"published": "2027-01-01"
+},
+{
 "id": "sEK1i7_TbgA",
 "channel": "soccer",
 "title": "2016年の王者が3部で7位。レスターは、なぜ独走できないのか？【サッカー】",

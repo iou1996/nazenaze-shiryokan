@@ -1,6 +1,12 @@
 {
-  "updated": "2027-01-01 10:21",
+  "updated": "2027-01-02 00:30",
   "main": [
+    {
+      "id": "Qto9DWfqCKE",
+      "url": "https://www.youtube.com/watch?v=Qto9DWfqCKE",
+      "published": "2027-01-01",
+      "title": "高橋ユニオンズはなぜ3年で消えた？78歳のオーナーが自腹で支えた川崎球場の球団【プロ野球】"
+    },
     {
       "id": "XCqSXDJsQZI",
       "url": "https://www.youtube.com/watch?v=XCqSXDJsQZI",
@@ -174,12 +180,6 @@
       "url": "https://www.youtube.com/watch?v=lFFPv4tEMGY",
       "published": "2026-10-23",
       "title": "巨人1位・織田翔希選手。なぜアメリカ行きの選手を指名できる？【プロ野球】"
-    },
-    {
-      "id": "3uvWRKGnt2o",
-      "url": "https://www.youtube.com/watch?v=3uvWRKGnt2o",
-      "published": "2026-10-21",
-      "title": "セ・リーグも指名打者へ。なぜピッチャーは打たなくなった？【プロ野球・MLB】"
     }
   ],
   "jiji": [
@@ -376,37 +376,49 @@
       "channel": "jiji"
     },
     {
-      "id": "wgHsmLr6OxU",
-      "title": "なぜ勝ち投手は「5回」？決めたのは1950年の記録員5人、理由はどこにもなかった【プロ野球・MLB】",
-      "channel": "main"
-    },
-    {
       "id": "6gQz6pnVJlw",
       "title": "ナポリもパルマも潰れた。イタリアのクラブは、なぜ戻ってくるのか？【サッカー】",
       "channel": "soccer"
+    },
+    {
+      "id": "wgHsmLr6OxU",
+      "title": "なぜ勝ち投手は「5回」？決めたのは1950年の記録員5人、理由はどこにもなかった【プロ野球・MLB】",
+      "channel": "main"
     }
   ],
   "news": [
+    {
+      "id": "Qto9DWfqCKE",
+      "title": "高橋ユニオンズはなぜ3年で消えた？78歳のオーナーが自腹で支えた川崎球場の球団【プロ野球】",
+      "channel": "main",
+      "published": "2027-01-01"
+    },
+    {
+      "id": "9ttsYin8IQA",
+      "title": "61連勝なのに世界記録じゃない？トルクメニスタンのFCアルカダグ、国内リーグ全勝のなぜ【サッカー】",
+      "channel": "soccer",
+      "published": "2027-01-01"
+    },
     {
       "id": "sEK1i7_TbgA",
       "title": "2016年の王者が3部で7位。レスターは、なぜ独走できないのか？【サッカー】",
       "channel": "soccer",
       "published": "2026-12-31"
-    },
-    {
-      "id": "gVkM4y7dNVE",
-      "title": "平成筑豊鉄道はなぜ終わる？炭鉱が消えたあと、37年支えたものは何か【時事】",
-      "channel": "jiji",
-      "published": "2026-12-30"
-    },
-    {
-      "id": "XCqSXDJsQZI",
-      "title": "大リーグは止まったのに、ゲレーロJr.はなぜ試合？ウインターリーグを8か所めぐる【MLB・プロ野球】",
-      "channel": "main",
-      "published": "2026-12-29"
     }
   ],
   "log": [
+    {
+      "id": "Qto9DWfqCKE",
+      "title": "高橋ユニオンズはなぜ3年で消えた？78歳のオーナーが自腹で支えた川崎球場の球団【プロ野球】",
+      "channel": "main",
+      "published": "2027-01-01"
+    },
+    {
+      "id": "9ttsYin8IQA",
+      "title": "61連勝なのに世界記録じゃない？トルクメニスタンのFCアルカダグ、国内リーグ全勝のなぜ【サッカー】",
+      "channel": "soccer",
+      "published": "2027-01-01"
+    },
     {
       "id": "sEK1i7_TbgA",
       "title": "2016年の王者が3部で7位。レスターは、なぜ独走できないのか？【サッカー】",
@@ -847,6 +859,12 @@
     }
   ],
   "soccer": [
+    {
+      "id": "9ttsYin8IQA",
+      "url": "https://www.youtube.com/watch?v=9ttsYin8IQA",
+      "published": "2027-01-01",
+      "title": "61連勝なのに世界記録じゃない？トルクメニスタンのFCアルカダグ、国内リーグ全勝のなぜ【サッカー】"
+    },
     {
       "id": "sEK1i7_TbgA",
       "url": "https://www.youtube.com/watch?v=sEK1i7_TbgA",
