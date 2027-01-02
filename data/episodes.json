@@ -1,6 +1,218 @@
 {
 "episodes": [
 {
+"id": "g58CqH6jh5M",
+"channel": "jiji",
+"title": "キューバはなぜ古い車だらけ？攻撃の前から止まっていたバス・鉄道・飛行機【時事】",
+"lead": "2026年12月のアメリカ軍の攻撃で話題になったキューバの古い車から、この国の足をたどりました。車もバスも鉄道も飛行機も、攻撃の前から止まりかけています。しかも、新しく買ったほうも止まっていました。なぜ、新しくしても止まるのかを考えます。",
+"points": [
+{
+"h": "古い車が残ったのは決まりのため",
+"t": "あのアメリカ車は1950年代までに入ってきました。1959年の革命でアメリカとの貿易がほとんど止まります。さらに2011年まで、自由に売り買いできるのは革命より前からある車だけでした。だからみんな、古い車を直して直して乗り続けたのです。"
+},
+{
+"h": "ほとんどの人の足はバス",
+"t": "車やバイクは全部で100万台ほど、人口は約943万人です。9人に1台しかありません。キューバはバスを何度も新しくしてきました。1964年にイギリスから450台、1990年代には1台に200人以上乗る「ラクダ」、2005年からは中国製の新しいバスです。"
+},
+{
+"h": "買ったのに動いていない",
+"t": "キューバの統計では、2025年に市内バスで実際に動いていたのは平均で約18％でした。2021年は約36％です。ところが、10人以上乗れる車の輸入は2021年の168台から2025年に1,145台へ増えています。入ってくる数は増えて、動く割合は半分になりました。"
+},
+{
+"h": "鉄道も飛行機も同じ形",
+"t": "鉄道は1837年に走り出した古株ですが、2019年に中国から44年ぶりの新品の客車を入れたあと、2025年に時刻どおり着いた列車は2％でした。飛行機も2013年から6機を新しく買い、2018年に6機とも止まっています。理由として挙がったのは部品の不足でした。"
+},
+{
+"h": "答え：動かすお金が続かない",
+"t": "運賃は国内のペソで入りますが、燃料も部品も外国からドルなどで買います。そのドルを稼いできた砂糖は50分の1に減り、観光客も2018年の半分以下です。買うのは1回でも、燃料と部品と直す人は毎日いります。シマ先生の見方は、外からの要因が強すぎる、です。"
+}
+],
+"timeline": [
+{
+"y": 1837,
+"text": "キューバで鉄道が開業。砂糖を港へ運ぶため"
+},
+{
+"y": 1929,
+"text": "キューバの国の航空会社クバーナ航空ができる"
+},
+{
+"y": 1959,
+"text": "キューバで革命。アメリカとの貿易が止まる"
+},
+{
+"y": 1964,
+"text": "キューバがイギリスのバス450台の契約を結ぶ"
+},
+{
+"y": 2008,
+"text": "ハバナの大型バス「ラクダ」が引退する"
+},
+{
+"y": 2014,
+"text": "キューバで国の店からだれでも車を買えるように"
+},
+{
+"y": 2019,
+"text": "キューバの鉄道に中国から44年ぶりの新品の客車"
+},
+{
+"y": 2026,
+"m": 12,
+"d": 28,
+"text": "アメリカ軍がハバナの海軍造船所などを攻撃"
+}
+],
+"sources": [
+{
+"title": "キューバ統計年鑑2025 第13章 交通",
+"by": "キューバ国家統計情報局",
+"year": "2025",
+"url": "https://cloud.minem.cu/s/bx2rYFsiRRPCYbG"
+},
+{
+"title": "キューバ統計年鑑2025 第3章 人口",
+"by": "キューバ国家統計情報局",
+"year": "2025",
+"url": "https://cloud.minem.cu/s/NgFFEdKRqBgGZsQ"
+},
+{
+"title": "キューバ統計年鑑2025 第8章 貿易",
+"by": "キューバ国家統計情報局",
+"year": "2025",
+"url": "https://cloud.minem.cu/s/LPndZNR2D29oPWs"
+},
+{
+"title": "キューバ統計年鑑2025 第11章 砂糖",
+"by": "キューバ国家統計情報局",
+"year": "2025",
+"url": "https://cloud.minem.cu/s/7dSRRCjmpGYpZa5"
+},
+{
+"title": "アメリカのキューバ攻撃の続報",
+"by": "NBCニュース",
+"year": "2026",
+"url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
+},
+{
+"title": "アメリカのキューバ攻撃の続報",
+"by": "アルジャジーラ",
+"year": "2026",
+"url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail"
+},
+{
+"title": "石油が止まるまでの経緯",
+"by": "アルジャジーラ",
+"year": "2026",
+"url": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba"
+},
+{
+"title": "キューバの公共交通が過去最低に（交通大臣の話）",
+"by": "ロイター／Investing.com",
+"year": "2026",
+"url": "https://www.investing.com/news/commodities-news/cubas-public-transport-plunges-to-alltime-low-amid-us-fuel-blockade-minister-says-4965643"
+},
+{
+"title": "交通危機について交通大臣が語る",
+"by": "OnCuba",
+"year": "2023",
+"url": "https://oncubanews.com/cuba/crisis-de-transporte-ministro-cubano-apela-a-solidaridad-y-asegura-que-tarifas-generan-perdidas"
+},
+{
+"title": "燃料危機のなかの長距離バス各社",
+"by": "rcm.cu",
+"year": "2026",
+"url": "https://www.rcm.cu/2026/11/12/transporte-automotor-17-empresas-cubanas-buscan-alternativas-para-sostener-los-servicios-en-medio-de-la-crisis-de-combustible/"
+},
+{
+"title": "アメリカからの燃料販売とハバナの町",
+"by": "ロイター／WTVB",
+"year": "2026",
+"url": "https://wtvbam.com/2026/08/11/us-fuel-sales-to-cuban-business-bring-a-glimpse-of-capitalism-to-havana/"
+},
+{
+"title": "ハバナで「ラクダ」バスが引退へ",
+"by": "AP／フィラデルフィア・インクワイアラー",
+"year": "2008",
+"url": "https://www.inquirer.com/philly/news/nation_world/20080427_Soviet-era__camellos__marked_for_extinction_in_Havana.html"
+},
+{
+"title": "キューバの自転車革命",
+"by": "Huck",
+"url": "https://www.huckmag.com/article/cubas-bicycle-revolution"
+},
+{
+"title": "キューバの鉄道",
+"by": "The Man in Seat 61",
+"url": "https://www.seat61.com/Cuba.htm"
+},
+{
+"title": "クバーナ航空の機材の歴史",
+"by": "Aerospace Global News",
+"year": "2025",
+"url": "https://aerospaceglobalnews.com/news/cubana-fleet-history-guide-2025/"
+},
+{
+"title": "クバーナ航空がAn-158を6機とも停止",
+"by": "ロイター／Stabroek News",
+"year": "2018",
+"url": "https://stabroeknews.com/2018/07/05/news/world/woes-deepen-at-cubas-flagship-airline"
+},
+{
+"title": "貨車を運んだフロリダ—ハバナの船",
+"by": "FreightWaves",
+"url": "https://www.freightwaves.com/news/maritime-history-notes-the-cuban-rail-ferries"
+},
+{
+"title": "ハバナ以外の町への便を停止",
+"by": "NBCニュース",
+"year": "2019",
+"url": "https://www.nbcnews.com/news/latino/u-s-bans-all-flights-cuba-outside-havana-latest-crackdown-n1072306"
+},
+{
+"title": "ハバナ以外の町への便を再び認可",
+"by": "NBCニュース",
+"year": "2022",
+"url": "https://www.nbcnews.com/news/latino/us-approves-american-airlines-flights-cities-cuba-rcna38201"
+},
+{
+"title": "アメリカからキューバへの車・部品の輸出",
+"by": "米キューバ貿易経済評議会",
+"year": "2026",
+"url": "https://www.cubatrade.org/blog/2026/11/15/sz8fags03wck6ed4g2ith2pmtu3jpm"
+},
+{
+"title": "ソ連崩壊前後の砂糖と石油（1989〜93年）",
+"by": "ASCE",
+"url": "https://www.ascecubadatabase.org/wp-content/uploads/2014/09/v09-alonso.pdf"
+},
+{
+"title": "キューバへの外国からの訪問者",
+"by": "elDinero",
+"url": "https://eldinero.com.do/352430/"
+},
+{
+"title": "アメリカの国連大使の発言",
+"by": "国連ニュース",
+"year": "2026",
+"url": "https://news.un.org/en/story/2026/10/1168694"
+},
+{
+"title": "太陽光で充電する三輪車",
+"by": "AP／マニラ・タイムズ",
+"year": "2026",
+"url": "https://www.manilatimes.net/2026/07/11/world/solar-powered-tricycles-help-cubans-navigate-fuel-shortages-and-blackouts/2382635"
+},
+{
+"title": "キューバ情勢の報道",
+"by": "東京新聞",
+"year": "2026",
+"url": "https://www.tokyo-np.co.jp/article/538093"
+}
+],
+"published": "2027-01-02"
+},
+{
 "id": "9ttsYin8IQA",
 "channel": "soccer",
 "title": "61連勝なのに世界記録じゃない？トルクメニスタンのFCアルカダグ、国内リーグ全勝のなぜ【サッカー】",

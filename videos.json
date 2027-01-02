@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02 10:10",
+  "updated": "2027-01-03 00:30",
   "main": [
     {
       "id": "Qto9DWfqCKE",
@@ -184,6 +184,12 @@
   ],
   "jiji": [
     {
+      "id": "g58CqH6jh5M",
+      "url": "https://www.youtube.com/watch?v=g58CqH6jh5M",
+      "published": "2027-01-02",
+      "title": "キューバはなぜ古い車だらけ？攻撃の前から止まっていたバス・鉄道・飛行機【時事】"
+    },
+    {
       "id": "gVkM4y7dNVE",
       "url": "https://www.youtube.com/watch?v=gVkM4y7dNVE",
       "published": "2026-12-30",
@@ -356,12 +362,6 @@
       "url": "https://www.youtube.com/watch?v=xWcrhveouNk",
       "published": "2026-10-28",
       "title": "AIの部品工場に1兆5,000億円。なぜ日本の、東広島に？【半導体】"
-    },
-    {
-      "id": "aNahxLI_JGc",
-      "url": "https://www.youtube.com/watch?v=aNahxLI_JGc",
-      "published": "2026-10-26",
-      "title": "フランスの高校生デモ、なぜ大人もイタリアの学生も加わった？教室40度と先生不足【時事】"
     }
   ],
   "popular": [
@@ -388,6 +388,12 @@
   ],
   "news": [
     {
+      "id": "g58CqH6jh5M",
+      "title": "キューバはなぜ古い車だらけ？攻撃の前から止まっていたバス・鉄道・飛行機【時事】",
+      "channel": "jiji",
+      "published": "2027-01-02"
+    },
+    {
       "id": "Qto9DWfqCKE",
       "title": "高橋ユニオンズはなぜ3年で消えた？78歳のオーナーが自腹で支えた川崎球場の球団【プロ野球】",
       "channel": "main",
@@ -398,15 +404,15 @@
       "title": "61連勝なのに世界記録じゃない？トルクメニスタンのFCアルカダグ、国内リーグ全勝のなぜ【サッカー】",
       "channel": "soccer",
       "published": "2027-01-01"
-    },
-    {
-      "id": "sEK1i7_TbgA",
-      "title": "2016年の王者が3部で7位。レスターは、なぜ独走できないのか？【サッカー】",
-      "channel": "soccer",
-      "published": "2026-12-31"
     }
   ],
   "log": [
+    {
+      "id": "g58CqH6jh5M",
+      "title": "キューバはなぜ古い車だらけ？攻撃の前から止まっていたバス・鉄道・飛行機【時事】",
+      "channel": "jiji",
+      "published": "2027-01-02"
+    },
     {
       "id": "Qto9DWfqCKE",
       "title": "高橋ユニオンズはなぜ3年で消えた？78歳のオーナーが自腹で支えた川崎球場の球団【プロ野球】",
